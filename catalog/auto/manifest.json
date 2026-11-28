@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-11-28T00:07:34+00:00",
+  "generated_at_utc": "2026-11-28T22:31:06+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
@@ -11,13 +11,13 @@
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9202,
-    "papers_document": 340,
-    "data_or_result": 30463,
+    "document": 9207,
+    "papers_document": 344,
+    "data_or_result": 30464,
     "reproducibility_source": 119874,
     "media": 2073,
     "other": 10960,
-    "files": 144324
+    "files": 144329
   },
   "errors": [
     {
@@ -34,12 +34,12 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "7491c32ccc384632c5f3d1d4491a2ae338d5d7e6",
-      "files": 659,
+      "tree_sha": "14adf84346ca80980b487781c66d79d2850f0867",
+      "files": 663,
       "counts": {
-        "document": 340,
-        "papers_document": 340,
-        "data_or_result": 182,
+        "document": 344,
+        "papers_document": 344,
+        "data_or_result": 183,
         "reproducibility_source": 92,
         "media": 10,
         "other": 124
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "07af03ebfd51b0dadacaad1569e156aa589d046e",
+      "tree_sha": "7faeecb5d79b0912f562a8e69fb16dd2d42fd693",
       "files": 20,
       "counts": {
         "document": 10,
@@ -1991,10 +1991,10 @@
       "name": "Mathematics-and-Elite-Squad-Dynamics",
       "repository": "enuminous/Mathematics-and-Elite-Squad-Dynamics",
       "default_branch": "main",
-      "tree_sha": "09f96f593f39aecb2f5b4f94c1e2590c38dc5f90",
-      "files": 47,
+      "tree_sha": "14141df4dc6697945742aebe3058e184f06018e6",
+      "files": 48,
       "counts": {
-        "document": 28,
+        "document": 29,
         "papers_document": 0,
         "data_or_result": 0,
         "reproducibility_source": 0,

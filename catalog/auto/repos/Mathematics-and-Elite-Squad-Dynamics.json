@@ -1,11 +1,21 @@
 {
   "repository": "enuminous/Mathematics-and-Elite-Squad-Dynamics",
   "default_branch": "main",
-  "tree_sha": "09f96f593f39aecb2f5b4f94c1e2590c38dc5f90",
+  "tree_sha": "14141df4dc6697945742aebe3058e184f06018e6",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
   "files": [
+    {
+      "path": "2026-11-28-The-Mushrooms-Guide-to-Taking-Mushrooms.md",
+      "blob_sha": "2ad9ad9ef6f64a6de485a402bbb2a3bcadc62f64",
+      "size_bytes": 3378,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics/blob/main/2026-11-28-The-Mushrooms-Guide-to-Taking-Mushrooms.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
     {
       "path": "articles/01-buzzard-threshold.md",
       "blob_sha": "1e0dd67f8a8ae76ad61c52fefe72ff94ec1ac37d",

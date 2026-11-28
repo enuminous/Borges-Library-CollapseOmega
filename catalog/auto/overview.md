@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-11-28T00:07:34+00:00 UTC  
+**Generated:** 2026-11-28T22:31:06+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
 **Discovered:** 173 repositories; 171 complete; 0 stale; 2 incomplete.
-**Inventory:** 144324 files, 9202 documents, 30463 data/result candidates, 119874 reproducibility-source candidates.
+**Inventory:** 144329 files, 9207 documents, 30464 data/result candidates, 119874 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 659 | 340 | 182 | 92 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 663 | 344 | 183 | 92 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
 | [alex-mrtb-verify-bundle](https://github.com/enuminous/alex-mrtb-verify-bundle) | 106 | 15 | 15 | 11 | COMPLETE | [Files](repos/alex-mrtb-verify-bundle.json) |
@@ -114,7 +114,7 @@
 | [Magpie](https://github.com/enuminous/Magpie) | 15 | 8 | 2 | 5 | COMPLETE | [Files](repos/Magpie.json) |
 | [Mantis](https://github.com/enuminous/Mantis) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Mantis.json) |
 | [math-Sat3](https://github.com/enuminous/math-Sat3) | 6 | 3 | 4 | 0 | COMPLETE | [Files](repos/math-Sat3.json) |
-| [Mathematics-and-Elite-Squad-Dynamics](https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics) | 47 | 28 | 0 | 0 | COMPLETE | [Files](repos/Mathematics-and-Elite-Squad-Dynamics.json) |
+| [Mathematics-and-Elite-Squad-Dynamics](https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics) | 48 | 29 | 0 | 0 | COMPLETE | [Files](repos/Mathematics-and-Elite-Squad-Dynamics.json) |
 | [medium](https://github.com/enuminous/medium) | 1102 | 1101 | 82 | 0 | COMPLETE | [Files](repos/medium.json) |
 | [Medium2](https://github.com/enuminous/Medium2) | 1004 | 1003 | 39 | 0 | COMPLETE | [Files](repos/Medium2.json) |
 | [Medium3](https://github.com/enuminous/Medium3) | 311 | 311 | 11 | 0 | COMPLETE | [Files](repos/Medium3.json) |

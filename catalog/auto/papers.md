@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-11-28T00:07:34+00:00
+**Snapshot:** 2026-11-28T22:31:06+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -34,6 +34,7 @@
 | EFMW-C1-OBS-001-From-Action-to-Observable-2026-11-14.md | 16891 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-C1-OBS-001-From-Action-to-Observable-2026-11-14.md) |
 | EFMW-C1-Scalar-Continuum-Bridge.md | 30088 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-C1-Scalar-Continuum-Bridge.md) |
 | EFMW-Corridors-of-Thought-2026-10-31.md | 10545 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Corridors-of-Thought-2026-10-31.md) |
+| EFMW-CS-001-False-Alarms-and-Contextual-Warrant-2026-11-28.md | 10828 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-CS-001-False-Alarms-and-Contextual-Warrant-2026-11-28.md) |
 | EFMW-CX-001-Complexity-of-EFMW-and-Physical-Frameworks.md | 49704 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-CX-001-Complexity-of-EFMW-and-Physical-Frameworks.md) |
 | EFMW-Dissertation-Recursive-Coherence-Evidence-Bounded-Verification-2026-11-02.html | 103657 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Dissertation-Recursive-Coherence-Evidence-Bounded-Verification-2026-11-02.html) |
 | EFMW-Dissertation-Recursive-Coherence-Evidence-Bounded-Verification-2026-11-02.md | 77939 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Dissertation-Recursive-Coherence-Evidence-Bounded-Verification-2026-11-02.md) |
@@ -56,6 +57,7 @@
 | EFMW-Physical-Validation-Attempt-008-Finite-Range-Degeneracy-2026-11-03.md | 3184 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Physical-Validation-Attempt-008-Finite-Range-Degeneracy-2026-11-03.md) |
 | EFMW-Physical-Validation-Recursive-Closure-2026-11-03.md | 6802 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Physical-Validation-Recursive-Closure-2026-11-03.md) |
 | EFMW-Physical-Validation-Research-Roadmap-2026-11-03.md | 9602 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Physical-Validation-Research-Roadmap-2026-11-03.md) |
+| EFMW-PSY-001-008-Recursive-Cognitive-Coherence.md | 5430 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-PSY-001-008-Recursive-Cognitive-Coherence.md) |
 | EFMW-QG-014-Local-Rank-2-Gauge-Symmetry-and-the-Relativistic-Obstruction-2026-11-26.md | 9569 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-QG-014-Local-Rank-2-Gauge-Symmetry-and-the-Relativistic-Obstruction-2026-11-26.md) |
 | EFMW-QG-015-Relativistic-Gauge-Geometry-2026-11-26.md | 9715 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-QG-015-Relativistic-Gauge-Geometry-2026-11-26.md) |
 | EFMW-QG-016-Gravity-Meets-Matter-2026-11-26.md | 13276 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-QG-016-Gravity-Meets-Matter-2026-11-26.md) |
@@ -68,6 +70,7 @@
 | EFMW-QG-022-Newtonian-Quantum-Matter-and-Tensor-Geometry-2026-11-26.md | 10129 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-QG-022-Newtonian-Quantum-Matter-and-Tensor-Geometry-2026-11-26.md) |
 | EFMW-QG-023-Covariant-Quantum-Matter-Geometry-Interaction-2026-11-26.md | 11755 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-QG-023-Covariant-Quantum-Matter-Geometry-Interaction-2026-11-26.md) |
 | EFMW-QG-024-Quantum-Gravitational-Causality-2026-11-26.md | 7723 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-QG-024-Quantum-Gravitational-Causality-2026-11-26.md) |
+| EFMW-QG-034-Volkov-Wipf-Finite-Spectral-Constant-Correction-2026-11-28.md | 9512 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-QG-034-Volkov-Wipf-Finite-Spectral-Constant-Correction-2026-11-28.md) |
 | EFMW-Quantum-Gravity-Interim-Report-QG-003-013-2026-11-26.md | 15669 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Quantum-Gravity-Interim-Report-QG-003-013-2026-11-26.md) |
 | EFMW-Quantum-Gravity-Microscopic-Constraint-Obstruction-QST-001-QG-030-2026-11-27.md | 34906 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Quantum-Gravity-Microscopic-Constraint-Obstruction-QST-001-QG-030-2026-11-27.md) |
 | EFMW-RP-001-Bubble-Memory-Detection-and-Identifiability.md | 34251 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-RP-001-Bubble-Memory-Detection-and-Identifiability.md) |
@@ -338,6 +341,7 @@
 | Two-Spinning-Black-Holes-One-Bigger-Boundary.md | 7820 | [Open](https://github.com/enuminous/papers/blob/main/Two-Spinning-Black-Holes-One-Bigger-Boundary.md) |
 | UCRM-v1.2-Full-Referee-Report-2026-11-01.md | 33635 | [Open](https://github.com/enuminous/papers/blob/main/UCRM-v1.2-Full-Referee-Report-2026-11-01.md) |
 | UNITY-001-Pathway-to-Physical-Unification-Action-Plan-2026-11-08.md | 21011 | [Open](https://github.com/enuminous/papers/blob/main/UNITY-001-Pathway-to-Physical-Unification-Action-Plan-2026-11-08.md) |
+| Vulkan-VM-Crucible-Preliminary-Zoo-Audit-2026-11-28.md | 4587 | [Open](https://github.com/enuminous/papers/blob/main/Vulkan-VM-Crucible-Preliminary-Zoo-Audit-2026-11-28.md) |
 | Weaver-OS-EFMW-Residual-Core-Formalization.md | 26155 | [Open](https://github.com/enuminous/papers/blob/main/Weaver-OS-EFMW-Residual-Core-Formalization.md) |
 | What-If-the-Whole-Universe-Is-Spinning-2026-11-18.md | 14439 | [Open](https://github.com/enuminous/papers/blob/main/What-If-the-Whole-Universe-Is-Spinning-2026-11-18.md) |
 | What-Would-Change-Our-Minds-2026-11-22.md | 7242 | [Open](https://github.com/enuminous/papers/blob/main/What-Would-Change-Our-Minds-2026-11-22.md) |
@@ -348,4 +352,4 @@
 | WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md | 15106 | [Open](https://github.com/enuminous/papers/blob/main/WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md) |
 | WORLD-GRID-005-Equal-Budget-Negative-Result.md | 11723 | [Open](https://github.com/enuminous/papers/blob/main/WORLD-GRID-005-Equal-Budget-Negative-Result.md) |
 
-**Document-like files listed:** 340
+**Document-like files listed:** 344

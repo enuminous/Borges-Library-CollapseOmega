@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "7491c32ccc384632c5f3d1d4491a2ae338d5d7e6",
+  "tree_sha": "14adf84346ca80980b487781c66d79d2850f0867",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -572,6 +572,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "EFMW-CS-001-False-Alarms-and-Contextual-Warrant-2026-11-28.md",
+      "blob_sha": "8eee92761bc773c00ce999685abcfd94a83ce1e4",
+      "size_bytes": 10828,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-CS-001-False-Alarms-and-Contextual-Warrant-2026-11-28.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "EFMW-CX-001-Complexity-of-EFMW-and-Physical-Frameworks.md",
       "blob_sha": "37d7b707fa4b78a0dd2c5132e28e83e359dcc300",
       "size_bytes": 49704,
@@ -866,6 +877,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "EFMW-PSY-001-008-Recursive-Cognitive-Coherence.md",
+      "blob_sha": "aa75a41fad9671e2c4626a01e2a1954051ef34fe",
+      "size_bytes": 5430,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-PSY-001-008-Recursive-Cognitive-Coherence.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "EFMW-QG-014-Local-Rank-2-Gauge-Symmetry-and-the-Relativistic-Obstruction-2026-11-26.md",
       "blob_sha": "280a5dec677d8dd0ad84caf2f4859a483ca4f266",
       "size_bytes": 9569,
@@ -996,6 +1018,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/EFMW-QG-024-Quantum-Gravitational-Causality-2026-11-26.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-QG-034-Volkov-Wipf-Finite-Spectral-Constant-Correction-2026-11-28.md",
+      "blob_sha": "4e745c3416f1e08eb22566858ec8e00e6fd935d3",
+      "size_bytes": 9512,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-QG-034-Volkov-Wipf-Finite-Spectral-Constant-Correction-2026-11-28.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -6923,6 +6956,18 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/UNITY-001-Pathway-to-Physical-Unification-Action-Plan-2026-11-08.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Vulkan-VM-Crucible-Preliminary-Zoo-Audit-2026-11-28.md",
+      "blob_sha": "81648f25441a759157e253366cc29a39550e6733",
+      "size_bytes": 4587,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Vulkan-VM-Crucible-Preliminary-Zoo-Audit-2026-11-28.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

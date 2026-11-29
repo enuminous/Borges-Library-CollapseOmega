@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-11-28T22:31:06+00:00",
+  "generated_at_utc": "2026-11-29T22:44:38+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
-  "repositories_found": 173,
-  "complete_repositories": 171,
+  "repositories_found": 175,
+  "complete_repositories": 173,
   "stale_repositories": 0,
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9207,
-    "papers_document": 344,
-    "data_or_result": 30464,
-    "reproducibility_source": 119874,
+    "document": 9222,
+    "papers_document": 349,
+    "data_or_result": 30495,
+    "reproducibility_source": 119909,
     "media": 2073,
-    "other": 10960,
-    "files": 144329
+    "other": 10962,
+    "files": 144396
   },
   "errors": [
     {
@@ -34,13 +34,13 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "14adf84346ca80980b487781c66d79d2850f0867",
-      "files": 663,
+      "tree_sha": "7074890bfaf5d77e5e197f12540874c7a7801ce1",
+      "files": 669,
       "counts": {
-        "document": 344,
-        "papers_document": 344,
+        "document": 349,
+        "papers_document": 349,
         "data_or_result": 183,
-        "reproducibility_source": 92,
+        "reproducibility_source": 93,
         "media": 10,
         "other": 124
       },
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "7faeecb5d79b0912f562a8e69fb16dd2d42fd693",
+      "tree_sha": "6ae1a44cc20768bddec926a65c70952d85bf60db",
       "files": 20,
       "counts": {
         "document": 10,
@@ -848,6 +848,25 @@
       "archived": false
     },
     {
+      "name": "Coordination",
+      "repository": "enuminous/Coordination",
+      "default_branch": "main",
+      "tree_sha": "244d5bfdbd71b0a14ccba27882b35ccb3002dc7f",
+      "files": 25,
+      "counts": {
+        "document": 6,
+        "papers_document": 0,
+        "data_or_result": 0,
+        "reproducibility_source": 17,
+        "media": 0,
+        "other": 2
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/Coordination.json",
+      "fork": false,
+      "archived": false
+    },
+    {
       "name": "Cosmology",
       "repository": "enuminous/Cosmology",
       "default_branch": "main",
@@ -1041,13 +1060,13 @@
       "name": "EFMW",
       "repository": "enuminous/EFMW",
       "default_branch": "main",
-      "tree_sha": "d57cde0d56596efd83e10670c50b02b46de616a3",
-      "files": 39,
+      "tree_sha": "a5ee2dfa407ba992359bfb0a46b03e573d1ff5dd",
+      "files": 41,
       "counts": {
-        "document": 12,
+        "document": 13,
         "papers_document": 0,
         "data_or_result": 10,
-        "reproducibility_source": 8,
+        "reproducibility_source": 9,
         "media": 0,
         "other": 13
       },
@@ -2307,6 +2326,25 @@
       },
       "status": "COMPLETE",
       "inventory": "repos/Multiverse-Simulator.json",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Mushrooms",
+      "repository": "enuminous/Mushrooms",
+      "default_branch": "main",
+      "tree_sha": "f236e99d5aceb5e6aa478c051db720dc401dbac1",
+      "files": 34,
+      "counts": {
+        "document": 3,
+        "papers_document": 0,
+        "data_or_result": 31,
+        "reproducibility_source": 16,
+        "media": 0,
+        "other": 0
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/Mushrooms.json",
       "fork": false,
       "archived": false
     },

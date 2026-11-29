@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/EFMW",
   "default_branch": "main",
-  "tree_sha": "d57cde0d56596efd83e10670c50b02b46de616a3",
+  "tree_sha": "a5ee2dfa407ba992359bfb0a46b03e573d1ff5dd",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -56,6 +56,26 @@
         "data_or_result"
       ],
       "url": "https://github.com/enuminous/EFMW/blob/main/audits/REPOSITORY-CENSUS-2026-11-13.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "coordination/COORD-001.md",
+      "blob_sha": "c9f2696c47c47ddc8f66cd1b7956dcbe3bf40886",
+      "size_bytes": 2864,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/coordination/COORD-001.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "coordination/Core.lean",
+      "blob_sha": "0bc58e9677e2d8998068a364b7347e7f652bfeb6",
+      "size_bytes": 1044,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/coordination/Core.lean",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

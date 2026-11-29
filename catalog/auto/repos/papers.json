@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "14adf84346ca80980b487781c66d79d2850f0867",
+  "tree_sha": "7074890bfaf5d77e5e197f12540874c7a7801ce1",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -561,6 +561,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "EFMW-COORD-ORION-001-Geometric-Ontology-and-Formal-Coordination-2026-11-29.md",
+      "blob_sha": "df16801df54f22a7966f2d6663b103c9927b0d0b",
+      "size_bytes": 7971,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-COORD-ORION-001-Geometric-Ontology-and-Formal-Coordination-2026-11-29.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "EFMW-Corridors-of-Thought-2026-10-31.md",
       "blob_sha": "b8cfd2297bfed2db0c8ba1bb97f26146c1591d63",
       "size_bytes": 10545,
@@ -747,6 +758,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "EFMW-LOG-001-Foundational-Corrigibility-Under-Recursive-Expansion.md",
+      "blob_sha": "386467f15dc85b5831b2a0020cad0fbae6be52f7",
+      "size_bytes": 7509,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-LOG-001-Foundational-Corrigibility-Under-Recursive-Expansion.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "EFMW-MWI-001-Four-World-Record-Entanglement-Test.md",
       "blob_sha": "09802edf8ad29192c9cf3edaf3a2197a63b68795",
       "size_bytes": 11691,
@@ -755,6 +777,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/EFMW-MWI-001-Four-World-Record-Entanglement-Test.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-ORION-001-MONAD-Foundational-Alignment-2026-11-29.md",
+      "blob_sha": "f76e64e61af89e5b1790937ace590f2069c7cef8",
+      "size_bytes": 3374,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-ORION-001-MONAD-Foundational-Alignment-2026-11-29.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -1075,6 +1108,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/EFMW-Scientific-Validation-Roadmap-2026-11-15.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-Substance-D-From-Logos-to-Uber-Logos-2026-11-28.md",
+      "blob_sha": "bf0099c126ad778588dedfce24360592d160fba0",
+      "size_bytes": 5437,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-Substance-D-From-Logos-to-Uber-Logos-2026-11-28.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2137,6 +2181,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md",
+      "blob_sha": "d8ce3bfa2681a6671ed3f55124616542e9a1136f",
+      "size_bytes": 5151,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "QNET-001-artifacts/CHECKSUMS.sha256",
       "blob_sha": "a348a2d1a6bdb0bb8d4991da8ec0666a21850eda",
       "size_bytes": 1017,
@@ -2293,8 +2348,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "5161aeb8616a5bb006ac93f3094e6f22d3637528",
-      "size_bytes": 66650,
+      "blob_sha": "74ad3e52e523952ab21327555b69cde479c07451",
+      "size_bytes": 68951,
       "kinds": [
         "document",
         "papers_document"
@@ -4555,6 +4610,16 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/research/efmw-int-001-pilot-60/validate.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/efmw-orion-001/run.py",
+      "blob_sha": "cf4d5236d234ffeaa716dd4dea542261a386d085",
+      "size_bytes": 2352,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/efmw-orion-001/run.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

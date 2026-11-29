@@ -1,0 +1,260 @@
+{
+  "repository": "enuminous/Coordination",
+  "default_branch": "main",
+  "tree_sha": "244d5bfdbd71b0a14ccba27882b35ccb3002dc7f",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": ".github/workflows/orion-002.yml",
+      "blob_sha": "efbbe1ad0480587aed249d562bcea59edc1cde32",
+      "size_bytes": 2546,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/.github/workflows/orion-002.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "COORD-001.md",
+      "blob_sha": "c9f2696c47c47ddc8f66cd1b7956dcbe3bf40886",
+      "size_bytes": 2864,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/COORD-001.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Core.lean",
+      "blob_sha": "0bc58e9677e2d8998068a364b7347e7f652bfeb6",
+      "size_bytes": 1044,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/Core.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "c609ab6aeddaa54de0495511fa67a03012df28d3",
+      "size_bytes": 11661,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Orion/Core.lean",
+      "blob_sha": "334e1484f2bb86633ec041d2aa1f6f8f36210c36",
+      "size_bytes": 1532,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/Orion/Core.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Orion/index.html",
+      "blob_sha": "d74cdae7939e12458d191934f2d21ac585dc0537",
+      "size_bytes": 3333,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/Orion/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Orion/ORION-002.md",
+      "blob_sha": "aa7f158a27e3e04a01078fd9b75f1f7a7d292503",
+      "size_bytes": 1587,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/Orion/ORION-002.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Orion/README.md",
+      "blob_sha": "650e14bea6859bd63c0e47dabe8c996f36ae16e4",
+      "size_bytes": 917,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/Orion/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Orion/Standing.lean",
+      "blob_sha": "c59b9aca25ba2c8bbce876c5c6c1466c7c8f9839",
+      "size_bytes": 1952,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/Orion/Standing.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Orion/TriSphere.lean",
+      "blob_sha": "87a7ddc4765878f6ad60139b9b4612043070215a",
+      "size_bytes": 7611,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/Orion/TriSphere.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "0ca7824ba4c40f834caaa9acd62a77eba98a7883",
+      "size_bytes": 7253,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "sources/Alchemy-of-Emergence/formal/AlchemyHarmonics.lean",
+      "blob_sha": "736fd6513686a4ff8e8508f2b4fb6d957a2534ea",
+      "size_bytes": 2637,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/sources/Alchemy-of-Emergence/formal/AlchemyHarmonics.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "sources/Emergentology/Emergentology/Core.lean",
+      "blob_sha": "97da000217c6213e380a264c091d24e10c1b180f",
+      "size_bytes": 2073,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/sources/Emergentology/Emergentology/Core.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "sources/manifest.json",
+      "blob_sha": "91fdd6cf269dfd323444a56a5d2d1904b53ac90e",
+      "size_bytes": 3337,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/sources/manifest.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "sources/Oroboros/formal/Oroboros.lean",
+      "blob_sha": "ee4d3423b6042a20a712b919754501a5324f0e9d",
+      "size_bytes": 5127,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/sources/Oroboros/formal/Oroboros.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "sources/Oroboros/RequestProject/Main.lean",
+      "blob_sha": "308f9cfb58cc562160bcd62ba1e20174f161311d",
+      "size_bytes": 563,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/sources/Oroboros/RequestProject/Main.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "sources/Oroboros/RequestProject/Oroboros.lean",
+      "blob_sha": "e87e26b541364b8336ca1df203acf2d61d0a8861",
+      "size_bytes": 20622,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/sources/Oroboros/RequestProject/Oroboros.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "sources/papers/formal/bsd-parity/BSDImprovements/CurveImage.lean",
+      "blob_sha": "65620adaf231f7728eb84e52e892775ffd8b5704",
+      "size_bytes": 4858,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/sources/papers/formal/bsd-parity/BSDImprovements/CurveImage.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "sources/papers/formal/bsd-parity/BSDImprovements/FiniteCurve.lean",
+      "blob_sha": "d5bce67e540ee46453c2d486260dea8a1b9fb383",
+      "size_bytes": 9322,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/sources/papers/formal/bsd-parity/BSDImprovements/FiniteCurve.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "sources/papers/formal/bsd-parity/BSDImprovements/FixedInvariants.lean",
+      "blob_sha": "cc80ae67cc3289d52b7a2213cd9694e445ea7eb1",
+      "size_bytes": 3393,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/sources/papers/formal/bsd-parity/BSDImprovements/FixedInvariants.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "sources/papers/formal/bsd-parity/BSDImprovements/JoinedPrimes.lean",
+      "blob_sha": "e1e4e8aa5bc7c448e88dad15b2e50eff7c1032e0",
+      "size_bytes": 3756,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/sources/papers/formal/bsd-parity/BSDImprovements/JoinedPrimes.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "sources/papers/formal/efmw-local-repair/Core.lean",
+      "blob_sha": "50a802ac4a65208f5ee13d444d159cc4314000df",
+      "size_bytes": 5245,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/sources/papers/formal/efmw-local-repair/Core.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "sources/papers/formal/efmw-local-repair/lakefile.lean",
+      "blob_sha": "21c844096aed0f54299e3ff957977427131ce36a",
+      "size_bytes": 242,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/sources/papers/formal/efmw-local-repair/lakefile.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "sources/papers/research/efmw-c1-rel-001/sources/constants/Core.lean",
+      "blob_sha": "d19305daf4e570a09355e630f1c2502fedac483a",
+      "size_bytes": 2991,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/sources/papers/research/efmw-c1-rel-001/sources/constants/Core.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "sources/papers/research/rotation-convergence-001/RotationBridge.lean",
+      "blob_sha": "60e76fb61cd1170b7121a2638fdf589c60c2e715",
+      "size_bytes": 1025,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Coordination/blob/main/sources/papers/research/rotation-convergence-001/RotationBridge.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

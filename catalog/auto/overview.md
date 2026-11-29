@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-11-28T22:31:06+00:00 UTC  
+**Generated:** 2026-11-29T22:44:38+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
-**Discovered:** 173 repositories; 171 complete; 0 stale; 2 incomplete.
-**Inventory:** 144329 files, 9207 documents, 30464 data/result candidates, 119874 reproducibility-source candidates.
+**Discovered:** 175 repositories; 173 complete; 0 stale; 2 incomplete.
+**Inventory:** 144396 files, 9222 documents, 30495 data/result candidates, 119909 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 663 | 344 | 183 | 92 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 669 | 349 | 183 | 93 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
 | [alex-mrtb-verify-bundle](https://github.com/enuminous/alex-mrtb-verify-bundle) | 106 | 15 | 15 | 11 | COMPLETE | [Files](repos/alex-mrtb-verify-bundle.json) |
@@ -54,6 +54,7 @@
 | [Cognitive-Rights](https://github.com/enuminous/Cognitive-Rights) | 31 | 22 | 1 | 5 | COMPLETE | [Files](repos/Cognitive-Rights.json) |
 | [Coherence-Lab](https://github.com/enuminous/Coherence-Lab) | 4 | 3 | 1 | 0 | COMPLETE | [Files](repos/Coherence-Lab.json) |
 | [Coherence-Prediction-Engine](https://github.com/enuminous/Coherence-Prediction-Engine) | 107 | 34 | 28 | 19 | COMPLETE | [Files](repos/Coherence-Prediction-Engine.json) |
+| [Coordination](https://github.com/enuminous/Coordination) | 25 | 6 | 0 | 17 | COMPLETE | [Files](repos/Coordination.json) |
 | [Cosmology](https://github.com/enuminous/Cosmology) | 269 | 24 | 152 | 32 | COMPLETE | [Files](repos/Cosmology.json) |
 | [Crab](https://github.com/enuminous/Crab) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Crab.json) |
 | [Crocodile](https://github.com/enuminous/Crocodile) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Crocodile.json) |
@@ -64,7 +65,7 @@
 | [Dragon](https://github.com/enuminous/Dragon) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Dragon.json) |
 | [Dude-Physics](https://github.com/enuminous/Dude-Physics) | 31 | 17 | 1 | 6 | COMPLETE | [Files](repos/Dude-Physics.json) |
 | [Eagle](https://github.com/enuminous/Eagle) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Eagle.json) |
-| [EFMW](https://github.com/enuminous/EFMW) | 39 | 12 | 10 | 8 | COMPLETE | [Files](repos/EFMW.json) |
+| [EFMW](https://github.com/enuminous/EFMW) | 41 | 13 | 10 | 9 | COMPLETE | [Files](repos/EFMW.json) |
 | [EFMW-108-Minute-Tests](https://github.com/enuminous/EFMW-108-Minute-Tests) | 15 | 7 | 5 | 5 | COMPLETE | [Files](repos/EFMW-108-Minute-Tests.json) |
 | [EFMW-ATC-Monitor](https://github.com/enuminous/EFMW-ATC-Monitor) | 5 | 5 | 1 | 0 | COMPLETE | [Files](repos/EFMW-ATC-Monitor.json) |
 | [EFMW-Axioms](https://github.com/enuminous/EFMW-Axioms) | 14 | 4 | 3 | 5 | COMPLETE | [Files](repos/EFMW-Axioms.json) |
@@ -131,6 +132,7 @@
 | [Moth](https://github.com/enuminous/Moth) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Moth.json) |
 | [MultiValuedClassicalAction-Lean4](https://github.com/enuminous/MultiValuedClassicalAction-Lean4) | 10 | 2 | 3 | 3 | COMPLETE | [Files](repos/MultiValuedClassicalAction-Lean4.json) |
 | [Multiverse-Simulator](https://github.com/enuminous/Multiverse-Simulator) | 105 | 38 | 13 | 19 | COMPLETE | [Files](repos/Multiverse-Simulator.json) |
+| [Mushrooms](https://github.com/enuminous/Mushrooms) | 34 | 3 | 31 | 16 | COMPLETE | [Files](repos/Mushrooms.json) |
 | [Music-of-the-Spheres](https://github.com/enuminous/Music-of-the-Spheres) | 17 | 6 | 0 | 4 | COMPLETE | [Files](repos/Music-of-the-Spheres.json) |
 | [New-Eden](https://github.com/enuminous/New-Eden) | 7 | 1 | 2 | 5 | COMPLETE | [Files](repos/New-Eden.json) |
 | [Nightengale](https://github.com/enuminous/Nightengale) | 11 | 4 | 1 | 3 | COMPLETE | [Files](repos/Nightengale.json) |

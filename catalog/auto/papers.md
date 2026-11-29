@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-11-28T22:31:06+00:00
+**Snapshot:** 2026-11-29T22:44:38+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -33,6 +33,7 @@
 | EFMW-BIO-001-Cellular-Memory-Negative-Result.md | 24925 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-BIO-001-Cellular-Memory-Negative-Result.md) |
 | EFMW-C1-OBS-001-From-Action-to-Observable-2026-11-14.md | 16891 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-C1-OBS-001-From-Action-to-Observable-2026-11-14.md) |
 | EFMW-C1-Scalar-Continuum-Bridge.md | 30088 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-C1-Scalar-Continuum-Bridge.md) |
+| EFMW-COORD-ORION-001-Geometric-Ontology-and-Formal-Coordination-2026-11-29.md | 7971 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-COORD-ORION-001-Geometric-Ontology-and-Formal-Coordination-2026-11-29.md) |
 | EFMW-Corridors-of-Thought-2026-10-31.md | 10545 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Corridors-of-Thought-2026-10-31.md) |
 | EFMW-CS-001-False-Alarms-and-Contextual-Warrant-2026-11-28.md | 10828 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-CS-001-False-Alarms-and-Contextual-Warrant-2026-11-28.md) |
 | EFMW-CX-001-Complexity-of-EFMW-and-Physical-Frameworks.md | 49704 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-CX-001-Complexity-of-EFMW-and-Physical-Frameworks.md) |
@@ -46,7 +47,9 @@
 | EFMW-HYP-001B/README.md | 1624 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-HYP-001B/README.md) |
 | EFMW-HYP-001B/requirements.txt | 27 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-HYP-001B/requirements.txt) |
 | EFMW-INT-001-Preregistered-Audit-Benchmark-Protocol-2026-11-13.md | 12120 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-INT-001-Preregistered-Audit-Benchmark-Protocol-2026-11-13.md) |
+| EFMW-LOG-001-Foundational-Corrigibility-Under-Recursive-Expansion.md | 7509 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-LOG-001-Foundational-Corrigibility-Under-Recursive-Expansion.md) |
 | EFMW-MWI-001-Four-World-Record-Entanglement-Test.md | 11691 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-MWI-001-Four-World-Record-Entanglement-Test.md) |
+| EFMW-ORION-001-MONAD-Foundational-Alignment-2026-11-29.md | 3374 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-ORION-001-MONAD-Foundational-Alignment-2026-11-29.md) |
 | EFMW-Physical-Computation-Hypothesis.md | 15292 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Physical-Computation-Hypothesis.md) |
 | EFMW-Physical-Validation-Attempt-001-Phase-Vorticity-2026-11-03.md | 3496 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Physical-Validation-Attempt-001-Phase-Vorticity-2026-11-03.md) |
 | EFMW-Physical-Validation-Attempt-003-Canonical-Action-2026-11-03.md | 2827 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Physical-Validation-Attempt-003-Canonical-Action-2026-11-03.md) |
@@ -75,6 +78,7 @@
 | EFMW-Quantum-Gravity-Microscopic-Constraint-Obstruction-QST-001-QG-030-2026-11-27.md | 34906 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Quantum-Gravity-Microscopic-Constraint-Obstruction-QST-001-QG-030-2026-11-27.md) |
 | EFMW-RP-001-Bubble-Memory-Detection-and-Identifiability.md | 34251 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-RP-001-Bubble-Memory-Detection-and-Identifiability.md) |
 | EFMW-Scientific-Validation-Roadmap-2026-11-15.md | 35435 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Scientific-Validation-Roadmap-2026-11-15.md) |
+| EFMW-Substance-D-From-Logos-to-Uber-Logos-2026-11-28.md | 5437 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Substance-D-From-Logos-to-Uber-Logos-2026-11-28.md) |
 | EFMW-TLON-001-002-Tlonification-Simulation-and-Self-Assessment-2026-11-25.md | 5657 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-TLON-001-002-Tlonification-Simulation-and-Self-Assessment-2026-11-25.md) |
 | EFMW-TLON-AUDIT-001-Ontological-Zoo-2026-11-25.md | 9098 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-TLON-AUDIT-001-Ontological-Zoo-2026-11-25.md) |
 | EFMW-Zoo-R001-Primordial-Recursion-Boundary.md | 12079 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Zoo-R001-Primordial-Recursion-Boundary.md) |
@@ -138,12 +142,13 @@
 | OPH_FINITE_LATTICE_PROGRESS_AND_FORMALIZATION.md | 16782 | [Open](https://github.com/enuminous/papers/blob/main/OPH_FINITE_LATTICE_PROGRESS_AND_FORMALIZATION.md) |
 | Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md | 25267 | [Open](https://github.com/enuminous/papers/blob/main/Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md) |
 | Physlib-Maxwell-Full-Zoo-Audit-2026-11-16.md | 15082 | [Open](https://github.com/enuminous/papers/blob/main/Physlib-Maxwell-Full-Zoo-Audit-2026-11-16.md) |
+| QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md | 5151 | [Open](https://github.com/enuminous/papers/blob/main/QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md) |
 | QNET-001-artifacts/PROTOCOL.md | 6652 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/PROTOCOL.md) |
 | QNET-001-artifacts/README.md | 15652 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/README.md) |
 | QNET-001-artifacts/requirements.txt | 79 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/requirements.txt) |
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
-| README.md | 66650 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 68951 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | research/cl33-review-2026-10-25/README.md | 2709 | [Open](https://github.com/enuminous/papers/blob/main/research/cl33-review-2026-10-25/README.md) |
 | research/cmb-alignment/nonzero-vorticity/v1/DERIVATION.md | 17260 | [Open](https://github.com/enuminous/papers/blob/main/research/cmb-alignment/nonzero-vorticity/v1/DERIVATION.md) |
@@ -352,4 +357,4 @@
 | WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md | 15106 | [Open](https://github.com/enuminous/papers/blob/main/WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md) |
 | WORLD-GRID-005-Equal-Budget-Negative-Result.md | 11723 | [Open](https://github.com/enuminous/papers/blob/main/WORLD-GRID-005-Equal-Budget-Negative-Result.md) |
 
-**Document-like files listed:** 344
+**Document-like files listed:** 349

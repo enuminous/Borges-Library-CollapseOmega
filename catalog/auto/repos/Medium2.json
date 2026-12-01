@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Medium2",
   "default_branch": "main",
-  "tree_sha": "218eb3486e7302c348587c3fc8df112d4e21b07e",
+  "tree_sha": "47390736b85325fb3c0fb470f7ed9f7c45feec23",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -10077,12 +10077,22 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "6531b70c14df661d9fc65b942eb0ff267b4a2afa",
-      "size_bytes": 2648,
+      "blob_sha": "c30383431f8c28595e6156d79946ad477f003c97",
+      "size_bytes": 3119,
       "kinds": [
         "document"
       ],
       "url": "https://github.com/enuminous/Medium2/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "RESEARCH_CORRECTIONS_2026-11-30.md",
+      "blob_sha": "38d4fd6684b0d29cea8c4d41d8b25083c45a8cb5",
+      "size_bytes": 3643,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Medium2/blob/main/RESEARCH_CORRECTIONS_2026-11-30.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     }
   ]

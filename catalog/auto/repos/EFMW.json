@@ -1,11 +1,31 @@
 {
   "repository": "enuminous/EFMW",
   "default_branch": "main",
-  "tree_sha": "a5ee2dfa407ba992359bfb0a46b03e573d1ff5dd",
+  "tree_sha": "f44419ee0c58f58a7743872ea117a326f11cecf4",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
   "files": [
+    {
+      "path": ".github/workflows/master-pnp.yml",
+      "blob_sha": "586cc482d25cf85edbc1d8b49958841872987f26",
+      "size_bytes": 1181,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/.github/workflows/master-pnp.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/pnp-escape.yml",
+      "blob_sha": "8a48043923a2b05c16bba8182be4f19efbff2282",
+      "size_bytes": 672,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/.github/workflows/pnp-escape.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
     {
       "path": ".github/workflows/review.yml",
       "blob_sha": "454a7236f682826f2f26746c4327824b86eacb7d",
@@ -126,6 +146,96 @@
         "document"
       ],
       "url": "https://github.com/enuminous/EFMW/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "master-engine/ingest.py",
+      "blob_sha": "263f74ec5375e39eacdbeea67f07891552e406d6",
+      "size_bytes": 7591,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/master-engine/ingest.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "master-engine/instance.cnf",
+      "blob_sha": "d2166ea28dcb3ada7bf65a2aeb4460a1e12ce704",
+      "size_bytes": 712,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/master-engine/instance.cnf",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "master-engine/protocol.json",
+      "blob_sha": "d603e0c107d71278879b99d29910c23b21608eba",
+      "size_bytes": 994,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/master-engine/protocol.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "master-engine/README.md",
+      "blob_sha": "fe3a841dfdde285d40140979a1bae725a210f531",
+      "size_bytes": 2341,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/master-engine/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "master-engine/repositories.json",
+      "blob_sha": "6acacc951a0effcf1d4743782b4e5e5280a89028",
+      "size_bytes": 23898,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/master-engine/repositories.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "master-engine/result.json",
+      "blob_sha": "7269e01741a621599fc170ae3f1bdad32c6bc864",
+      "size_bytes": 1723,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/master-engine/result.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "master-engine/round.js",
+      "blob_sha": "1b56a862f72d9db577c4fc408bbbf1426666ac01",
+      "size_bytes": 3203,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/master-engine/round.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "master-engine/source-map.json",
+      "blob_sha": "c01debb808fbe518287c85fa8e227eefbe413a00",
+      "size_bytes": 1333,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/master-engine/source-map.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "master-engine/THEOREM.md",
+      "blob_sha": "b15e1d8dae6587c66a26097f5a2db66c8e22a389",
+      "size_bytes": 4129,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/master-engine/THEOREM.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -262,8 +372,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "8733038b8218f946d82350282209ba07df636a63",
-      "size_bytes": 9514,
+      "blob_sha": "a1a3f40519356757044d404bc4986e7b01591fde",
+      "size_bytes": 10101,
       "kinds": [
         "document"
       ],
@@ -292,12 +402,62 @@
     },
     {
       "path": "REPOSITORY_NAVIGATION.md",
-      "blob_sha": "10b26caa727f27825173bb489c44d0332b1602a1",
-      "size_bytes": 18208,
+      "blob_sha": "88dd0a3461079d5b2c54cc12c912666b861ed8aa",
+      "size_bytes": 19298,
       "kinds": [
         "document"
       ],
       "url": "https://github.com/enuminous/EFMW/blob/main/REPOSITORY_NAVIGATION.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/pnp-escape/ESC-001.md",
+      "blob_sha": "a2a3f5789ba6d98d393ee4415b165b66b54ab797",
+      "size_bytes": 5075,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/research/pnp-escape/ESC-001.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/pnp-escape/escape.js",
+      "blob_sha": "d6668e2a9440c3757464092f8b21096f07d61f13",
+      "size_bytes": 2568,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/research/pnp-escape/escape.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/pnp-escape/protocol.json",
+      "blob_sha": "3380193513d875d3b827eef621c171c26b4ed26e",
+      "size_bytes": 4556,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/research/pnp-escape/protocol.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/pnp-escape/README.md",
+      "blob_sha": "25ec3cb1ae526dc6262d32d7274cac7df8f92e8b",
+      "size_bytes": 9980,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/research/pnp-escape/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/pnp-escape/result.json",
+      "blob_sha": "d242e5edbb3091dcaaef098f30a9374048c65ca0",
+      "size_bytes": 2256,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/research/pnp-escape/result.json",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -318,6 +478,26 @@
         "document"
       ],
       "url": "https://github.com/enuminous/EFMW/blob/main/review/BIANCHI_REVIEW.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "review/error-propagation-register.json",
+      "blob_sha": "054734a58027db7584f30d6f3115d4db0a11b4f9",
+      "size_bytes": 7119,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/review/error-propagation-register.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md",
+      "blob_sha": "2cb0255866f2cd83c3c958ff0f14514b621f90b3",
+      "size_bytes": 9517,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -342,8 +522,8 @@
     },
     {
       "path": "review/RESEARCH_DEPENDENCIES.md",
-      "blob_sha": "4d087bfd973788d21590d828f6739e815a5a8391",
-      "size_bytes": 4960,
+      "blob_sha": "878331edcb4e3128f2aa3d6cb3df975e9ee5bd11",
+      "size_bytes": 5367,
       "kinds": [
         "document"
       ],

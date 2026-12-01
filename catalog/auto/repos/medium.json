@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/medium",
   "default_branch": "main",
-  "tree_sha": "20c70372ef186009222b29189031b4f7390346ed",
+  "tree_sha": "f28a5964c262cf90cea57f0de17e332fb2181ceb",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -11100,12 +11100,22 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "7f61f5f9aa5907606c89253fc1825fc19f22b91d",
-      "size_bytes": 2656,
+      "blob_sha": "16c6d600d4c7a39c7fd89a1d0945424df6ec1b44",
+      "size_bytes": 3127,
       "kinds": [
         "document"
       ],
       "url": "https://github.com/enuminous/medium/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "RESEARCH_CORRECTIONS_2026-11-30.md",
+      "blob_sha": "d66fe9fdd40d562f8f69cd012282e6960f35e0fe",
+      "size_bytes": 3595,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/medium/blob/main/RESEARCH_CORRECTIONS_2026-11-30.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     }
   ]

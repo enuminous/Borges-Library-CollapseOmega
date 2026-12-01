@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-11-29T22:44:38+00:00
+**Snapshot:** 2026-12-01T07:04:23+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -142,13 +142,13 @@
 | OPH_FINITE_LATTICE_PROGRESS_AND_FORMALIZATION.md | 16782 | [Open](https://github.com/enuminous/papers/blob/main/OPH_FINITE_LATTICE_PROGRESS_AND_FORMALIZATION.md) |
 | Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md | 25267 | [Open](https://github.com/enuminous/papers/blob/main/Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md) |
 | Physlib-Maxwell-Full-Zoo-Audit-2026-11-16.md | 15082 | [Open](https://github.com/enuminous/papers/blob/main/Physlib-Maxwell-Full-Zoo-Audit-2026-11-16.md) |
-| QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md | 5151 | [Open](https://github.com/enuminous/papers/blob/main/QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md) |
+| QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md | 5698 | [Open](https://github.com/enuminous/papers/blob/main/QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md) |
 | QNET-001-artifacts/PROTOCOL.md | 6652 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/PROTOCOL.md) |
 | QNET-001-artifacts/README.md | 15652 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/README.md) |
 | QNET-001-artifacts/requirements.txt | 79 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/requirements.txt) |
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
-| README.md | 68951 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 69566 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | research/cl33-review-2026-10-25/README.md | 2709 | [Open](https://github.com/enuminous/papers/blob/main/research/cl33-review-2026-10-25/README.md) |
 | research/cmb-alignment/nonzero-vorticity/v1/DERIVATION.md | 17260 | [Open](https://github.com/enuminous/papers/blob/main/research/cmb-alignment/nonzero-vorticity/v1/DERIVATION.md) |

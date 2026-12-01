@@ -1,11 +1,11 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-11-29T22:44:38+00:00 UTC  
+**Generated:** 2026-12-01T07:04:23+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
-**Discovered:** 175 repositories; 173 complete; 0 stale; 2 incomplete.
-**Inventory:** 144396 files, 9222 documents, 30495 data/result candidates, 119909 reproducibility-source candidates.
+**Discovered:** 177 repositories; 175 complete; 0 stale; 2 incomplete.
+**Inventory:** 144454 files, 9245 documents, 30503 data/result candidates, 119922 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
@@ -65,10 +65,11 @@
 | [Dragon](https://github.com/enuminous/Dragon) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Dragon.json) |
 | [Dude-Physics](https://github.com/enuminous/Dude-Physics) | 31 | 17 | 1 | 6 | COMPLETE | [Files](repos/Dude-Physics.json) |
 | [Eagle](https://github.com/enuminous/Eagle) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Eagle.json) |
-| [EFMW](https://github.com/enuminous/EFMW) | 41 | 13 | 10 | 9 | COMPLETE | [Files](repos/EFMW.json) |
+| [EFMW](https://github.com/enuminous/EFMW) | 59 | 18 | 12 | 12 | COMPLETE | [Files](repos/EFMW.json) |
 | [EFMW-108-Minute-Tests](https://github.com/enuminous/EFMW-108-Minute-Tests) | 15 | 7 | 5 | 5 | COMPLETE | [Files](repos/EFMW-108-Minute-Tests.json) |
 | [EFMW-ATC-Monitor](https://github.com/enuminous/EFMW-ATC-Monitor) | 5 | 5 | 1 | 0 | COMPLETE | [Files](repos/EFMW-ATC-Monitor.json) |
 | [EFMW-Axioms](https://github.com/enuminous/EFMW-Axioms) | 14 | 4 | 3 | 5 | COMPLETE | [Files](repos/EFMW-Axioms.json) |
+| [EFMW-Cassandra-Effect](https://github.com/enuminous/EFMW-Cassandra-Effect) | 18 | 5 | 3 | 6 | COMPLETE | [Files](repos/EFMW-Cassandra-Effect.json) |
 | [EFMW-Constants-Problem](https://github.com/enuminous/EFMW-Constants-Problem) | 18 | 6 | 4 | 6 | COMPLETE | [Files](repos/EFMW-Constants-Problem.json) |
 | [EFMW-CTX-001b](https://github.com/enuminous/EFMW-CTX-001b) | 16 | 7 | 4 | 2 | COMPLETE | [Files](repos/EFMW-CTX-001b.json) |
 | [efmw-equation-review](https://github.com/enuminous/efmw-equation-review) | 24 | 4 | 5 | 4 | COMPLETE | [Files](repos/efmw-equation-review.json) |
@@ -91,7 +92,7 @@
 | [Extrauniversal-Warren-Report](https://github.com/enuminous/Extrauniversal-Warren-Report) | 43 | 28 | 12 | 4 | COMPLETE | [Files](repos/Extrauniversal-Warren-Report.json) |
 | [Falcon](https://github.com/enuminous/Falcon) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Falcon.json) |
 | [fieldcore](https://github.com/enuminous/fieldcore) | 37 | 30 | 0 | 3 | COMPLETE | [Files](repos/fieldcore.json) |
-| [FieldSpace](https://github.com/enuminous/FieldSpace) | 37 | 15 | 14 | 11 | COMPLETE | [Files](repos/FieldSpace.json) |
+| [FieldSpace](https://github.com/enuminous/FieldSpace) | 38 | 16 | 14 | 11 | COMPLETE | [Files](repos/FieldSpace.json) |
 | [Fox](https://github.com/enuminous/Fox) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Fox.json) |
 | [Gecko](https://github.com/enuminous/Gecko) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Gecko.json) |
 | [Geometry](https://github.com/enuminous/Geometry) | 15 | 5 | 1 | 5 | COMPLETE | [Files](repos/Geometry.json) |
@@ -103,6 +104,7 @@
 | [Hive](https://github.com/enuminous/Hive) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Hive.json) |
 | [Horse](https://github.com/enuminous/Horse) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Horse.json) |
 | [I-Have-Guts](https://github.com/enuminous/I-Have-Guts) | 16 | 6 | 4 | 5 | COMPLETE | [Files](repos/I-Have-Guts.json) |
+| [Imperium](https://github.com/enuminous/Imperium) | 17 | 9 | 3 | 4 | COMPLETE | [Files](repos/Imperium.json) |
 | [Information-Tensor](https://github.com/enuminous/Information-Tensor) | 66 | 21 | 25 | 11 | COMPLETE | [Files](repos/Information-Tensor.json) |
 | [Invisible-Caterpillar](https://github.com/enuminous/Invisible-Caterpillar) | 114 | 7 | 8 | 4 | COMPLETE | [Files](repos/Invisible-Caterpillar.json) |
 | [Jacobian](https://github.com/enuminous/Jacobian) | 51 | 24 | 43 | 10 | COMPLETE | [Files](repos/Jacobian.json) |
@@ -115,9 +117,9 @@
 | [Magpie](https://github.com/enuminous/Magpie) | 15 | 8 | 2 | 5 | COMPLETE | [Files](repos/Magpie.json) |
 | [Mantis](https://github.com/enuminous/Mantis) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Mantis.json) |
 | [math-Sat3](https://github.com/enuminous/math-Sat3) | 6 | 3 | 4 | 0 | COMPLETE | [Files](repos/math-Sat3.json) |
-| [Mathematics-and-Elite-Squad-Dynamics](https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics) | 48 | 29 | 0 | 0 | COMPLETE | [Files](repos/Mathematics-and-Elite-Squad-Dynamics.json) |
-| [medium](https://github.com/enuminous/medium) | 1102 | 1101 | 82 | 0 | COMPLETE | [Files](repos/medium.json) |
-| [Medium2](https://github.com/enuminous/Medium2) | 1004 | 1003 | 39 | 0 | COMPLETE | [Files](repos/Medium2.json) |
+| [Mathematics-and-Elite-Squad-Dynamics](https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics) | 50 | 30 | 0 | 0 | COMPLETE | [Files](repos/Mathematics-and-Elite-Squad-Dynamics.json) |
+| [medium](https://github.com/enuminous/medium) | 1103 | 1102 | 82 | 0 | COMPLETE | [Files](repos/medium.json) |
+| [Medium2](https://github.com/enuminous/Medium2) | 1005 | 1004 | 39 | 0 | COMPLETE | [Files](repos/Medium2.json) |
 | [Medium3](https://github.com/enuminous/Medium3) | 311 | 311 | 11 | 0 | COMPLETE | [Files](repos/Medium3.json) |
 | [meta-meme](https://github.com/enuminous/meta-meme) | 123 | 93 | 0 | 10 | COMPLETE | [Files](repos/meta-meme.json) |
 | [Millie-01](https://github.com/enuminous/Millie-01) | 63 | 17 | 15 | 14 | COMPLETE | [Files](repos/Millie-01.json) |

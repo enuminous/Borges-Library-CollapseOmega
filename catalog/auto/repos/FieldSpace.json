@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/FieldSpace",
   "default_branch": "main",
-  "tree_sha": "4f994c45c319b44eaa43133280a7671e768da87c",
+  "tree_sha": "06869b9e4344f8eeb78abf4f1ce6229facd59ff0",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -87,6 +87,16 @@
         "document"
       ],
       "url": "https://github.com/enuminous/FieldSpace/blob/main/COMMENTARY.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "CORRIGENDUM_2026-11-30.md",
+      "blob_sha": "bd681fc985c3992afc47deb1a55ef0a9ab400520",
+      "size_bytes": 2409,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/FieldSpace/blob/main/CORRIGENDUM_2026-11-30.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -232,8 +242,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "b0f682342b355585ee06ecf0c4d593231b697da6",
-      "size_bytes": 14268,
+      "blob_sha": "b861888f41e31bc9d35ef1ebc61d0ccad3cb817a",
+      "size_bytes": 14739,
       "kinds": [
         "document"
       ],

@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-11-29T22:44:38+00:00",
+  "generated_at_utc": "2026-12-01T07:04:23+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
-  "repositories_found": 175,
-  "complete_repositories": 173,
+  "repositories_found": 177,
+  "complete_repositories": 175,
   "stale_repositories": 0,
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9222,
+    "document": 9245,
     "papers_document": 349,
-    "data_or_result": 30495,
-    "reproducibility_source": 119909,
-    "media": 2073,
-    "other": 10962,
-    "files": 144396
+    "data_or_result": 30503,
+    "reproducibility_source": 119922,
+    "media": 2074,
+    "other": 10977,
+    "files": 144454
   },
   "errors": [
     {
@@ -34,7 +34,7 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "7074890bfaf5d77e5e197f12540874c7a7801ce1",
+      "tree_sha": "ec7f9c3be72d10a5172ab642d1fbd4fd3adde703",
       "files": 669,
       "counts": {
         "document": 349,
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "6ae1a44cc20768bddec926a65c70952d85bf60db",
+      "tree_sha": "9164b92c38ab7638364391c68b08d805c00720d3",
       "files": 20,
       "counts": {
         "document": 10,
@@ -851,7 +851,7 @@
       "name": "Coordination",
       "repository": "enuminous/Coordination",
       "default_branch": "main",
-      "tree_sha": "244d5bfdbd71b0a14ccba27882b35ccb3002dc7f",
+      "tree_sha": "f439d696c35bbe73841fc96d381fec8206e222c0",
       "files": 25,
       "counts": {
         "document": 6,
@@ -1060,15 +1060,15 @@
       "name": "EFMW",
       "repository": "enuminous/EFMW",
       "default_branch": "main",
-      "tree_sha": "a5ee2dfa407ba992359bfb0a46b03e573d1ff5dd",
-      "files": 41,
+      "tree_sha": "f44419ee0c58f58a7743872ea117a326f11cecf4",
+      "files": 59,
       "counts": {
-        "document": 13,
+        "document": 18,
         "papers_document": 0,
-        "data_or_result": 10,
-        "reproducibility_source": 9,
+        "data_or_result": 12,
+        "reproducibility_source": 12,
         "media": 0,
-        "other": 13
+        "other": 21
       },
       "status": "COMPLETE",
       "inventory": "repos/EFMW.json",
@@ -1117,7 +1117,7 @@
       "name": "EFMW-Axioms",
       "repository": "enuminous/EFMW-Axioms",
       "default_branch": "main",
-      "tree_sha": "b71476ce856a17a92a4dbc8d8a2a00d16c52c172",
+      "tree_sha": "48a146756262f1fc9feb6ae4782483ad7d1fcbe9",
       "files": 14,
       "counts": {
         "document": 4,
@@ -1129,6 +1129,25 @@
       },
       "status": "COMPLETE",
       "inventory": "repos/EFMW-Axioms.json",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "EFMW-Cassandra-Effect",
+      "repository": "enuminous/EFMW-Cassandra-Effect",
+      "default_branch": "main",
+      "tree_sha": "a98a8aa44657e3e69fd095674e63789277ff86e9",
+      "files": 18,
+      "counts": {
+        "document": 5,
+        "papers_document": 0,
+        "data_or_result": 3,
+        "reproducibility_source": 6,
+        "media": 0,
+        "other": 5
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/EFMW-Cassandra-Effect.json",
       "fork": false,
       "archived": false
     },
@@ -1193,7 +1212,7 @@
       "name": "EFMW-EXP-001",
       "repository": "enuminous/EFMW-EXP-001",
       "default_branch": "main",
-      "tree_sha": "c955ba9bbb7339b04d6e6699f75649cda2c67ea3",
+      "tree_sha": "628f860d3ed8d2ecd46896a45793547d0a6daad9",
       "files": 62,
       "counts": {
         "document": 31,
@@ -1231,7 +1250,7 @@
       "name": "EFMW-FULL",
       "repository": "enuminous/EFMW-FULL",
       "default_branch": "main",
-      "tree_sha": "df1117ebb00d7de5b89cece5af67943a6cfde9c5",
+      "tree_sha": "cad0eb3c6ce19a45e7e906828d30dae68f0b08d5",
       "files": 46,
       "counts": {
         "document": 29,
@@ -1402,7 +1421,7 @@
       "name": "EFMW-Scientific-Claims",
       "repository": "enuminous/EFMW-Scientific-Claims",
       "default_branch": "main",
-      "tree_sha": "20ec597765b83f6f70f0c2ea5c0642c33d3c0d31",
+      "tree_sha": "6f8cb842e79e260b82946a3d9fccf4e46041f04a",
       "files": 10,
       "counts": {
         "document": 4,
@@ -1421,7 +1440,7 @@
       "name": "EFMW_Post156_Zoo_Audit",
       "repository": "enuminous/EFMW_Post156_Zoo_Audit",
       "default_branch": "main",
-      "tree_sha": "fd4ac30ffdbb44c78e7ea69e2424beaa9f3fdb93",
+      "tree_sha": "12907c58c851b70be7a4d9c62547b9feacfb6bfe",
       "files": 107,
       "counts": {
         "document": 36,
@@ -1440,7 +1459,7 @@
       "name": "Einsteinian-156-Aristotle",
       "repository": "enuminous/Einsteinian-156-Aristotle",
       "default_branch": "main",
-      "tree_sha": "4a6f0c97c2f9302cbdc1c9940e8588a5c884f404",
+      "tree_sha": "366240dcd97255a8f9d04ecf92dcc2223d70ab98",
       "files": 29,
       "counts": {
         "document": 13,
@@ -1554,10 +1573,10 @@
       "name": "FieldSpace",
       "repository": "enuminous/FieldSpace",
       "default_branch": "main",
-      "tree_sha": "4f994c45c319b44eaa43133280a7671e768da87c",
-      "files": 37,
+      "tree_sha": "06869b9e4344f8eeb78abf4f1ce6229facd59ff0",
+      "files": 38,
       "counts": {
-        "document": 15,
+        "document": 16,
         "papers_document": 0,
         "data_or_result": 14,
         "reproducibility_source": 11,
@@ -1775,6 +1794,25 @@
       },
       "status": "COMPLETE",
       "inventory": "repos/I-Have-Guts.json",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Imperium",
+      "repository": "enuminous/Imperium",
+      "default_branch": "main",
+      "tree_sha": "d4a8cd9cee9c4b75375186a14a4717b47e95746a",
+      "files": 17,
+      "counts": {
+        "document": 9,
+        "papers_document": 0,
+        "data_or_result": 3,
+        "reproducibility_source": 4,
+        "media": 0,
+        "other": 2
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/Imperium.json",
       "fork": false,
       "archived": false
     },
@@ -2010,14 +2048,14 @@
       "name": "Mathematics-and-Elite-Squad-Dynamics",
       "repository": "enuminous/Mathematics-and-Elite-Squad-Dynamics",
       "default_branch": "main",
-      "tree_sha": "14141df4dc6697945742aebe3058e184f06018e6",
-      "files": 48,
+      "tree_sha": "0fc950054c98a763eb39aea59802b5ad60baa6c0",
+      "files": 50,
       "counts": {
-        "document": 29,
+        "document": 30,
         "papers_document": 0,
         "data_or_result": 0,
         "reproducibility_source": 0,
-        "media": 19,
+        "media": 20,
         "other": 0
       },
       "status": "COMPLETE",
@@ -2029,10 +2067,10 @@
       "name": "medium",
       "repository": "enuminous/medium",
       "default_branch": "main",
-      "tree_sha": "20c70372ef186009222b29189031b4f7390346ed",
-      "files": 1102,
+      "tree_sha": "f28a5964c262cf90cea57f0de17e332fb2181ceb",
+      "files": 1103,
       "counts": {
-        "document": 1101,
+        "document": 1102,
         "papers_document": 0,
         "data_or_result": 82,
         "reproducibility_source": 0,
@@ -2048,10 +2086,10 @@
       "name": "Medium2",
       "repository": "enuminous/Medium2",
       "default_branch": "main",
-      "tree_sha": "218eb3486e7302c348587c3fc8df112d4e21b07e",
-      "files": 1004,
+      "tree_sha": "47390736b85325fb3c0fb470f7ed9f7c45feec23",
+      "files": 1005,
       "counts": {
-        "document": 1003,
+        "document": 1004,
         "papers_document": 0,
         "data_or_result": 39,
         "reproducibility_source": 0,
@@ -2181,7 +2219,7 @@
       "name": "Monolithic-102-Zoo-Lean4",
       "repository": "enuminous/Monolithic-102-Zoo-Lean4",
       "default_branch": "main",
-      "tree_sha": "6e85c9e558652f5033c55d70f33077eff7a9fd89",
+      "tree_sha": "74bf4fb6455b582a1e6a3b10ef2f08a1c33b754e",
       "files": 178,
       "counts": {
         "document": 25,
@@ -2219,7 +2257,7 @@
       "name": "Monolithic_102_EFMW",
       "repository": "enuminous/Monolithic_102_EFMW",
       "default_branch": "main",
-      "tree_sha": "4129cc6e86396b6752433c80a78439662b441836",
+      "tree_sha": "77f4724c84f8798b848bf23d8cd07980e8702607",
       "files": 113,
       "counts": {
         "document": 110,
@@ -2580,7 +2618,7 @@
       "name": "P-NP",
       "repository": "enuminous/P-NP",
       "default_branch": "main",
-      "tree_sha": "e98096d3635662af530b98a3c44b3bbc195af9f6",
+      "tree_sha": "3f0853946f25e36c5b3fabfa58e43dfcb9cc531d",
       "files": 17,
       "counts": {
         "document": 7,

@@ -1,0 +1,181 @@
+{
+  "repository": "enuminous/Imperium",
+  "default_branch": "main",
+  "tree_sha": "d4a8cd9cee9c4b75375186a14a4717b47e95746a",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": ".github/workflows/verify.yml",
+      "blob_sha": "501874d296a1677d694baf1365fdf8fc3ac49b9e",
+      "size_bytes": 1874,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/.github/workflows/verify.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/CHARTER.md",
+      "blob_sha": "03993a8c1ed30aabf4dd0a0559e87e1ae6d96d09",
+      "size_bytes": 2233,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/docs/CHARTER.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "essays/IMPERIAL_ARCHIVES.md",
+      "blob_sha": "101c1203e1d89cff74cbb534057043b1c2501afd",
+      "size_bytes": 2022,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/essays/IMPERIAL_ARCHIVES.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "essays/THE_BUTLERIAN_INCONVENIENCE.md",
+      "blob_sha": "a4acf57e0e400a2a6d5496fd7abeef5568c2c2a2",
+      "size_bytes": 4756,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/essays/THE_BUTLERIAN_INCONVENIENCE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Imperium.lean",
+      "blob_sha": "bb54a16a8ca7e571101aa93de6b5c64054f24434",
+      "size_bytes": 1754,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/Imperium.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "13d53cf670d9cf8855f6b0e5043f0bb936e57492",
+      "size_bytes": 12005,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean-toolchain",
+      "blob_sha": "7aca1d8a939cc24c413eddd793671cdce7070b74",
+      "size_bytes": 25,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/lean-toolchain",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "d67734576ded9cb811b901bf3ff5b39d21ef24b9",
+      "size_bytes": 5053,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/CLAIMS.md",
+      "blob_sha": "72036d21cc8edfcccf252ed746415604d9546400",
+      "size_bytes": 2286,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/research/CLAIMS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/MODEL.md",
+      "blob_sha": "8ffcc2f3e312ff68ef5b4caeeda2615a908333ad",
+      "size_bytes": 4758,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/research/MODEL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/PROTOCOL.md",
+      "blob_sha": "965ce29c94f5935d0b296e83c0ebfab886a4860b",
+      "size_bytes": 2968,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/research/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/AUTHORING_CHECKS.json",
+      "blob_sha": "e89a364afc4a8b6652399e7e698cecb41b2611ba",
+      "size_bytes": 890,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/results/AUTHORING_CHECKS.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/illustrative.json",
+      "blob_sha": "8afa3c83af822c98e70d642f6282d310270746a8",
+      "size_bytes": 7766,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/results/illustrative.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/REPORT.md",
+      "blob_sha": "6c5120e73d70d8ab938b84013d9eb0ea4d0aee1b",
+      "size_bytes": 3036,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/results/REPORT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "scripts/run.js",
+      "blob_sha": "dfbe7b6a7bc262567d56ca2fb03582d87ab183b8",
+      "size_bytes": 420,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/scripts/run.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "src/imperium.js",
+      "blob_sha": "7c21799b406463139cfd70c07c5e25d81cefb412",
+      "size_bytes": 7515,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/src/imperium.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "tests/test.js",
+      "blob_sha": "77cd914842949cf908a91bdd1a4fadec6f7a3d70",
+      "size_bytes": 3758,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Imperium/blob/main/tests/test.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

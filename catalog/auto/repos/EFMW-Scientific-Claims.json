@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/EFMW-Scientific-Claims",
   "default_branch": "main",
-  "tree_sha": "20ec597765b83f6f70f0c2ea5c0642c33d3c0d31",
+  "tree_sha": "6f8cb842e79e260b82946a3d9fccf4e46041f04a",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -78,8 +78,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "30fdbd93afc6daf7675e480ef4e3d887a57a259e",
-      "size_bytes": 1897,
+      "blob_sha": "6b8cec86a7798f0130d28b137ef4b9c83a689646",
+      "size_bytes": 2321,
       "kinds": [
         "document"
       ],
@@ -88,8 +88,8 @@
     },
     {
       "path": "SCIENTIFIC_CLAIMS.md",
-      "blob_sha": "46f5a64fb2ed98151f485deadad9d851931a7e5c",
-      "size_bytes": 29284,
+      "blob_sha": "b4f04d82f131745fc74911e3424c2928a8598ce9",
+      "size_bytes": 30014,
       "kinds": [
         "document"
       ],

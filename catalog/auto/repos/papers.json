@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "7074890bfaf5d77e5e197f12540874c7a7801ce1",
+  "tree_sha": "ec7f9c3be72d10a5172ab642d1fbd4fd3adde703",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -2182,8 +2182,8 @@
     },
     {
       "path": "QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md",
-      "blob_sha": "d8ce3bfa2681a6671ed3f55124616542e9a1136f",
-      "size_bytes": 5151,
+      "blob_sha": "3aca6d1157bf95e307b0e71c5792dc929d4cd3a9",
+      "size_bytes": 5698,
       "kinds": [
         "document",
         "papers_document"
@@ -2348,8 +2348,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "74ad3e52e523952ab21327555b69cde479c07451",
-      "size_bytes": 68951,
+      "blob_sha": "cbe3113da82ea558f46eb24e00b9db6ca75c5932",
+      "size_bytes": 69566,
       "kinds": [
         "document",
         "papers_document"

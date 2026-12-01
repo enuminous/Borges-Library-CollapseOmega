@@ -1,0 +1,191 @@
+{
+  "repository": "enuminous/EFMW-Cassandra-Effect",
+  "default_branch": "main",
+  "tree_sha": "a98a8aa44657e3e69fd095674e63789277ff86e9",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": ".github/workflows/verify.yml",
+      "blob_sha": "ae8ffa3a985feadb180cc13124201947c6621fff",
+      "size_bytes": 649,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/.github/workflows/verify.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/Cassandra.lean",
+      "blob_sha": "1dcefa0a733d189c2332da2c2b27c43474fd4406",
+      "size_bytes": 23,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/formal/Cassandra.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/Cassandra/Model.lean",
+      "blob_sha": "09c8cea074d607d1ba2a1aa2fa2fed86fa60167d",
+      "size_bytes": 4497,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/formal/Cassandra/Model.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/lake-manifest.json",
+      "blob_sha": "5739695652f76ead706843ba52b2ec08dc0023c5",
+      "size_bytes": 129,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/formal/lake-manifest.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/lakefile.lean",
+      "blob_sha": "7664f0c13e4927accb817712550ef63a8b9173d5",
+      "size_bytes": 118,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/formal/lakefile.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/lean-toolchain",
+      "blob_sha": "7aca1d8a939cc24c413eddd793671cdce7070b74",
+      "size_bytes": 25,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/formal/lean-toolchain",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/README.md",
+      "blob_sha": "292dcffa4b119feafd214b75b30654834c4d88a5",
+      "size_bytes": 1303,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/formal/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "d781cad7d4c95c84cffbf3c492dadfaef8e52ac8",
+      "size_bytes": 37831,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "43fca4af83f56130b300eaefd10e28033412db1f",
+      "size_bytes": 2300,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/CLAIMS.json",
+      "blob_sha": "e2625b68f4d279bb79848d8ff9f40cc6acd60e41",
+      "size_bytes": 753,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/research/CLAIMS.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/HISTORICALS.json",
+      "blob_sha": "5f5c6c1c9928db45568d0b322fefd73ab47650aa",
+      "size_bytes": 5058,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/research/HISTORICALS.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/PROTOCOL.md",
+      "blob_sha": "695f4bcc622249f0e1f94414cf7860ff9ba4de00",
+      "size_bytes": 4060,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/research/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/AUTHORING_CHECKS.json",
+      "blob_sha": "aaf7e0259c0f631f21f249f8fb4b1d9d3297f7b1",
+      "size_bytes": 168,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/results/AUTHORING_CHECKS.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/illustrative.json",
+      "blob_sha": "c2a00aceb9717477b6eec112f75d704069e9ce15",
+      "size_bytes": 13028,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/results/illustrative.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/REPORT.md",
+      "blob_sha": "d0c51674a0262df837a01468b04236deb9c8b9f4",
+      "size_bytes": 1497,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/results/REPORT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "scripts/run.js",
+      "blob_sha": "62ec89428f6445ab0363826ef87af3fc056ee5e5",
+      "size_bytes": 98,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/scripts/run.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "src/cassandra.js",
+      "blob_sha": "853d40919f764cf58b9e0ef03128ca528921e91a",
+      "size_bytes": 5302,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/src/cassandra.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "tests/test.js",
+      "blob_sha": "cbc442e9b653cee322b41a833a476eb092061078",
+      "size_bytes": 2933,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Cassandra-Effect/blob/main/tests/test.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

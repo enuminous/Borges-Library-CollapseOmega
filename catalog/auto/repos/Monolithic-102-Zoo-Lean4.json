@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Monolithic-102-Zoo-Lean4",
   "default_branch": "main",
-  "tree_sha": "6e85c9e558652f5033c55d70f33077eff7a9fd89",
+  "tree_sha": "74bf4fb6455b582a1e6a3b10ef2f08a1c33b754e",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -1653,8 +1653,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "9a62de83639c15058935808c5ea7ff8d07c89884",
-      "size_bytes": 7460,
+      "blob_sha": "4e4527df2a4c166a0e8efec999fd40cfd896cd6b",
+      "size_bytes": 7973,
       "kinds": [
         "document"
       ],

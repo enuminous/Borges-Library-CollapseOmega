@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Einsteinian-156-Aristotle",
   "default_branch": "main",
-  "tree_sha": "4a6f0c97c2f9302cbdc1c9940e8588a5c884f404",
+  "tree_sha": "366240dcd97255a8f9d04ecf92dcc2223d70ab98",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -120,8 +120,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "c21ebbc15b865b77668f96d0fa34c10e308f285d",
-      "size_bytes": 3329,
+      "blob_sha": "bb113e22410809a24acbf29303f0148cddd70fcf",
+      "size_bytes": 3740,
       "kinds": [
         "document"
       ],

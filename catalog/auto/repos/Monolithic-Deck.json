@@ -1,0 +1,60 @@
+{
+  "repository": "enuminous/Monolithic-Deck",
+  "default_branch": "main",
+  "tree_sha": "17cb80f0074d94250ed32322c82e7566239a2f54",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": "index.html",
+      "blob_sha": "ff6f8f873bf6a5096b68613a8635b5105159be54",
+      "size_bytes": 66552,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Monolithic-Deck/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "d59989ec6893ae7f982a2caed4e32ecdc7223674",
+      "size_bytes": 3585,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Monolithic-Deck/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "REVIEW.md",
+      "blob_sha": "7378dab6394b974a9a262485c30445ec1d1a9a9e",
+      "size_bytes": 3641,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Monolithic-Deck/blob/main/REVIEW.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "scenario-model.json",
+      "blob_sha": "eee3f5a77ed9a7eb819b20c14acfa64bb8b2deee",
+      "size_bytes": 58574,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Monolithic-Deck/blob/main/scenario-model.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "verify-deck.cjs",
+      "blob_sha": "74732bf2095dce573462a13bf8f313180558cff2",
+      "size_bytes": 2564,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Monolithic-Deck/blob/main/verify-deck.cjs",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

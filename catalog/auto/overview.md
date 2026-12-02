@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-01T07:04:23+00:00 UTC  
+**Generated:** 2026-12-02T13:58:50+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
-**Discovered:** 177 repositories; 175 complete; 0 stale; 2 incomplete.
-**Inventory:** 144454 files, 9245 documents, 30503 data/result candidates, 119922 reproducibility-source candidates.
+**Discovered:** 181 repositories; 179 complete; 0 stale; 2 incomplete.
+**Inventory:** 144553 files, 9279 documents, 30538 data/result candidates, 119942 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 669 | 349 | 183 | 93 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 680 | 356 | 185 | 93 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
 | [alex-mrtb-verify-bundle](https://github.com/enuminous/alex-mrtb-verify-bundle) | 106 | 15 | 15 | 11 | COMPLETE | [Files](repos/alex-mrtb-verify-bundle.json) |
@@ -65,7 +65,7 @@
 | [Dragon](https://github.com/enuminous/Dragon) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Dragon.json) |
 | [Dude-Physics](https://github.com/enuminous/Dude-Physics) | 31 | 17 | 1 | 6 | COMPLETE | [Files](repos/Dude-Physics.json) |
 | [Eagle](https://github.com/enuminous/Eagle) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Eagle.json) |
-| [EFMW](https://github.com/enuminous/EFMW) | 59 | 18 | 12 | 12 | COMPLETE | [Files](repos/EFMW.json) |
+| [EFMW](https://github.com/enuminous/EFMW) | 74 | 21 | 15 | 15 | COMPLETE | [Files](repos/EFMW.json) |
 | [EFMW-108-Minute-Tests](https://github.com/enuminous/EFMW-108-Minute-Tests) | 15 | 7 | 5 | 5 | COMPLETE | [Files](repos/EFMW-108-Minute-Tests.json) |
 | [EFMW-ATC-Monitor](https://github.com/enuminous/EFMW-ATC-Monitor) | 5 | 5 | 1 | 0 | COMPLETE | [Files](repos/EFMW-ATC-Monitor.json) |
 | [EFMW-Axioms](https://github.com/enuminous/EFMW-Axioms) | 14 | 4 | 3 | 5 | COMPLETE | [Files](repos/EFMW-Axioms.json) |
@@ -123,10 +123,12 @@
 | [Medium3](https://github.com/enuminous/Medium3) | 311 | 311 | 11 | 0 | COMPLETE | [Files](repos/Medium3.json) |
 | [meta-meme](https://github.com/enuminous/meta-meme) | 123 | 93 | 0 | 10 | COMPLETE | [Files](repos/meta-meme.json) |
 | [Millie-01](https://github.com/enuminous/Millie-01) | 63 | 17 | 15 | 14 | COMPLETE | [Files](repos/Millie-01.json) |
+| [MMP](https://github.com/enuminous/MMP) | 8 | 2 | 2 | 3 | COMPLETE | [Files](repos/MMP.json) |
 | [Mole](https://github.com/enuminous/Mole) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Mole.json) |
 | [Monlithic_EFMW_102_Lean4](https://github.com/enuminous/Monlithic_EFMW_102_Lean4) | 121 | 6 | 4 | 110 | COMPLETE | [Files](repos/Monlithic_EFMW_102_Lean4.json) |
 | [Monolithic](https://github.com/enuminous/Monolithic) | 34 | 6 | 1 | 8 | COMPLETE | [Files](repos/Monolithic.json) |
 | [Monolithic-102-Zoo-Lean4](https://github.com/enuminous/Monolithic-102-Zoo-Lean4) | 178 | 25 | 38 | 135 | COMPLETE | [Files](repos/Monolithic-102-Zoo-Lean4.json) |
+| [Monolithic-Deck](https://github.com/enuminous/Monolithic-Deck) | 5 | 3 | 0 | 0 | COMPLETE | [Files](repos/Monolithic-Deck.json) |
 | [Monolithic-Zoo-Lean4](https://github.com/enuminous/Monolithic-Zoo-Lean4) | 88 | 10 | 8 | 65 | COMPLETE | [Files](repos/Monolithic-Zoo-Lean4.json) |
 | [Monolithic_102_EFMW](https://github.com/enuminous/Monolithic_102_EFMW) | 113 | 110 | 1 | 0 | COMPLETE | [Files](repos/Monolithic_102_EFMW.json) |
 | [Monolithic_Zoo_Run](https://github.com/enuminous/Monolithic_Zoo_Run) | 20 | 3 | 4 | 11 | COMPLETE | [Files](repos/Monolithic_Zoo_Run.json) |
@@ -148,6 +150,7 @@
 | [Oroboros](https://github.com/enuminous/Oroboros) | 39 | 16 | 7 | 10 | COMPLETE | [Files](repos/Oroboros.json) |
 | [Owl](https://github.com/enuminous/Owl) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Owl.json) |
 | [P-NP](https://github.com/enuminous/P-NP) | 17 | 7 | 5 | 4 | COMPLETE | [Files](repos/P-NP.json) |
+| [Peace](https://github.com/enuminous/Peace) | 38 | 12 | 23 | 5 | COMPLETE | [Files](repos/Peace.json) |
 | [Pegasus](https://github.com/enuminous/Pegasus) | 21 | 6 | 5 | 5 | COMPLETE | [Files](repos/Pegasus.json) |
 | [Penguin](https://github.com/enuminous/Penguin) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Penguin.json) |
 | [Phase-Vorticity-Lab](https://github.com/enuminous/Phase-Vorticity-Lab) | 52 | 13 | 30 | 19 | COMPLETE | [Files](repos/Phase-Vorticity-Lab.json) |
@@ -162,6 +165,7 @@
 | [Rotation](https://github.com/enuminous/Rotation) | 58 | 28 | 14 | 17 | COMPLETE | [Files](repos/Rotation.json) |
 | [RSI](https://github.com/enuminous/RSI) | 45 | 15 | 6 | 10 | COMPLETE | [Files](repos/RSI.json) |
 | [Salmon](https://github.com/enuminous/Salmon) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Salmon.json) |
+| [SAM](https://github.com/enuminous/SAM) | 22 | 7 | 5 | 9 | COMPLETE | [Files](repos/SAM.json) |
 | [Shark](https://github.com/enuminous/Shark) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Shark.json) |
 | [Shepherd](https://github.com/enuminous/Shepherd) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Shepherd.json) |
 | [simself](https://github.com/enuminous/simself) | 267 | 204 | 5 | 57 | COMPLETE | [Files](repos/simself.json) |

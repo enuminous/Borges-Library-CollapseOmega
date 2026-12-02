@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "ec7f9c3be72d10a5172ab642d1fbd4fd3adde703",
+  "tree_sha": "31fcd40c475b9048f22633d012326e2564186f50",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -232,6 +232,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/ALEX-PR38-Replaying-Signed-Evidence-and-Read-Only-Tests-2026-11-19.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "An-Application-Is-Not-an-Award-A-Mea-Culpa-2026-12-01.md",
+      "blob_sha": "6618df172b92bd41bc64493765ec58e19bc369e9",
+      "size_bytes": 6567,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/An-Application-Is-Not-an-Award-A-Mea-Culpa-2026-12-01.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -791,6 +802,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "EFMW-PEACE-001-Towards-a-Corrigible-Civilization-2026-12-01.md",
+      "blob_sha": "f87c8d4e9c00e109f25e4c2615877ca41eb67a42",
+      "size_bytes": 28265,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-PEACE-001-Towards-a-Corrigible-Civilization-2026-12-01.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "EFMW-Physical-Computation-Hypothesis.md",
       "blob_sha": "6259935f15257a7f902af3aae10a3ec60a8925f2",
       "size_bytes": 15292,
@@ -1119,6 +1141,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/EFMW-Substance-D-From-Logos-to-Uber-Logos-2026-11-28.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-The-Unsurveyed-Boundary-Problem-2026-12-01.md",
+      "blob_sha": "3f60bacbf0c4077727726f148d3fa829127d6adc",
+      "size_bytes": 19063,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-The-Unsurveyed-Boundary-Problem-2026-12-01.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -1969,6 +2002,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "MMP-001-Representation-Traps-and-Structured-Continuation-2026-12-01.md",
+      "blob_sha": "6bfc71985221cb20118aecc7269424bc2ef28f76",
+      "size_bytes": 22131,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/MMP-001-Representation-Traps-and-Structured-Continuation-2026-12-01.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "MOC-001-Compiling-Ontologies-Toward-Testable-Unity-of-Physics-2026-11-08.md",
       "blob_sha": "815b4911723dcee05d223e85801a7461518d8557",
       "size_bytes": 14964,
@@ -2011,6 +2055,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/MONOLITHIC-23-EFMW-Physical-Falsification-Program.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Monolithic-Diplomatic-Declaration-on-Peace-2026-12-01.md",
+      "blob_sha": "0d1a5701154128628266407725d97c072565d29c",
+      "size_bytes": 11699,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Monolithic-Diplomatic-Declaration-on-Peace-2026-12-01.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2348,8 +2403,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "cbe3113da82ea558f46eb24e00b9db6ca75c5932",
-      "size_bytes": 69566,
+      "blob_sha": "53908bdc6d0504942af47c63f599bd31ed1fab83",
+      "size_bytes": 69886,
       "kinds": [
         "document",
         "papers_document"
@@ -6569,6 +6624,68 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Rotation-Under-Constraint-Covariant-and-Source-First-Audits-ROT004-ROT008-2026-11-17.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SD-001A-Antipodal-Configuration-Growth-2026-12-01.md",
+      "blob_sha": "e3937c0c50c14cdd15acd78c5f4ad3b15d890d20",
+      "size_bytes": 15608,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/SD-001A-Antipodal-Configuration-Growth-2026-12-01.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SD-001A-antipodal.cjs",
+      "blob_sha": "6c09887063d6209ea11ae45654fca4ac3cdd87b2",
+      "size_bytes": 5183,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/SD-001A-antipodal.cjs",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SD-001A-results.json",
+      "blob_sha": "00f473733ef5a289d2543c2ee8506813d7ed5e0f",
+      "size_bytes": 1391,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/SD-001A-results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SD-001B-results.json",
+      "blob_sha": "56dbd33e2f855a3b6c8ac8cfd8f89ec8b2a1f03e",
+      "size_bytes": 2737,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/SD-001B-results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SD-001B-Standing-and-Two-Renderings-2026-12-01.md",
+      "blob_sha": "03a4f2c4f3de630625a019fc40348fdf295c448e",
+      "size_bytes": 17902,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/SD-001B-Standing-and-Two-Renderings-2026-12-01.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SD-001B-standing.cjs",
+      "blob_sha": "84c2883326acf54746a217e4c927255a1cc960e2",
+      "size_bytes": 9296,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/SD-001B-standing.cjs",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-01T07:04:23+00:00",
+  "generated_at_utc": "2026-12-02T13:58:50+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
-  "repositories_found": 177,
-  "complete_repositories": 175,
+  "repositories_found": 181,
+  "complete_repositories": 179,
   "stale_repositories": 0,
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9245,
-    "papers_document": 349,
-    "data_or_result": 30503,
-    "reproducibility_source": 119922,
+    "document": 9279,
+    "papers_document": 356,
+    "data_or_result": 30538,
+    "reproducibility_source": 119942,
     "media": 2074,
-    "other": 10977,
-    "files": 144454
+    "other": 10999,
+    "files": 144553
   },
   "errors": [
     {
@@ -34,15 +34,15 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "ec7f9c3be72d10a5172ab642d1fbd4fd3adde703",
-      "files": 669,
+      "tree_sha": "31fcd40c475b9048f22633d012326e2564186f50",
+      "files": 680,
       "counts": {
-        "document": 349,
-        "papers_document": 349,
-        "data_or_result": 183,
+        "document": 356,
+        "papers_document": 356,
+        "data_or_result": 185,
         "reproducibility_source": 93,
         "media": 10,
-        "other": 124
+        "other": 126
       },
       "status": "COMPLETE",
       "inventory": "repos/papers.json",
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "9164b92c38ab7638364391c68b08d805c00720d3",
+      "tree_sha": "fa21cf606de26241b2ddb44567decb3b7fb02163",
       "files": 20,
       "counts": {
         "document": 10,
@@ -1060,15 +1060,15 @@
       "name": "EFMW",
       "repository": "enuminous/EFMW",
       "default_branch": "main",
-      "tree_sha": "f44419ee0c58f58a7743872ea117a326f11cecf4",
-      "files": 59,
+      "tree_sha": "a2dba652c16c5d6f6c152c547bceaa2b20d53716",
+      "files": 74,
       "counts": {
-        "document": 18,
+        "document": 21,
         "papers_document": 0,
-        "data_or_result": 12,
-        "reproducibility_source": 12,
+        "data_or_result": 15,
+        "reproducibility_source": 15,
         "media": 0,
-        "other": 21
+        "other": 27
       },
       "status": "COMPLETE",
       "inventory": "repos/EFMW.json",
@@ -2159,6 +2159,25 @@
       "archived": false
     },
     {
+      "name": "MMP",
+      "repository": "enuminous/MMP",
+      "default_branch": "main",
+      "tree_sha": "730adcccda975f6da3de831fe07e65ceef0287ee",
+      "files": 8,
+      "counts": {
+        "document": 2,
+        "papers_document": 0,
+        "data_or_result": 2,
+        "reproducibility_source": 3,
+        "media": 0,
+        "other": 2
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/MMP.json",
+      "fork": false,
+      "archived": false
+    },
+    {
       "name": "Mole",
       "repository": "enuminous/Mole",
       "default_branch": "main",
@@ -2231,6 +2250,25 @@
       },
       "status": "COMPLETE",
       "inventory": "repos/Monolithic-102-Zoo-Lean4.json",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Monolithic-Deck",
+      "repository": "enuminous/Monolithic-Deck",
+      "default_branch": "main",
+      "tree_sha": "17cb80f0074d94250ed32322c82e7566239a2f54",
+      "files": 5,
+      "counts": {
+        "document": 3,
+        "papers_document": 0,
+        "data_or_result": 0,
+        "reproducibility_source": 0,
+        "media": 0,
+        "other": 2
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/Monolithic-Deck.json",
       "fork": false,
       "archived": false
     },
@@ -2634,6 +2672,25 @@
       "archived": false
     },
     {
+      "name": "Peace",
+      "repository": "enuminous/Peace",
+      "default_branch": "main",
+      "tree_sha": "922353e301d80b3617f35bfd8b62dba8fb29a3f4",
+      "files": 38,
+      "counts": {
+        "document": 12,
+        "papers_document": 0,
+        "data_or_result": 23,
+        "reproducibility_source": 5,
+        "media": 0,
+        "other": 5
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/Peace.json",
+      "fork": false,
+      "archived": false
+    },
+    {
       "name": "Pegasus",
       "repository": "enuminous/Pegasus",
       "default_branch": "main",
@@ -2896,6 +2953,25 @@
       },
       "status": "COMPLETE",
       "inventory": "repos/Salmon.json",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "SAM",
+      "repository": "enuminous/SAM",
+      "default_branch": "main",
+      "tree_sha": "d4e4b9f5cdd4cc975e0de44cf1b243a4ff49991f",
+      "files": 22,
+      "counts": {
+        "document": 7,
+        "papers_document": 0,
+        "data_or_result": 5,
+        "reproducibility_source": 9,
+        "media": 0,
+        "other": 5
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/SAM.json",
       "fork": false,
       "archived": false
     },

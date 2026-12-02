@@ -1,0 +1,397 @@
+{
+  "repository": "enuminous/Peace",
+  "default_branch": "main",
+  "tree_sha": "922353e301d80b3617f35bfd8b62dba8fb29a3f4",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": ".github/workflows/pages.yml",
+      "blob_sha": "0eab47956c0f280c8327986be7cee1456885251a",
+      "size_bytes": 1487,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/.github/workflows/pages.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/zoo-r3-replay.yml",
+      "blob_sha": "9a6fe8588de80f15e9c79bd254ebe08bac369444",
+      "size_bytes": 582,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/.github/workflows/zoo-r3-replay.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/zoo-replay.yml",
+      "blob_sha": "9b18a3d6f4425af99d32457753144047e7c67ec8",
+      "size_bytes": 554,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/.github/workflows/zoo-replay.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/zoo-sim-replay.yml",
+      "blob_sha": "7d543a42f2d7c29b79279f672d7085ba3f483e3f",
+      "size_bytes": 556,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/.github/workflows/zoo-sim-replay.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".gitignore",
+      "blob_sha": "9f04432c6544c2d8721d8a874352fa217a7436d3",
+      "size_bytes": 26,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/.gitignore",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".nojekyll",
+      "blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/.nojekyll",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo-r2/README.md",
+      "blob_sha": "6fdf3360075fa1e39cd19de4efe65a0d62b84494",
+      "size_bytes": 3218,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo-r2/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo-r2/results.json",
+      "blob_sha": "6bc955b026bc05d4299353e2fea89267edfe83fb",
+      "size_bytes": 1477,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo-r2/results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo-r2/run.cjs",
+      "blob_sha": "9a49c7f0150ee3c0eeef47391656e3328673c24d",
+      "size_bytes": 3595,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo-r2/run.cjs",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo-r3/README.md",
+      "blob_sha": "3e684ea5206bbd3e48245baeb42b3a0664a80c20",
+      "size_bytes": 4961,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo-r3/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo-r3/results.json",
+      "blob_sha": "da397c58ab1904253dfc353c3859c142dfd1d1e3",
+      "size_bytes": 4408,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo-r3/results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo-r3/roster.csv",
+      "blob_sha": "2414a3eba1e600b0ac5e8311dea8903ebdf07108",
+      "size_bytes": 9530,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo-r3/roster.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo-r3/run.cjs",
+      "blob_sha": "b500db1693237fc22f32a8dcfa2e6ecb72d9f33e",
+      "size_bytes": 6856,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo-r3/run.cjs",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo-r3/scope.json",
+      "blob_sha": "065519054abe3e92da9073ef7eb6b90121c11f3b",
+      "size_bytes": 20358,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo-r3/scope.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo-sim/config.json",
+      "blob_sha": "f6c3f0444feed623d2736605f096693f52a22cc9",
+      "size_bytes": 19110,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo-sim/config.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo-sim/README.md",
+      "blob_sha": "5bf89dd7b1ddb38ff8c7c77b8fd15ddaba63a587",
+      "size_bytes": 7811,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo-sim/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo-sim/results.json",
+      "blob_sha": "e317d769a5664cad99ce5ff68848e23fce00b903",
+      "size_bytes": 115490,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo-sim/results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo-sim/run.cjs",
+      "blob_sha": "bf69cdb3d48efde6cc4139e6cde024b835e9e164",
+      "size_bytes": 14550,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo-sim/run.cjs",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo/README.md",
+      "blob_sha": "33210fe78c39e2de6473b8097295adc5151a5c52",
+      "size_bytes": 7210,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo/results.json",
+      "blob_sha": "63710e3181611c1f76efb408c36486a656584137",
+      "size_bytes": 7469,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo/results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo/roster.csv",
+      "blob_sha": "281d2a527724588a3442bcf15d97deac411602de",
+      "size_bytes": 9385,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo/roster.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo/run.cjs",
+      "blob_sha": "076b388458168e4003ef4b457f0192f5fd2eb8c9",
+      "size_bytes": 5258,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo/run.cjs",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "audits/2026-12-01-zoo/scope.json",
+      "blob_sha": "65dd69753c8b551fc945776ed9c64c39eaeeddb2",
+      "size_bytes": 19788,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-01-zoo/scope.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "blob_sha": "04f61d61b2bf8e2a4bd43b0c29d01c004ffc30f6",
+      "size_bytes": 913,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/CONTRIBUTING.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "data/registry.js",
+      "blob_sha": "77712863749fc7a8edb18da6ade3e4e86558de69",
+      "size_bytes": 15492,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/data/registry.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "data/registry.json",
+      "blob_sha": "6e38c42e062149518837546c2223320ea4276b83",
+      "size_bytes": 18572,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/data/registry.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/EVIDENCE.md",
+      "blob_sha": "dbb8ba10384420a7b356a935d15a00c7510ef8c4",
+      "size_bytes": 1832,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/docs/EVIDENCE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/PROTOCOL.md",
+      "blob_sha": "8351590fc17a1a271e9bab24121cf4e2f400683d",
+      "size_bytes": 1869,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/docs/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "5cf20501d128d0ad5c0e3dca18233555fcdae212",
+      "size_bytes": 9189,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "fd2491e638d8f218f20551a01df4d79391d21b3d",
+      "size_bytes": 4373,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/CLAIMS.md",
+      "blob_sha": "fe4e0fc6d4fad4fc2c4b85cc3c39c6f69922f41f",
+      "size_bytes": 1411,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/research/CLAIMS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/EXPERIMENT.md",
+      "blob_sha": "31370c6edc0004ac7f41b9e56d2e4def85c77666",
+      "size_bytes": 1527,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/research/EXPERIMENT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/PAPER.md",
+      "blob_sha": "f87c8d4e9c00e109f25e4c2615877ca41eb67a42",
+      "size_bytes": 28265,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/research/PAPER.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "scripts/replay.py",
+      "blob_sha": "63170feb4de50f0261f972e341fbbe0702e5ca85",
+      "size_bytes": 541,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/scripts/replay.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "site.css",
+      "blob_sha": "5c5cd8477bb366c07be1202c9ef6ffd0258f80ca",
+      "size_bytes": 5238,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/site.css",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "src/model.js",
+      "blob_sha": "a26cbc2c0f61aa4dc70fc7f9c09c575abcb3ff80",
+      "size_bytes": 2037,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/src/model.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "src/site.js",
+      "blob_sha": "461f4986cd342081e3013401080f8280baf4f6d0",
+      "size_bytes": 6320,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/src/site.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "tests/test.js",
+      "blob_sha": "7499b60c95c7f278b370f9c6c942ed4716b914ab",
+      "size_bytes": 2874,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/tests/test.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

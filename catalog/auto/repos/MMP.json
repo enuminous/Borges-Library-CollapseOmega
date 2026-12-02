@@ -1,0 +1,91 @@
+{
+  "repository": "enuminous/MMP",
+  "default_branch": "main",
+  "tree_sha": "730adcccda975f6da3de831fe07e65ceef0287ee",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": "check_finite.py",
+      "blob_sha": "4a96f0cc9c1b122ecdcb53632faf142fbd665172",
+      "size_bytes": 3089,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/MMP/blob/main/check_finite.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "finite-results.json",
+      "blob_sha": "db4534c8b59f1a2c98ec3e15bcb50a7346a8d076",
+      "size_bytes": 749,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/MMP/blob/main/finite-results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "0fc56ada0bc230f37cf807c71b2312f38d6e84b1",
+      "size_bytes": 20526,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/MMP/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean-toolchain",
+      "blob_sha": "7aca1d8a939cc24c413eddd793671cdce7070b74",
+      "size_bytes": 25,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/MMP/blob/main/lean-toolchain",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "MMP001A.lean",
+      "blob_sha": "009f4cc3834f3d7688c99569d429c0ab00973b2c",
+      "size_bytes": 10923,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/MMP/blob/main/MMP001A.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "e3fe7dd370c9f2fdd14740db95147daaccf4d4a6",
+      "size_bytes": 5103,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/MMP/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "replay.sh",
+      "blob_sha": "88469c949bbd02938ec90863d5d0ae9b2b848e73",
+      "size_bytes": 660,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/MMP/blob/main/replay.sh",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SHA256SUMS",
+      "blob_sha": "63d7293c3c9394b591d3e890a76704ad545a8028",
+      "size_bytes": 480,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/MMP/blob/main/SHA256SUMS",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

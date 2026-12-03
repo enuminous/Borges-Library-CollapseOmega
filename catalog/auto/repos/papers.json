@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "31fcd40c475b9048f22633d012326e2564186f50",
+  "tree_sha": "f7614280a4e0b9c2411d9d0a4a18d4322aa47c10",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -2221,6 +2221,71 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ORION-MMP-002-Representation-Recognition-and-Symmetry-2026-12-02.md",
+      "blob_sha": "c6c4568a22ec4f307b575b8827501bdb70a404d4",
+      "size_bytes": 17060,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ORION-MMP-002-Representation-Recognition-and-Symmetry-2026-12-02.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md",
+      "blob_sha": "eee0b81b4bae3a5f5fe1fa312cb3c0e659866380",
+      "size_bytes": 21775,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ORION-SD-002-evidence/requirements.txt",
+      "blob_sha": "fa8afaa8ec628a953027e1685a4515871f58f883",
+      "size_bytes": 16,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ORION-SD-002-evidence/requirements.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ORION-SD-002-evidence/results.json",
+      "blob_sha": "cee654b29593486c7fc0586e4243b37290dce777",
+      "size_bytes": 3546,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ORION-SD-002-evidence/results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ORION-SD-002-evidence/run.py",
+      "blob_sha": "9d100c50e382c76763f30ff2fda5cabe76920be1",
+      "size_bytes": 6268,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ORION-SD-002-evidence/run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ORION-SD-002-evidence/SHA256SUMS",
+      "blob_sha": "cfc9836cf34d0cdedb045e3208133cbd0923bd8a",
+      "size_bytes": 152,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ORION-SD-002-evidence/SHA256SUMS",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-02T13:58:50+00:00",
+  "generated_at_utc": "2026-12-03T18:19:29+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
-  "repositories_found": 181,
-  "complete_repositories": 179,
+  "repositories_found": 182,
+  "complete_repositories": 180,
   "stale_repositories": 0,
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9279,
-    "papers_document": 356,
-    "data_or_result": 30538,
-    "reproducibility_source": 119942,
+    "document": 9288,
+    "papers_document": 359,
+    "data_or_result": 30543,
+    "reproducibility_source": 119943,
     "media": 2074,
-    "other": 10999,
-    "files": 144553
+    "other": 11022,
+    "files": 144588
   },
   "errors": [
     {
@@ -34,13 +34,13 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "31fcd40c475b9048f22633d012326e2564186f50",
-      "files": 680,
+      "tree_sha": "f7614280a4e0b9c2411d9d0a4a18d4322aa47c10",
+      "files": 686,
       "counts": {
-        "document": 356,
-        "papers_document": 356,
-        "data_or_result": 185,
-        "reproducibility_source": 93,
+        "document": 359,
+        "papers_document": 359,
+        "data_or_result": 189,
+        "reproducibility_source": 94,
         "media": 10,
         "other": 126
       },
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "fa21cf606de26241b2ddb44567decb3b7fb02163",
+      "tree_sha": "f5d90d555755a3954d3b8d4565d35819d820a083",
       "files": 20,
       "counts": {
         "document": 10,
@@ -2611,6 +2611,25 @@
       },
       "status": "COMPLETE",
       "inventory": "repos/Orion.json",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Orion-Game",
+      "repository": "enuminous/Orion-Game",
+      "default_branch": "main",
+      "tree_sha": "2d6a1161b69b1b54358c1d1446a60f3c17b823e1",
+      "files": 29,
+      "counts": {
+        "document": 6,
+        "papers_document": 0,
+        "data_or_result": 1,
+        "reproducibility_source": 0,
+        "media": 0,
+        "other": 23
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/Orion-Game.json",
       "fork": false,
       "archived": false
     },

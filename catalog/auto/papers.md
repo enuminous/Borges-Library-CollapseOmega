@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-02T13:58:50+00:00
+**Snapshot:** 2026-12-03T18:19:29+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -146,6 +146,9 @@
 | One-Brain-To-Rule-Them-All.md | 5624 | [Open](https://github.com/enuminous/papers/blob/main/One-Brain-To-Rule-Them-All.md) |
 | OPH_FINITE_LATTICE_PROGRESS_AND_FORMALIZATION.md | 16782 | [Open](https://github.com/enuminous/papers/blob/main/OPH_FINITE_LATTICE_PROGRESS_AND_FORMALIZATION.md) |
 | Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md | 25267 | [Open](https://github.com/enuminous/papers/blob/main/Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md) |
+| ORION-MMP-002-Representation-Recognition-and-Symmetry-2026-12-02.md | 17060 | [Open](https://github.com/enuminous/papers/blob/main/ORION-MMP-002-Representation-Recognition-and-Symmetry-2026-12-02.md) |
+| ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md | 21775 | [Open](https://github.com/enuminous/papers/blob/main/ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md) |
+| ORION-SD-002-evidence/requirements.txt | 16 | [Open](https://github.com/enuminous/papers/blob/main/ORION-SD-002-evidence/requirements.txt) |
 | Physlib-Maxwell-Full-Zoo-Audit-2026-11-16.md | 15082 | [Open](https://github.com/enuminous/papers/blob/main/Physlib-Maxwell-Full-Zoo-Audit-2026-11-16.md) |
 | QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md | 5698 | [Open](https://github.com/enuminous/papers/blob/main/QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md) |
 | QNET-001-artifacts/PROTOCOL.md | 6652 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/PROTOCOL.md) |
@@ -364,4 +367,4 @@
 | WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md | 15106 | [Open](https://github.com/enuminous/papers/blob/main/WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md) |
 | WORLD-GRID-005-Equal-Budget-Negative-Result.md | 11723 | [Open](https://github.com/enuminous/papers/blob/main/WORLD-GRID-005-Equal-Budget-Negative-Result.md) |
 
-**Document-like files listed:** 356
+**Document-like files listed:** 359

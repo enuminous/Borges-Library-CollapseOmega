@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-02T13:58:50+00:00 UTC  
+**Generated:** 2026-12-03T18:19:29+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
-**Discovered:** 181 repositories; 179 complete; 0 stale; 2 incomplete.
-**Inventory:** 144553 files, 9279 documents, 30538 data/result candidates, 119942 reproducibility-source candidates.
+**Discovered:** 182 repositories; 180 complete; 0 stale; 2 incomplete.
+**Inventory:** 144588 files, 9288 documents, 30543 data/result candidates, 119943 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 680 | 356 | 185 | 93 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 686 | 359 | 189 | 94 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
 | [alex-mrtb-verify-bundle](https://github.com/enuminous/alex-mrtb-verify-bundle) | 106 | 15 | 15 | 11 | COMPLETE | [Files](repos/alex-mrtb-verify-bundle.json) |
@@ -147,6 +147,7 @@
 | [oph-lab](https://github.com/enuminous/oph-lab) | 150 | 26 | 12 | 74 | COMPLETE | [Files](repos/oph-lab.json) |
 | [Orca](https://github.com/enuminous/Orca) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Orca.json) |
 | [Orion](https://github.com/enuminous/Orion) | 3 | 2 | 0 | 0 | COMPLETE | [Files](repos/Orion.json) |
+| [Orion-Game](https://github.com/enuminous/Orion-Game) | 29 | 6 | 1 | 0 | COMPLETE | [Files](repos/Orion-Game.json) |
 | [Oroboros](https://github.com/enuminous/Oroboros) | 39 | 16 | 7 | 10 | COMPLETE | [Files](repos/Oroboros.json) |
 | [Owl](https://github.com/enuminous/Owl) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Owl.json) |
 | [P-NP](https://github.com/enuminous/P-NP) | 17 | 7 | 5 | 4 | COMPLETE | [Files](repos/P-NP.json) |

@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "f7614280a4e0b9c2411d9d0a4a18d4322aa47c10",
+  "tree_sha": "0c22ee26814985437d6e2fee9c894f4336d82c41",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -77,6 +77,16 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": ".github/workflows/mrpe-q001.yml",
+      "blob_sha": "b6c7fb5528bf6b2790ad32db8ed1256b2ad266cc",
+      "size_bytes": 863,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/mrpe-q001.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": ".github/workflows/nonzero-vorticity.yml",
       "blob_sha": "36d867f9bc0d35d9a40e8744b8afadeefc6ac7c4",
       "size_bytes": 1464,
@@ -84,6 +94,16 @@
         "other"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/nonzero-vorticity.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/orion-mmp-003.yml",
+      "blob_sha": "f95503618242fdc9a8886a0022177da9b96712cc",
+      "size_bytes": 895,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/orion-mmp-003.yml",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -490,6 +510,98 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Do-Opposing-Errors-Predict-Human-Confidence-2026-11-06.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ECHOSWARM-001-Distributed-Epistemic-Reconstruction-2026-12-03.md",
+      "blob_sha": "e8de713b3fcad77260d5542a60debb70e43e7785",
+      "size_bytes": 10347,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ECHOSWARM-001-Distributed-Epistemic-Reconstruction-2026-12-03.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ECHOSWARM-001/masked_results.csv",
+      "blob_sha": "bfe85a9e30ae643f44b87cf9f421698a433a9601",
+      "size_bytes": 16143,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ECHOSWARM-001/masked_results.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ECHOSWARM-001/README.md",
+      "blob_sha": "5aa63f04019d098bd7eb3bbaa1a6dfe39a88bd42",
+      "size_bytes": 4846,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ECHOSWARM-001/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ECHOSWARM-001/results.csv",
+      "blob_sha": "b32b88ec5aa65d4b1d1ac3cd2083491f526dd89f",
+      "size_bytes": 46875,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ECHOSWARM-001/results.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ECHOSWARM-001/run.log",
+      "blob_sha": "d7f12b11eeb59f6b5d5ecbe54c5bacd0ce0e17ae",
+      "size_bytes": 411,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ECHOSWARM-001/run.log",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ECHOSWARM-001/run.py",
+      "blob_sha": "4e8ebe262e572851575116771f816374b7ac5419",
+      "size_bytes": 9944,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ECHOSWARM-001/run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ECHOSWARM-001/stress.log",
+      "blob_sha": "b116701b5fd734a7d3f148bfcc8620c8258598ee",
+      "size_bytes": 638,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ECHOSWARM-001/stress.log",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ECHOSWARM-001/stress.py",
+      "blob_sha": "a6b13592696037803e643a1eacf32782f2b71e47",
+      "size_bytes": 1745,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ECHOSWARM-001/stress.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ECHOSWARM-001/summary.csv",
+      "blob_sha": "358d9222e1530b110bac151a1c8cde65459439e0",
+      "size_bytes": 1434,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ECHOSWARM-001/summary.csv",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -1912,8 +2024,8 @@
     },
     {
       "path": "index.html",
-      "blob_sha": "619346b3f49ece5a811b2bda9c63896e5bbc80ba",
-      "size_bytes": 51912,
+      "blob_sha": "662e24baa08ee7314d8ec98bf77e6059afc42f5d",
+      "size_bytes": 52694,
       "kinds": [
         "document",
         "papers_document"
@@ -2124,6 +2236,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "MRPE-Q001-Physical-Representation-and-Computational-Complexity-2026-12-03.md",
+      "blob_sha": "919b2b4f5abe1e5996c631fab799f8998ec19654",
+      "size_bytes": 17905,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/MRPE-Q001-Physical-Representation-and-Computational-Complexity-2026-12-03.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "My-Dinner-With-Claude-2026-11-11.md",
       "blob_sha": "9e39baccb49dfd83452fbf1b6ad1598703cfbc18",
       "size_bytes": 16197,
@@ -2232,6 +2355,37 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/ORION-MMP-002-Representation-Recognition-and-Symmetry-2026-12-02.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ORION-MMP-003-Access-Cost-and-Nonlinear-Representation-Traps-2026-12-03.md",
+      "blob_sha": "128f8bece7b529ddbc772feb5a15e32e20f9a97e",
+      "size_bytes": 17199,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ORION-MMP-003-Access-Cost-and-Nonlinear-Representation-Traps-2026-12-03.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ORION-MMP-003-evidence/results.json",
+      "blob_sha": "7a82a813d242397218a811e2a8b72c7e217a0391",
+      "size_bytes": 7715,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ORION-MMP-003-evidence/results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ORION-MMP-003-evidence/run.mjs",
+      "blob_sha": "59a6e266583821e9c4998cf6df3a93bc298159d4",
+      "size_bytes": 6738,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ORION-MMP-003-evidence/run.mjs",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2468,8 +2622,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "53908bdc6d0504942af47c63f599bd31ed1fab83",
-      "size_bytes": 69886,
+      "blob_sha": "46b46c09d4b0c44fdeed6de7a3497e2a8b534759",
+      "size_bytes": 70306,
       "kinds": [
         "document",
         "papers_document"
@@ -5802,6 +5956,69 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "research/mrpe-q001/HARDWARE_PROTOCOL.md",
+      "blob_sha": "e012a3d116717cf62938db9aabd7fe883bd93a96",
+      "size_bytes": 4969,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/mrpe-q001/HARDWARE_PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/mrpe-q001/PROTOCOL.md",
+      "blob_sha": "5e42765dcae5ee5631224ba78323249655972f26",
+      "size_bytes": 4889,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/mrpe-q001/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/mrpe-q001/README.md",
+      "blob_sha": "65eea9528b0bdc86afb908d3d1da60a99b83f247",
+      "size_bytes": 426,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/mrpe-q001/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/mrpe-q001/results.json",
+      "blob_sha": "1d343296f595ac25a5ce52352d5774433bfa971b",
+      "size_bytes": 808635,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/mrpe-q001/results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/mrpe-q001/run.mjs",
+      "blob_sha": "56aaa02d320c792c311d62e10a652594c2aa8513",
+      "size_bytes": 18049,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/mrpe-q001/run.mjs",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/mrpe-q001/verify.mjs",
+      "blob_sha": "7f19d6efaaa44da963d9562cca10b355d8d16e10",
+      "size_bytes": 933,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/mrpe-q001/verify.mjs",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "research/physlib-maxwell-zoo-2026-11-16/AMENDMENTS.md",
       "blob_sha": "0d9568f262ac0a1fcaa510cdd050005cf3fca6c9",
       "size_bytes": 2565,
@@ -6930,6 +7147,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "The-Signed-Memory-Identity-Equivalence-Cancellation-and-Cognition-2026-12-04.md",
+      "blob_sha": "8c401e978b4a495c983d2f5eaad79abf24e8a0ce",
+      "size_bytes": 16796,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/The-Signed-Memory-Identity-Equivalence-Cancellation-and-Cognition-2026-12-04.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "The-Theory-That-Was-Allowed-to-Fail-2026-11-09.md",
       "blob_sha": "bf2d02c01b922d5fe3716c8d45eb7ef27a2ec73d",
       "size_bytes": 25718,
@@ -7215,6 +7443,82 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Vulkan-VM-Crucible-Preliminary-Zoo-Audit-2026-11-28.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "WE-003A-Radix-Independence-of-the-Breath-2026-12-04.md",
+      "blob_sha": "88c9292f39e7159abf7a70397caf4c6543776248",
+      "size_bytes": 14090,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/WE-003A-Radix-Independence-of-the-Breath-2026-12-04.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "WE-005-replay/discrete.py",
+      "blob_sha": "2042e634b966c97809b6c2bf27e8cd96370b60c9",
+      "size_bytes": 5344,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/WE-005-replay/discrete.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "WE-005-replay/README.md",
+      "blob_sha": "5c4817ae7c9ec0b2c004845924e08373df62a539",
+      "size_bytes": 1452,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/WE-005-replay/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "WE-005-replay/SHA256SUMS",
+      "blob_sha": "f032df57b978567efcd311c4b78b42ca384e7819",
+      "size_bytes": 1171,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/WE-005-replay/SHA256SUMS",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "WE-005-replay/spectral.py",
+      "blob_sha": "8894a2cef0cd60e70d58c605b0adfe8d80460f29",
+      "size_bytes": 4757,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/WE-005-replay/spectral.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "WE-005-replay/we004_hidden_witness.npz.zlib.b64",
+      "blob_sha": "8eb2ef0175f6b811d6b6cf81837ee95535289af5",
+      "size_bytes": 2801,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/WE-005-replay/we004_hidden_witness.npz.zlib.b64",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "WE-005-Reversibility-Reachability-and-Observer-Completeness-2026-12-04.md",
+      "blob_sha": "4ce1dcb12778fd24783366bd7a2e6202c1a0b3d2",
+      "size_bytes": 12668,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/WE-005-Reversibility-Reachability-and-Observer-Completeness-2026-12-04.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

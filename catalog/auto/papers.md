@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-03T18:19:29+00:00
+**Snapshot:** 2026-12-04T23:21:49+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -27,6 +27,8 @@
 | DEVS2-Protocol.md | 5163 | [Open](https://github.com/enuminous/papers/blob/main/DEVS2-Protocol.md) |
 | Devs2.0-EFMW.md | 17276 | [Open](https://github.com/enuminous/papers/blob/main/Devs2.0-EFMW.md) |
 | Do-Opposing-Errors-Predict-Human-Confidence-2026-11-06.md | 11595 | [Open](https://github.com/enuminous/papers/blob/main/Do-Opposing-Errors-Predict-Human-Confidence-2026-11-06.md) |
+| ECHOSWARM-001-Distributed-Epistemic-Reconstruction-2026-12-03.md | 10347 | [Open](https://github.com/enuminous/papers/blob/main/ECHOSWARM-001-Distributed-Epistemic-Reconstruction-2026-12-03.md) |
+| ECHOSWARM-001/README.md | 4846 | [Open](https://github.com/enuminous/papers/blob/main/ECHOSWARM-001/README.md) |
 | Efficient_Coding_The_EFMW_System.docx | 16983 | [Open](https://github.com/enuminous/papers/blob/main/Efficient_Coding_The_EFMW_System.docx) |
 | EFMW Neural CA.html | 26068 | [Open](https://github.com/enuminous/papers/blob/main/EFMW%20Neural%20CA.html) |
 | EFMW-and-Boardy-Methods-Paper.md | 11103 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-and-Boardy-Methods-Paper.md) |
@@ -118,7 +120,7 @@
 | Human-Centric-AGI-Partnerships.md | 19960 | [Open](https://github.com/enuminous/papers/blob/main/Human-Centric-AGI-Partnerships.md) |
 | HYP-001-P2-Memory-Hysteresis-Experimental-Protocol-2026-11-16.docx | 56814 | [Open](https://github.com/enuminous/papers/blob/main/HYP-001-P2-Memory-Hysteresis-Experimental-Protocol-2026-11-16.docx) |
 | HYP-001-P2-Memory-Hysteresis-Experimental-Protocol-2026-11-16.md | 38693 | [Open](https://github.com/enuminous/papers/blob/main/HYP-001-P2-Memory-Hysteresis-Experimental-Protocol-2026-11-16.md) |
-| index.html | 51912 | [Open](https://github.com/enuminous/papers/blob/main/index.html) |
+| index.html | 52694 | [Open](https://github.com/enuminous/papers/blob/main/index.html) |
 | IST-001-Deriving-Informational-Stress-from-Covariant-Memory-and-Reservoir-Models-2026-11-09.md | 10938 | [Open](https://github.com/enuminous/papers/blob/main/IST-001-Deriving-Informational-Stress-from-Covariant-Memory-and-Reservoir-Models-2026-11-09.md) |
 | IST-FAM-001-Referee-Review-and-Spectral-Novelty-Audit-2026-11-09.md | 21247 | [Open](https://github.com/enuminous/papers/blob/main/IST-FAM-001-Referee-Review-and-Spectral-Novelty-Audit-2026-11-09.md) |
 | Master-LightWeb-Namespace.md | 25678 | [Open](https://github.com/enuminous/papers/blob/main/Master-LightWeb-Namespace.md) |
@@ -137,6 +139,7 @@
 | Monolithic-Zoo-Certified-Auditor-Licensing-Business-Model.md | 23175 | [Open](https://github.com/enuminous/papers/blob/main/Monolithic-Zoo-Certified-Auditor-Licensing-Business-Model.md) |
 | MONOLITHIC_FORMALIZATION_P0_HANDOFF.md | 7867 | [Open](https://github.com/enuminous/papers/blob/main/MONOLITHIC_FORMALIZATION_P0_HANDOFF.md) |
 | Monolithic_Zoo_46_Main_Sequence.docx | 69640 | [Open](https://github.com/enuminous/papers/blob/main/Monolithic_Zoo_46_Main_Sequence.docx) |
+| MRPE-Q001-Physical-Representation-and-Computational-Complexity-2026-12-03.md | 17905 | [Open](https://github.com/enuminous/papers/blob/main/MRPE-Q001-Physical-Representation-and-Computational-Complexity-2026-12-03.md) |
 | My-Dinner-With-Claude-2026-11-11.md | 16197 | [Open](https://github.com/enuminous/papers/blob/main/My-Dinner-With-Claude-2026-11-11.md) |
 | NASA_Anomalous_Incident_Continuity_Report.docx | 63199 | [Open](https://github.com/enuminous/papers/blob/main/NASA_Anomalous_Incident_Continuity_Report.docx) |
 | Next-Paper-EFMW-Boardy-Ablation.md | 6251 | [Open](https://github.com/enuminous/papers/blob/main/Next-Paper-EFMW-Boardy-Ablation.md) |
@@ -147,6 +150,7 @@
 | OPH_FINITE_LATTICE_PROGRESS_AND_FORMALIZATION.md | 16782 | [Open](https://github.com/enuminous/papers/blob/main/OPH_FINITE_LATTICE_PROGRESS_AND_FORMALIZATION.md) |
 | Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md | 25267 | [Open](https://github.com/enuminous/papers/blob/main/Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md) |
 | ORION-MMP-002-Representation-Recognition-and-Symmetry-2026-12-02.md | 17060 | [Open](https://github.com/enuminous/papers/blob/main/ORION-MMP-002-Representation-Recognition-and-Symmetry-2026-12-02.md) |
+| ORION-MMP-003-Access-Cost-and-Nonlinear-Representation-Traps-2026-12-03.md | 17199 | [Open](https://github.com/enuminous/papers/blob/main/ORION-MMP-003-Access-Cost-and-Nonlinear-Representation-Traps-2026-12-03.md) |
 | ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md | 21775 | [Open](https://github.com/enuminous/papers/blob/main/ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md) |
 | ORION-SD-002-evidence/requirements.txt | 16 | [Open](https://github.com/enuminous/papers/blob/main/ORION-SD-002-evidence/requirements.txt) |
 | Physlib-Maxwell-Full-Zoo-Audit-2026-11-16.md | 15082 | [Open](https://github.com/enuminous/papers/blob/main/Physlib-Maxwell-Full-Zoo-Audit-2026-11-16.md) |
@@ -156,7 +160,7 @@
 | QNET-001-artifacts/requirements.txt | 79 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/requirements.txt) |
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
-| README.md | 69886 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 70306 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | research/cl33-review-2026-10-25/README.md | 2709 | [Open](https://github.com/enuminous/papers/blob/main/research/cl33-review-2026-10-25/README.md) |
 | research/cmb-alignment/nonzero-vorticity/v1/DERIVATION.md | 17260 | [Open](https://github.com/enuminous/papers/blob/main/research/cmb-alignment/nonzero-vorticity/v1/DERIVATION.md) |
@@ -282,6 +286,9 @@
 | research/metacognition-matched-histories/requirements.txt | 61 | [Open](https://github.com/enuminous/papers/blob/main/research/metacognition-matched-histories/requirements.txt) |
 | research/moc-001/README.md | 3322 | [Open](https://github.com/enuminous/papers/blob/main/research/moc-001/README.md) |
 | research/moc-001/UNITY_APPENDIX.md | 9838 | [Open](https://github.com/enuminous/papers/blob/main/research/moc-001/UNITY_APPENDIX.md) |
+| research/mrpe-q001/HARDWARE_PROTOCOL.md | 4969 | [Open](https://github.com/enuminous/papers/blob/main/research/mrpe-q001/HARDWARE_PROTOCOL.md) |
+| research/mrpe-q001/PROTOCOL.md | 4889 | [Open](https://github.com/enuminous/papers/blob/main/research/mrpe-q001/PROTOCOL.md) |
+| research/mrpe-q001/README.md | 426 | [Open](https://github.com/enuminous/papers/blob/main/research/mrpe-q001/README.md) |
 | research/physlib-maxwell-zoo-2026-11-16/AMENDMENTS.md | 2565 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/AMENDMENTS.md) |
 | research/physlib-maxwell-zoo-2026-11-16/AUDIT_PLAN.md | 5857 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/AUDIT_PLAN.md) |
 | research/physlib-maxwell-zoo-2026-11-16/FULL_ROSTER.md | 13028 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/FULL_ROSTER.md) |
@@ -333,6 +340,7 @@
 | The-Record-Donald-J-Trump-Research-Draft.md | 176221 | [Open](https://github.com/enuminous/papers/blob/main/The-Record-Donald-J-Trump-Research-Draft.md) |
 | The-Rug-That-Started-Dude-Physics-2026-11-07.md | 8895 | [Open](https://github.com/enuminous/papers/blob/main/The-Rug-That-Started-Dude-Physics-2026-11-07.md) |
 | The-Signed-Memory-Identity-and-Human-Self-Correction-2026-11-06.md | 17404 | [Open](https://github.com/enuminous/papers/blob/main/The-Signed-Memory-Identity-and-Human-Self-Correction-2026-11-06.md) |
+| The-Signed-Memory-Identity-Equivalence-Cancellation-and-Cognition-2026-12-04.md | 16796 | [Open](https://github.com/enuminous/papers/blob/main/The-Signed-Memory-Identity-Equivalence-Cancellation-and-Cognition-2026-12-04.md) |
 | The-Theory-That-Was-Allowed-to-Fail-2026-11-09.md | 25718 | [Open](https://github.com/enuminous/papers/blob/main/The-Theory-That-Was-Allowed-to-Fail-2026-11-09.md) |
 | The-Universe-Has-Been-Formally-Diagnosed-A-Satirical-Zoo-Paper.md | 11788 | [Open](https://github.com/enuminous/papers/blob/main/The-Universe-Has-Been-Formally-Diagnosed-A-Satirical-Zoo-Paper.md) |
 | The-World-Will-Be-Tlon-2026-11-25.md | 2411 | [Open](https://github.com/enuminous/papers/blob/main/The-World-Will-Be-Tlon-2026-11-25.md) |
@@ -357,6 +365,9 @@
 | UCRM-v1.2-Full-Referee-Report-2026-11-01.md | 33635 | [Open](https://github.com/enuminous/papers/blob/main/UCRM-v1.2-Full-Referee-Report-2026-11-01.md) |
 | UNITY-001-Pathway-to-Physical-Unification-Action-Plan-2026-11-08.md | 21011 | [Open](https://github.com/enuminous/papers/blob/main/UNITY-001-Pathway-to-Physical-Unification-Action-Plan-2026-11-08.md) |
 | Vulkan-VM-Crucible-Preliminary-Zoo-Audit-2026-11-28.md | 4587 | [Open](https://github.com/enuminous/papers/blob/main/Vulkan-VM-Crucible-Preliminary-Zoo-Audit-2026-11-28.md) |
+| WE-003A-Radix-Independence-of-the-Breath-2026-12-04.md | 14090 | [Open](https://github.com/enuminous/papers/blob/main/WE-003A-Radix-Independence-of-the-Breath-2026-12-04.md) |
+| WE-005-replay/README.md | 1452 | [Open](https://github.com/enuminous/papers/blob/main/WE-005-replay/README.md) |
+| WE-005-Reversibility-Reachability-and-Observer-Completeness-2026-12-04.md | 12668 | [Open](https://github.com/enuminous/papers/blob/main/WE-005-Reversibility-Reachability-and-Observer-Completeness-2026-12-04.md) |
 | Weaver-OS-EFMW-Residual-Core-Formalization.md | 26155 | [Open](https://github.com/enuminous/papers/blob/main/Weaver-OS-EFMW-Residual-Core-Formalization.md) |
 | What-If-the-Whole-Universe-Is-Spinning-2026-11-18.md | 14439 | [Open](https://github.com/enuminous/papers/blob/main/What-If-the-Whole-Universe-Is-Spinning-2026-11-18.md) |
 | What-Would-Change-Our-Minds-2026-11-22.md | 7242 | [Open](https://github.com/enuminous/papers/blob/main/What-Would-Change-Our-Minds-2026-11-22.md) |
@@ -367,4 +378,4 @@
 | WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md | 15106 | [Open](https://github.com/enuminous/papers/blob/main/WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md) |
 | WORLD-GRID-005-Equal-Budget-Negative-Result.md | 11723 | [Open](https://github.com/enuminous/papers/blob/main/WORLD-GRID-005-Equal-Budget-Negative-Result.md) |
 
-**Document-like files listed:** 359
+**Document-like files listed:** 370

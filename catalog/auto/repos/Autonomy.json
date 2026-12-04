@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Autonomy",
   "default_branch": "main",
-  "tree_sha": "49b3240e83fd745db781529445a2ff58d79aca77",
+  "tree_sha": "2ea05b56022d8369814eb8de8f3bffde7b16ef1a",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -44,6 +44,16 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/Autonomy/blob/main/autonomy/__main__.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "autonomy/choice_agent.py",
+      "blob_sha": "3b489f86780dc7a6382ed297fe345bb6dc328874",
+      "size_bytes": 5995,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Autonomy/blob/main/autonomy/choice_agent.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -105,6 +115,16 @@
         "document"
       ],
       "url": "https://github.com/enuminous/Autonomy/blob/main/docs/AUT-001.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/AUT-002.md",
+      "blob_sha": "18597e0dc62a2c9e01e9fb96a4891d49ca90c036",
+      "size_bytes": 5530,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Autonomy/blob/main/docs/AUT-002.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -220,8 +240,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "2e6d124a1d1a7967316f32c4b4e80ddf30e680f6",
-      "size_bytes": 5421,
+      "blob_sha": "ac8ddc0a0416804885dbc4b1864f9bec48cc341d",
+      "size_bytes": 6167,
       "kinds": [
         "document"
       ],
@@ -316,6 +336,16 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/Autonomy/blob/main/tests/test_browser_model.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "tests/test_choice_agent.py",
+      "blob_sha": "6f50a4c366171d496de2f80fb088abf6ef5d86be",
+      "size_bytes": 4174,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Autonomy/blob/main/tests/test_choice_agent.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-04T23:21:49+00:00
+**Snapshot:** 2026-12-05T22:44:03+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -19,6 +19,7 @@
 | Beyond-the-Trace-ROT-009-Exact-Einstein-Source-Obstruction-2026-11-17.md | 21163 | [Open](https://github.com/enuminous/papers/blob/main/Beyond-the-Trace-ROT-009-Exact-Einstein-Source-Obstruction-2026-11-17.md) |
 | Bloke-Parallel-Qudit-Sheets-Referee-Report-2026-11-01.md | 19715 | [Open](https://github.com/enuminous/papers/blob/main/Bloke-Parallel-Qudit-Sheets-Referee-Report-2026-11-01.md) |
 | BSD-Three-Prime-Parity-and-Fixed-Invariants.md | 24024 | [Open](https://github.com/enuminous/papers/blob/main/BSD-Three-Prime-Parity-and-Fixed-Invariants.md) |
+| C1-GRAV-001-Pulsar-Decay-Positive-Energy-and-Vector-Resonance-2026-12-04.md | 8040 | [Open](https://github.com/enuminous/papers/blob/main/C1-GRAV-001-Pulsar-Decay-Positive-Energy-and-Vector-Resonance-2026-12-04.md) |
 | Can-Space-Be-Made-of-Quantum-Connections-2026-11-26.md | 15261 | [Open](https://github.com/enuminous/papers/blob/main/Can-Space-Be-Made-of-Quantum-Connections-2026-11-26.md) |
 | CFSG-Preliminary-Audit-Source-Preflight-and-Rebuild-Status-2026-10-30.md | 18139 | [Open](https://github.com/enuminous/papers/blob/main/CFSG-Preliminary-Audit-Source-Preflight-and-Rebuild-Status-2026-10-30.md) |
 | CL33-Review-and-Reproducibility-Repair.md | 21756 | [Open](https://github.com/enuminous/papers/blob/main/CL33-Review-and-Reproducibility-Repair.md) |
@@ -120,7 +121,7 @@
 | Human-Centric-AGI-Partnerships.md | 19960 | [Open](https://github.com/enuminous/papers/blob/main/Human-Centric-AGI-Partnerships.md) |
 | HYP-001-P2-Memory-Hysteresis-Experimental-Protocol-2026-11-16.docx | 56814 | [Open](https://github.com/enuminous/papers/blob/main/HYP-001-P2-Memory-Hysteresis-Experimental-Protocol-2026-11-16.docx) |
 | HYP-001-P2-Memory-Hysteresis-Experimental-Protocol-2026-11-16.md | 38693 | [Open](https://github.com/enuminous/papers/blob/main/HYP-001-P2-Memory-Hysteresis-Experimental-Protocol-2026-11-16.md) |
-| index.html | 52694 | [Open](https://github.com/enuminous/papers/blob/main/index.html) |
+| index.html | 53740 | [Open](https://github.com/enuminous/papers/blob/main/index.html) |
 | IST-001-Deriving-Informational-Stress-from-Covariant-Memory-and-Reservoir-Models-2026-11-09.md | 10938 | [Open](https://github.com/enuminous/papers/blob/main/IST-001-Deriving-Informational-Stress-from-Covariant-Memory-and-Reservoir-Models-2026-11-09.md) |
 | IST-FAM-001-Referee-Review-and-Spectral-Novelty-Audit-2026-11-09.md | 21247 | [Open](https://github.com/enuminous/papers/blob/main/IST-FAM-001-Referee-Review-and-Spectral-Novelty-Audit-2026-11-09.md) |
 | Master-LightWeb-Namespace.md | 25678 | [Open](https://github.com/enuminous/papers/blob/main/Master-LightWeb-Namespace.md) |
@@ -136,6 +137,7 @@
 | Monolithic-Diplomatic-Declaration-on-Peace-2026-12-01.md | 11699 | [Open](https://github.com/enuminous/papers/blob/main/Monolithic-Diplomatic-Declaration-on-Peace-2026-12-01.md) |
 | monolithic-open-mathematical-intelligence-revolution.md | 14743 | [Open](https://github.com/enuminous/papers/blob/main/monolithic-open-mathematical-intelligence-revolution.md) |
 | Monolithic-Puts-Its-Research-to-the-Test-2026-10-29.md | 23143 | [Open](https://github.com/enuminous/papers/blob/main/Monolithic-Puts-Its-Research-to-the-Test-2026-10-29.md) |
+| MONOLITHIC-STATEMENT-AI-Cryptography-and-Mathematical-Assurance-2026-12-05.md | 6987 | [Open](https://github.com/enuminous/papers/blob/main/MONOLITHIC-STATEMENT-AI-Cryptography-and-Mathematical-Assurance-2026-12-05.md) |
 | Monolithic-Zoo-Certified-Auditor-Licensing-Business-Model.md | 23175 | [Open](https://github.com/enuminous/papers/blob/main/Monolithic-Zoo-Certified-Auditor-Licensing-Business-Model.md) |
 | MONOLITHIC_FORMALIZATION_P0_HANDOFF.md | 7867 | [Open](https://github.com/enuminous/papers/blob/main/MONOLITHIC_FORMALIZATION_P0_HANDOFF.md) |
 | Monolithic_Zoo_46_Main_Sequence.docx | 69640 | [Open](https://github.com/enuminous/papers/blob/main/Monolithic_Zoo_46_Main_Sequence.docx) |
@@ -160,8 +162,15 @@
 | QNET-001-artifacts/requirements.txt | 79 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/requirements.txt) |
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
-| README.md | 70306 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 71002 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
+| research/c1-grav-001/AUDIT.md | 5706 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/AUDIT.md) |
+| research/c1-grav-001/DERIVATIONS.md | 9084 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/DERIVATIONS.md) |
+| research/c1-grav-001/FINDINGS.md | 7293 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/FINDINGS.md) |
+| research/c1-grav-001/PROTOCOL.md | 3259 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/PROTOCOL.md) |
+| research/c1-grav-001/PUBLICATION.md | 899 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/PUBLICATION.md) |
+| research/c1-grav-001/README.md | 396 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/README.md) |
+| research/c1-grav-001/requirements.txt | 60 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/requirements.txt) |
 | research/cl33-review-2026-10-25/README.md | 2709 | [Open](https://github.com/enuminous/papers/blob/main/research/cl33-review-2026-10-25/README.md) |
 | research/cmb-alignment/nonzero-vorticity/v1/DERIVATION.md | 17260 | [Open](https://github.com/enuminous/papers/blob/main/research/cmb-alignment/nonzero-vorticity/v1/DERIVATION.md) |
 | research/cmb-alignment/nonzero-vorticity/v1/requirements.txt | 55 | [Open](https://github.com/enuminous/papers/blob/main/research/cmb-alignment/nonzero-vorticity/v1/requirements.txt) |
@@ -378,4 +387,4 @@
 | WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md | 15106 | [Open](https://github.com/enuminous/papers/blob/main/WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md) |
 | WORLD-GRID-005-Equal-Budget-Negative-Result.md | 11723 | [Open](https://github.com/enuminous/papers/blob/main/WORLD-GRID-005-Equal-Budget-Negative-Result.md) |
 
-**Document-like files listed:** 370
+**Document-like files listed:** 379

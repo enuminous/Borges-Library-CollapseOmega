@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "0c22ee26814985437d6e2fee9c894f4336d82c41",
+  "tree_sha": "f4d1bff811cacb7888ca2379668ea3c6e673316b",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -401,6 +401,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/BSD-Three-Prime-Parity-and-Fixed-Invariants.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "C1-GRAV-001-Pulsar-Decay-Positive-Energy-and-Vector-Resonance-2026-12-04.md",
+      "blob_sha": "bf74627d4b8bd43013373695ea1669c55a051cdf",
+      "size_bytes": 8040,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/C1-GRAV-001-Pulsar-Decay-Positive-Energy-and-Vector-Resonance-2026-12-04.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2024,8 +2035,8 @@
     },
     {
       "path": "index.html",
-      "blob_sha": "662e24baa08ee7314d8ec98bf77e6059afc42f5d",
-      "size_bytes": 52694,
+      "blob_sha": "60ad6f7edde21ad53998a0d429cbd12750d2e993",
+      "size_bytes": 53740,
       "kinds": [
         "document",
         "papers_document"
@@ -2200,6 +2211,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Monolithic-Puts-Its-Research-to-the-Test-2026-10-29.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "MONOLITHIC-STATEMENT-AI-Cryptography-and-Mathematical-Assurance-2026-12-05.md",
+      "blob_sha": "a8dcf1e7c5221c7e068eacd00999562f0ad0ec66",
+      "size_bytes": 6987,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/MONOLITHIC-STATEMENT-AI-Cryptography-and-Mathematical-Assurance-2026-12-05.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2622,8 +2644,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "46b46c09d4b0c44fdeed6de7a3497e2a8b534759",
-      "size_bytes": 70306,
+      "blob_sha": "d109e9d092771dda989e012d0ed32a813f190349",
+      "size_bytes": 71002,
       "kinds": [
         "document",
         "papers_document"
@@ -2640,6 +2662,227 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/AUDIT.md",
+      "blob_sha": "949708ced3bf21fe63b8afd85a1d9a9223301812",
+      "size_bytes": 5706,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/AUDIT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/build_report.py",
+      "blob_sha": "76d82fd7141636862c3944782a8565d62e704195",
+      "size_bytes": 10902,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/build_report.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/C1-GRAV-001-Reproducible-Research.zip",
+      "blob_sha": "ae9cd296c2892d087d7b9f7b09928509b2856b2a",
+      "size_bytes": 259327,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/C1-GRAV-001-Reproducible-Research.zip",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/DERIVATIONS.md",
+      "blob_sha": "2b73735bbc9b5dba21301e7e8443d8048049405b",
+      "size_bytes": 9084,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/DERIVATIONS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/FINDINGS.md",
+      "blob_sha": "6f5ace4e4b20cea439c6844b2d589da2624281e0",
+      "size_bytes": 7293,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/FINDINGS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/MANIFEST.json",
+      "blob_sha": "c930722f6f6d89730366cc32fab20f482e5a11de",
+      "size_bytes": 1646,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/MANIFEST.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/PROTOCOL.md",
+      "blob_sha": "4ca6bbb443dbd8fbe48aabf3cdb5463841733313",
+      "size_bytes": 3259,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/PUBLICATION.md",
+      "blob_sha": "3dd4d5d57cfaa3da9bbb5c54f570749ab321b1e2",
+      "size_bytes": 899,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/PUBLICATION.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/README.md",
+      "blob_sha": "1b0f83b585e35413b18a44938d7aba4ed574e3ed",
+      "size_bytes": 396,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/requirements.txt",
+      "blob_sha": "99258dcbdbe82cd9ced913c4a05985d9127031d3",
+      "size_bytes": 60,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/requirements.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/results/dipole_threshold_kinematics.csv",
+      "blob_sha": "94ce93790d51a633c59b6695b34e8fafe9676500",
+      "size_bytes": 828,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/results/dipole_threshold_kinematics.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/results/energy_profile.csv",
+      "blob_sha": "ae4fae571487867c2d7e78c858f9914c409c7853",
+      "size_bytes": 52984,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/results/energy_profile.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/results/floquet_scan.csv",
+      "blob_sha": "41cb1014e95952bbfeb924e3aab634103f9b5a05",
+      "size_bytes": 9153,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/results/floquet_scan.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/results/overview.png",
+      "blob_sha": "72ac517cc50a2b59799a92bcebb4bb9e026ec4c3",
+      "size_bytes": 189825,
+      "kinds": [
+        "data_or_result",
+        "media"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/results/overview.png",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/results/results.json",
+      "blob_sha": "666484e08f14e9fcf92a78956109ef53b689c276",
+      "size_bytes": 8793,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/results/results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/results/symbolic_checks.json",
+      "blob_sha": "359dafea7c418a82e08bff855bfb46c07b6257fb",
+      "size_bytes": 344,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/results/symbolic_checks.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/results/vector_pump.csv",
+      "blob_sha": "3ea87a2979a3327ffcfbc299cc72840838cbe53f",
+      "size_bytes": 76873,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/results/vector_pump.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/run.log",
+      "blob_sha": "bd75c26f1b59d6c74baab03ce16381949f4dcb41",
+      "size_bytes": 4713,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/run.log",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/run.py",
+      "blob_sha": "b5b8c44b395e365b91842e72ad012f660fbe2da9",
+      "size_bytes": 11864,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/stellar_solver.py",
+      "blob_sha": "c8016c36aa43daaafc694748991d69b9feceab82",
+      "size_bytes": 3343,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/stellar_solver.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/c1-grav-001/symbolic_checks.py",
+      "blob_sha": "9444e1af9c5d6083b16ea366a677049fbc33d873",
+      "size_bytes": 1158,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/symbolic_checks.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

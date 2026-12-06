@@ -1,0 +1,264 @@
+{
+  "repository": "enuminous/PQC",
+  "default_branch": "main",
+  "tree_sha": "70256ca1cb2a84714719c4d909e4a427eabdb240",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": ".github/workflows/lab.yml",
+      "blob_sha": "cce18356bdb668abd0ba0dc77175cfac23832b7f",
+      "size_bytes": 2071,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/.github/workflows/lab.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/pqc-003.yml",
+      "blob_sha": "17b36876c177094b45bc731f3cb34d3e2c71391d",
+      "size_bytes": 1516,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/.github/workflows/pqc-003.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-001/ORIGINAL-SHA256SUMS.txt",
+      "blob_sha": "86f2c433212a9f4a0455a121869376b9291634e3",
+      "size_bytes": 737,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-001/ORIGINAL-SHA256SUMS.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-001/PROTOCOL.md",
+      "blob_sha": "ded9cef6fa0a9919157c417e4bac7ff3794486d3",
+      "size_bytes": 3604,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-001/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-001/README.md",
+      "blob_sha": "0b52ec89962e88c9b07c34778c93c9880011eb0b",
+      "size_bytes": 3724,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-001/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-001/REPORT.md",
+      "blob_sha": "feefe88e448b1c2d7bb55e742eddd5604b505410",
+      "size_bytes": 6554,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-001/REPORT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-001/results.csv",
+      "blob_sha": "4b407c7213b80b0306afde05d8a2bd3525480969",
+      "size_bytes": 4795,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-001/results.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-001/run.py",
+      "blob_sha": "7157d7828e832dc3163dafa3ecce61ef96d20e1b",
+      "size_bytes": 8794,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-001/run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-002/PROTOCOL.md",
+      "blob_sha": "81b5291f8181f0f0bbc4f616bc25c03fe75a9e73",
+      "size_bytes": 6789,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-002/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-002/README.md",
+      "blob_sha": "68c1210fef52893ae98bedb7c18a036eb6b24fbf",
+      "size_bytes": 3560,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-002/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-002/REPORT.md",
+      "blob_sha": "16cfb34472971162e41feef83701011022903c3c",
+      "size_bytes": 11100,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-002/REPORT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-002/results.csv",
+      "blob_sha": "3e70ff80a0003b14209a04a1268189678397d563",
+      "size_bytes": 7837,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-002/results.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-002/run.py",
+      "blob_sha": "85b70d2f5f30d98ce2c8ab70007967f74c142040",
+      "size_bytes": 12135,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-002/run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-002/SHA256SUMS.txt",
+      "blob_sha": "961f7f708bfef6205b44b99a7c8b9fd217158bfb",
+      "size_bytes": 547,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-002/SHA256SUMS.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-003/ERRATUM-one-hop.md",
+      "blob_sha": "0777f91126595c2d3c73a90f45daf11369f7c861",
+      "size_bytes": 1505,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-003/ERRATUM-one-hop.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-003/PROTOCOL.md",
+      "blob_sha": "fa716913a96e2ab67838a977ebd9fa4b01b3bf00",
+      "size_bytes": 5258,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-003/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-003/replay.json",
+      "blob_sha": "da91790c529dbb4febe92365ec40446dd1753a12",
+      "size_bytes": 161,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-003/replay.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-003/REPORT.md",
+      "blob_sha": "e1844cd0fdf2aa1f7a34809838b191529821c9dd",
+      "size_bytes": 7557,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-003/REPORT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-003/results.json",
+      "blob_sha": "c71b0f168aecb6c1a0cccdfa86539c1e2367efa5",
+      "size_bytes": 34381,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-003/results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-PQC-003/run.cjs",
+      "blob_sha": "bac21611ea64e50fa18ebe6929eda84b6473308f",
+      "size_bytes": 8676,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/EFMW-PQC-003/run.cjs",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/MONOLITHIC-STATEMENT-AI-Cryptography-and-Mathematical-Assurance-2026-12-05.md",
+      "blob_sha": "a8dcf1e7c5221c7e068eacd00999562f0ad0ec66",
+      "size_bytes": 6987,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/experiments/MONOLITHIC-STATEMENT-AI-Cryptography-and-Mathematical-Assurance-2026-12-05.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "b890484027250c2572c760be4245602fac926008",
+      "size_bytes": 89543,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "c083bb93b799ff7ec8c9f10aec35573bbddb6ca6",
+      "size_bytes": 4469,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ROADMAP.md",
+      "blob_sha": "ff5d0a412e20754f0b04fa65442cf4a624838dea",
+      "size_bytes": 1851,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/PQC/blob/main/ROADMAP.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

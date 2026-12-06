@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/SAM",
   "default_branch": "main",
-  "tree_sha": "d4e4b9f5cdd4cc975e0de44cf1b243a4ff49991f",
+  "tree_sha": "2e8d4b68b85b61bd875e74257b4ce865f93839ae",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -44,6 +44,49 @@
         "data_or_result"
       ],
       "url": "https://github.com/enuminous/SAM/blob/main/DEMO-RESULT.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-SAM-PQ-002/PROTOCOL.md",
+      "blob_sha": "f4c1fdc88b7abb6b81b237f952e49108ed26d29d",
+      "size_bytes": 4929,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/SAM/blob/main/experiments/EFMW-SAM-PQ-002/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-SAM-PQ-002/REPORT.md",
+      "blob_sha": "ecf8a29441df32d9c87f009261530032304fa6c0",
+      "size_bytes": 7981,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/SAM/blob/main/experiments/EFMW-SAM-PQ-002/REPORT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-SAM-PQ-002/results.json",
+      "blob_sha": "28a56c9ec1b8d5c164e48565677c86eae9ce3ce1",
+      "size_bytes": 9352,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/SAM/blob/main/experiments/EFMW-SAM-PQ-002/results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-SAM-PQ-002/run.py",
+      "blob_sha": "6e262e3a45473764a7d8eac59ed26146701238bd",
+      "size_bytes": 13121,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/SAM/blob/main/experiments/EFMW-SAM-PQ-002/run.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -108,8 +151,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "0716e9bb442dc23324c54e325b293c538e4f8545",
-      "size_bytes": 5666,
+      "blob_sha": "a9b7e4e1187350cd7454c6399d5677a5d55487ba",
+      "size_bytes": 6408,
       "kinds": [
         "document"
       ],

@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-05T22:44:03+00:00",
+  "generated_at_utc": "2026-12-06T22:50:12+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
-  "repositories_found": 182,
-  "complete_repositories": 180,
+  "repositories_found": 185,
+  "complete_repositories": 183,
   "stale_repositories": 0,
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9319,
-    "papers_document": 379,
-    "data_or_result": 30567,
-    "reproducibility_source": 119953,
+    "document": 9364,
+    "papers_document": 388,
+    "data_or_result": 30603,
+    "reproducibility_source": 119987,
     "media": 2075,
-    "other": 11049,
-    "files": 144674
+    "other": 11059,
+    "files": 144777
   },
   "errors": [
     {
@@ -34,13 +34,13 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "f4d1bff811cacb7888ca2379668ea3c6e673316b",
-      "files": 738,
+      "tree_sha": "cc33648245abd238f0841cb48bd7b73ace0ff8df",
+      "files": 751,
       "counts": {
-        "document": 379,
-        "papers_document": 379,
-        "data_or_result": 213,
-        "reproducibility_source": 102,
+        "document": 388,
+        "papers_document": 388,
+        "data_or_result": 217,
+        "reproducibility_source": 104,
         "media": 11,
         "other": 132
       },
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "6b7684be875b7e6a11b564dce0f708586141dc46",
+      "tree_sha": "85ad97cf299704dd03b5dc322ac6547314946185",
       "files": 20,
       "counts": {
         "document": 10,
@@ -711,6 +711,25 @@
       },
       "status": "COMPLETE",
       "inventory": "repos/Chimera.json",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Chronos",
+      "repository": "enuminous/Chronos",
+      "default_branch": "main",
+      "tree_sha": "736fec23998a763ab8d478f36944839abb45476f",
+      "files": 30,
+      "counts": {
+        "document": 14,
+        "papers_document": 0,
+        "data_or_result": 5,
+        "reproducibility_source": 10,
+        "media": 0,
+        "other": 2
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/Chronos.json",
       "fork": false,
       "archived": false
     },
@@ -2786,6 +2805,25 @@
       "archived": false
     },
     {
+      "name": "PQC",
+      "repository": "enuminous/PQC",
+      "default_branch": "main",
+      "tree_sha": "70256ca1cb2a84714719c4d909e4a427eabdb240",
+      "files": 24,
+      "counts": {
+        "document": 15,
+        "papers_document": 0,
+        "data_or_result": 19,
+        "reproducibility_source": 2,
+        "media": 0,
+        "other": 2
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/PQC.json",
+      "fork": false,
+      "archived": false
+    },
+    {
       "name": "Pulse",
       "repository": "enuminous/Pulse",
       "default_branch": "main",
@@ -2979,13 +3017,13 @@
       "name": "SAM",
       "repository": "enuminous/SAM",
       "default_branch": "main",
-      "tree_sha": "d4e4b9f5cdd4cc975e0de44cf1b243a4ff49991f",
-      "files": 22,
+      "tree_sha": "2e8d4b68b85b61bd875e74257b4ce865f93839ae",
+      "files": 26,
       "counts": {
-        "document": 7,
+        "document": 9,
         "papers_document": 0,
-        "data_or_result": 5,
-        "reproducibility_source": 9,
+        "data_or_result": 9,
+        "reproducibility_source": 10,
         "media": 0,
         "other": 5
       },
@@ -3352,6 +3390,25 @@
       },
       "status": "COMPLETE",
       "inventory": "repos/Verbinski-Protocol.json",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Watermelon",
+      "repository": "enuminous/Watermelon",
+      "default_branch": "main",
+      "tree_sha": "785869b77244f224219b4aa8d7cdc6641f3f2dd9",
+      "files": 32,
+      "counts": {
+        "document": 5,
+        "papers_document": 0,
+        "data_or_result": 4,
+        "reproducibility_source": 19,
+        "media": 0,
+        "other": 6
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/Watermelon.json",
       "fork": false,
       "archived": false
     },

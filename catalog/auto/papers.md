@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-05T22:44:03+00:00
+**Snapshot:** 2026-12-06T22:50:12+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -65,6 +65,14 @@
 | EFMW-Physical-Validation-Attempt-008-Finite-Range-Degeneracy-2026-11-03.md | 3184 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Physical-Validation-Attempt-008-Finite-Range-Degeneracy-2026-11-03.md) |
 | EFMW-Physical-Validation-Recursive-Closure-2026-11-03.md | 6802 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Physical-Validation-Recursive-Closure-2026-11-03.md) |
 | EFMW-Physical-Validation-Research-Roadmap-2026-11-03.md | 9602 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Physical-Validation-Research-Roadmap-2026-11-03.md) |
+| EFMW-PQC-001/ORIGINAL-SHA256SUMS.txt | 737 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-PQC-001/ORIGINAL-SHA256SUMS.txt) |
+| EFMW-PQC-001/PROTOCOL.md | 3604 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-PQC-001/PROTOCOL.md) |
+| EFMW-PQC-001/README.md | 3724 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-PQC-001/README.md) |
+| EFMW-PQC-001/REPORT.md | 6554 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-PQC-001/REPORT.md) |
+| EFMW-PQC-002/PROTOCOL.md | 6789 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-PQC-002/PROTOCOL.md) |
+| EFMW-PQC-002/README.md | 3560 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-PQC-002/README.md) |
+| EFMW-PQC-002/REPORT.md | 11100 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-PQC-002/REPORT.md) |
+| EFMW-PQC-002/SHA256SUMS.txt | 547 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-PQC-002/SHA256SUMS.txt) |
 | EFMW-PSY-001-008-Recursive-Cognitive-Coherence.md | 5430 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-PSY-001-008-Recursive-Cognitive-Coherence.md) |
 | EFMW-QG-014-Local-Rank-2-Gauge-Symmetry-and-the-Relativistic-Obstruction-2026-11-26.md | 9569 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-QG-014-Local-Rank-2-Gauge-Symmetry-and-the-Relativistic-Obstruction-2026-11-26.md) |
 | EFMW-QG-015-Relativistic-Gauge-Geometry-2026-11-26.md | 9715 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-QG-015-Relativistic-Gauge-Geometry-2026-11-26.md) |
@@ -81,6 +89,7 @@
 | EFMW-QG-034-Volkov-Wipf-Finite-Spectral-Constant-Correction-2026-11-28.md | 9512 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-QG-034-Volkov-Wipf-Finite-Spectral-Constant-Correction-2026-11-28.md) |
 | EFMW-Quantum-Gravity-Interim-Report-QG-003-013-2026-11-26.md | 15669 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Quantum-Gravity-Interim-Report-QG-003-013-2026-11-26.md) |
 | EFMW-Quantum-Gravity-Microscopic-Constraint-Obstruction-QST-001-QG-030-2026-11-27.md | 34906 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Quantum-Gravity-Microscopic-Constraint-Obstruction-QST-001-QG-030-2026-11-27.md) |
+| EFMW-Roundtripping-From-Model-Critique-to-Reproducible-Correction-2026-12-06.md | 12905 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Roundtripping-From-Model-Critique-to-Reproducible-Correction-2026-12-06.md) |
 | EFMW-RP-001-Bubble-Memory-Detection-and-Identifiability.md | 34251 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-RP-001-Bubble-Memory-Detection-and-Identifiability.md) |
 | EFMW-Scientific-Validation-Roadmap-2026-11-15.md | 35435 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Scientific-Validation-Roadmap-2026-11-15.md) |
 | EFMW-Substance-D-From-Logos-to-Uber-Logos-2026-11-28.md | 5437 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Substance-D-From-Logos-to-Uber-Logos-2026-11-28.md) |
@@ -162,7 +171,7 @@
 | QNET-001-artifacts/requirements.txt | 79 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/requirements.txt) |
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
-| README.md | 71002 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 71390 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | research/c1-grav-001/AUDIT.md | 5706 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/AUDIT.md) |
 | research/c1-grav-001/DERIVATIONS.md | 9084 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/DERIVATIONS.md) |
@@ -387,4 +396,4 @@
 | WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md | 15106 | [Open](https://github.com/enuminous/papers/blob/main/WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md) |
 | WORLD-GRID-005-Equal-Budget-Negative-Result.md | 11723 | [Open](https://github.com/enuminous/papers/blob/main/WORLD-GRID-005-Equal-Budget-Negative-Result.md) |
 
-**Document-like files listed:** 379
+**Document-like files listed:** 388

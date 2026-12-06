@@ -1,0 +1,332 @@
+{
+  "repository": "enuminous/Watermelon",
+  "default_branch": "main",
+  "tree_sha": "785869b77244f224219b4aa8d7cdc6641f3f2dd9",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": ".github/workflows/verify.yml",
+      "blob_sha": "34138b2adcfeca817362b621ae5eca107cebd6ce",
+      "size_bytes": 5636,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/.github/workflows/verify.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".gitignore",
+      "blob_sha": "78d2a683c5b5371a7b19989896a875daf558fed9",
+      "size_bytes": 34,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/.gitignore",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Audit.lean",
+      "blob_sha": "8f4af8d32afbebe039dcd3faf75b683b3442cce7",
+      "size_bytes": 685,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/Audit.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "CITATION.cff",
+      "blob_sha": "1914ea1cb6807bd0e723810512fa321897b68e0f",
+      "size_bytes": 1463,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/CITATION.cff",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "FORMALIZATION.md",
+      "blob_sha": "0b5876294564a4cfe24355d5ff7462c38a8c5a2d",
+      "size_bytes": 6399,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/FORMALIZATION.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "d0feae52c50c7a9bac3922cac1f4a1fcc3690986",
+      "size_bytes": 221628,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lab.py",
+      "blob_sha": "4f1b0b478402f1308f520ba511f1be091e7b6b78",
+      "size_bytes": 9097,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/lab.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lake-manifest.json",
+      "blob_sha": "ba196eef13aab4b407474fbbcfbfb5af669814b9",
+      "size_bytes": 3517,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/lake-manifest.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lakefile.toml",
+      "blob_sha": "aadd3d1ac2f0dac3f6c0e45be10b536be33fe203",
+      "size_bytes": 244,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/lakefile.toml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean-toolchain",
+      "blob_sha": "7aca1d8a939cc24c413eddd793671cdce7070b74",
+      "size_bytes": 25,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/lean-toolchain",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "920c3dc3c993a7f47f215fd215649d5da1a4b792",
+      "size_bytes": 8264,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "RELEASE.md",
+      "blob_sha": "21726849a7c5d3a9a449f53b29cba1327639b4b7",
+      "size_bytes": 1277,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/RELEASE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/reference.json",
+      "blob_sha": "7d08a67deec9ca18b81188cf8355541e971e6742",
+      "size_bytes": 1357,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/results/reference.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/sensitivity.csv",
+      "blob_sha": "3ae2d3ab73eccab310185c51420f1575f8870585",
+      "size_bytes": 1269,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/results/sensitivity.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "scripts/audit_sources.py",
+      "blob_sha": "206646e3a2c78255dfc5760a0e437a5349247e7b",
+      "size_bytes": 1367,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/scripts/audit_sources.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "scripts/browser_check.py",
+      "blob_sha": "119404e17f26c5a82b6b1ae18ee17a912f9c0f39",
+      "size_bytes": 1733,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/scripts/browser_check.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "scripts/certificates.py",
+      "blob_sha": "76f2eb03042d55e195d2a8bc1030e4b6963b691e",
+      "size_bytes": 3047,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/scripts/certificates.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "scripts/check_labels.py",
+      "blob_sha": "495c9701e0f256e85319af763de5b03a1c26eb28",
+      "size_bytes": 833,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/scripts/check_labels.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "scripts/Export.lean",
+      "blob_sha": "6cf3f8f6786cebf3e2784888889b055d49d6af83",
+      "size_bytes": 487,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/scripts/Export.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SOURCES.md",
+      "blob_sha": "fe83ed066a85b90ceaea1db0096fb52eaa823c63",
+      "size_bytes": 6535,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/SOURCES.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Watermelon.lean",
+      "blob_sha": "f50b164d941e8fd36cb217a6594c29057745958f",
+      "size_bytes": 25,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/Watermelon.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Watermelon/Arc.lean",
+      "blob_sha": "795679987fad1ae202f8135609eac75e9737fb4b",
+      "size_bytes": 4174,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/Watermelon/Arc.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Watermelon/Basic.lean",
+      "blob_sha": "27aa4ddab01b66bb391806aaaec30a7a9b242125",
+      "size_bytes": 1559,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/Watermelon/Basic.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Watermelon/Dynamics.lean",
+      "blob_sha": "61b729a28a86c52af6da668f8280210e4aecda5e",
+      "size_bytes": 3931,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/Watermelon/Dynamics.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Watermelon/Flight.lean",
+      "blob_sha": "fd2b4cddfac41c73b9000f9e429dcc88f73013d3",
+      "size_bytes": 5825,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/Watermelon/Flight.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Watermelon/Grid.lean",
+      "blob_sha": "2c74cac88246123e62a7497bff2e8062fbbd87da",
+      "size_bytes": 4647,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/Watermelon/Grid.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Watermelon/GridData.lean",
+      "blob_sha": "cbe67535b33ac73441a6af5095d5fd8fe9a8ddd6",
+      "size_bytes": 11766,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/Watermelon/GridData.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Watermelon/Interior.lean",
+      "blob_sha": "1605e5e25b02306732ddfe2070cb5a5ad639c03c",
+      "size_bytes": 2752,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/Watermelon/Interior.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Watermelon/Intervals.lean",
+      "blob_sha": "d0a79957a96027f367fc81afa95a5bb1aaf2c11e",
+      "size_bytes": 6330,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/Watermelon/Intervals.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Watermelon/Series.lean",
+      "blob_sha": "ed383c5e82f4598ae07e7867dea99daeec95f1ae",
+      "size_bytes": 3194,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/Watermelon/Series.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Watermelon/Shell.lean",
+      "blob_sha": "cd791769c2ae969351a27091b6789a4f4ca4d9db",
+      "size_bytes": 5784,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/Watermelon/Shell.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Watermelon/Thresholds.lean",
+      "blob_sha": "fbb3a7569397befc856a8d592f6dad29b9324ed4",
+      "size_bytes": 5129,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/Watermelon/Thresholds.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-05T22:44:03+00:00 UTC  
+**Generated:** 2026-12-06T22:50:12+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
-**Discovered:** 182 repositories; 180 complete; 0 stale; 2 incomplete.
-**Inventory:** 144674 files, 9319 documents, 30567 data/result candidates, 119953 reproducibility-source candidates.
+**Discovered:** 185 repositories; 183 complete; 0 stale; 2 incomplete.
+**Inventory:** 144777 files, 9364 documents, 30603 data/result candidates, 119987 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 738 | 379 | 213 | 102 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 751 | 388 | 217 | 104 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
 | [alex-mrtb-verify-bundle](https://github.com/enuminous/alex-mrtb-verify-bundle) | 106 | 15 | 15 | 11 | COMPLETE | [Files](repos/alex-mrtb-verify-bundle.json) |
@@ -47,6 +47,7 @@
 | [CFSG](https://github.com/enuminous/CFSG) | 63217 | 907 | 14 | 58041 | PARTIAL_TRUNCATED | [Files](repos/CFSG.json) |
 | [Chameleon](https://github.com/enuminous/Chameleon) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Chameleon.json) |
 | [Chimera](https://github.com/enuminous/Chimera) | 10 | 5 | 1 | 2 | COMPLETE | [Files](repos/Chimera.json) |
+| [Chronos](https://github.com/enuminous/Chronos) | 30 | 14 | 5 | 10 | COMPLETE | [Files](repos/Chronos.json) |
 | [Circus](https://github.com/enuminous/Circus) | 9 | 2 | 4 | 2 | COMPLETE | [Files](repos/Circus.json) |
 | [Cobra](https://github.com/enuminous/Cobra) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Cobra.json) |
 | [Codex-888](https://github.com/enuminous/Codex-888) | 28 | 10 | 4 | 13 | COMPLETE | [Files](repos/Codex-888.json) |
@@ -156,6 +157,7 @@
 | [Penguin](https://github.com/enuminous/Penguin) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Penguin.json) |
 | [Phase-Vorticity-Lab](https://github.com/enuminous/Phase-Vorticity-Lab) | 52 | 13 | 30 | 19 | COMPLETE | [Files](repos/Phase-Vorticity-Lab.json) |
 | [Phoenix](https://github.com/enuminous/Phoenix) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Phoenix.json) |
+| [PQC](https://github.com/enuminous/PQC) | 24 | 15 | 19 | 2 | COMPLETE | [Files](repos/PQC.json) |
 | [Pulse](https://github.com/enuminous/Pulse) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Pulse.json) |
 | [QST](https://github.com/enuminous/QST) | 7 | 3 | 1 | 2 | COMPLETE | [Files](repos/QST.json) |
 | [Quantum-Gravity](https://github.com/enuminous/Quantum-Gravity) | 139 | 60 | 27 | 35 | COMPLETE | [Files](repos/Quantum-Gravity.json) |
@@ -166,7 +168,7 @@
 | [Rotation](https://github.com/enuminous/Rotation) | 58 | 28 | 14 | 17 | COMPLETE | [Files](repos/Rotation.json) |
 | [RSI](https://github.com/enuminous/RSI) | 45 | 15 | 6 | 10 | COMPLETE | [Files](repos/RSI.json) |
 | [Salmon](https://github.com/enuminous/Salmon) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Salmon.json) |
-| [SAM](https://github.com/enuminous/SAM) | 22 | 7 | 5 | 9 | COMPLETE | [Files](repos/SAM.json) |
+| [SAM](https://github.com/enuminous/SAM) | 26 | 9 | 9 | 10 | COMPLETE | [Files](repos/SAM.json) |
 | [Shark](https://github.com/enuminous/Shark) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Shark.json) |
 | [Shepherd](https://github.com/enuminous/Shepherd) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Shepherd.json) |
 | [simself](https://github.com/enuminous/simself) | 267 | 204 | 5 | 57 | COMPLETE | [Files](repos/simself.json) |
@@ -186,6 +188,7 @@
 | [Universal-Cognitive-Attractor](https://github.com/enuminous/Universal-Cognitive-Attractor) | 21 | 9 | 5 | 6 | COMPLETE | [Files](repos/Universal-Cognitive-Attractor.json) |
 | [Universe5](https://github.com/enuminous/Universe5) | 5 | 3 | 2 | 1 | COMPLETE | [Files](repos/Universe5.json) |
 | [Verbinski-Protocol](https://github.com/enuminous/Verbinski-Protocol) | 20 | 10 | 1 | 6 | COMPLETE | [Files](repos/Verbinski-Protocol.json) |
+| [Watermelon](https://github.com/enuminous/Watermelon) | 32 | 5 | 4 | 19 | COMPLETE | [Files](repos/Watermelon.json) |
 | [Weasel](https://github.com/enuminous/Weasel) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Weasel.json) |
 | [Weaver_Os](https://github.com/enuminous/Weaver_Os) | 257 | 86 | 101 | 92 | COMPLETE | [Files](repos/Weaver_Os.json) |
 | [Whale](https://github.com/enuminous/Whale) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Whale.json) |

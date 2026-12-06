@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "f4d1bff811cacb7888ca2379668ea3c6e673316b",
+  "tree_sha": "cc33648245abd238f0841cb48bd7b73ace0ff8df",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -1055,6 +1055,136 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "EFMW-PQC-001/ORIGINAL-SHA256SUMS.txt",
+      "blob_sha": "86f2c433212a9f4a0455a121869376b9291634e3",
+      "size_bytes": 737,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-PQC-001/ORIGINAL-SHA256SUMS.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-PQC-001/PROTOCOL.md",
+      "blob_sha": "ded9cef6fa0a9919157c417e4bac7ff3794486d3",
+      "size_bytes": 3604,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-PQC-001/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-PQC-001/README.md",
+      "blob_sha": "0b52ec89962e88c9b07c34778c93c9880011eb0b",
+      "size_bytes": 3724,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-PQC-001/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-PQC-001/REPORT.md",
+      "blob_sha": "feefe88e448b1c2d7bb55e742eddd5604b505410",
+      "size_bytes": 6554,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-PQC-001/REPORT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-PQC-001/results.csv",
+      "blob_sha": "4b407c7213b80b0306afde05d8a2bd3525480969",
+      "size_bytes": 4795,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-PQC-001/results.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-PQC-001/run.py",
+      "blob_sha": "7157d7828e832dc3163dafa3ecce61ef96d20e1b",
+      "size_bytes": 8794,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-PQC-001/run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-PQC-002/PROTOCOL.md",
+      "blob_sha": "81b5291f8181f0f0bbc4f616bc25c03fe75a9e73",
+      "size_bytes": 6789,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-PQC-002/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-PQC-002/README.md",
+      "blob_sha": "68c1210fef52893ae98bedb7c18a036eb6b24fbf",
+      "size_bytes": 3560,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-PQC-002/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-PQC-002/REPORT.md",
+      "blob_sha": "16cfb34472971162e41feef83701011022903c3c",
+      "size_bytes": 11100,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-PQC-002/REPORT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-PQC-002/results.csv",
+      "blob_sha": "3e70ff80a0003b14209a04a1268189678397d563",
+      "size_bytes": 7837,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-PQC-002/results.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-PQC-002/run.py",
+      "blob_sha": "85b70d2f5f30d98ce2c8ab70007967f74c142040",
+      "size_bytes": 12135,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-PQC-002/run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-PQC-002/SHA256SUMS.txt",
+      "blob_sha": "961f7f708bfef6205b44b99a7c8b9fd217158bfb",
+      "size_bytes": 547,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-PQC-002/SHA256SUMS.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "EFMW-PSY-001-008-Recursive-Cognitive-Coherence.md",
       "blob_sha": "aa75a41fad9671e2c4626a01e2a1954051ef34fe",
       "size_bytes": 5430,
@@ -1230,6 +1360,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/EFMW-Quantum-Gravity-Microscopic-Constraint-Obstruction-QST-001-QG-030-2026-11-27.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-Roundtripping-From-Model-Critique-to-Reproducible-Correction-2026-12-06.md",
+      "blob_sha": "c81927dff0cc85a61c4b02b8e218b434ff375145",
+      "size_bytes": 12905,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-Roundtripping-From-Model-Critique-to-Reproducible-Correction-2026-12-06.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2644,8 +2785,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "d109e9d092771dda989e012d0ed32a813f190349",
-      "size_bytes": 71002,
+      "blob_sha": "4d135efe8187a506c3d1ff3197ab49776284a297",
+      "size_bytes": 71390,
       "kinds": [
         "document",
         "papers_document"

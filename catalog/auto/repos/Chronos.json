@@ -1,0 +1,311 @@
+{
+  "repository": "enuminous/Chronos",
+  "default_branch": "main",
+  "tree_sha": "736fec23998a763ab8d478f36944839abb45476f",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": ".github/workflows/replay.yml",
+      "blob_sha": "e0e7641f76ff213ad8f22f0769321549475a86dd",
+      "size_bytes": 1740,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/.github/workflows/replay.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "chronologos.js",
+      "blob_sha": "0a246761868200a08431d10602e7c007fc504d8f",
+      "size_bytes": 1832,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/chronologos.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "cb9c4fd48e382d5717a67e4d09005492a05e00f0",
+      "size_bytes": 7709,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "isa/cli.js",
+      "blob_sha": "c58ca3e4ec61b5a8f555badf00197530b2114385",
+      "size_bytes": 1707,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/isa/cli.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "isa/cpu-cl.js",
+      "blob_sha": "28cb1b5252ed0c69a44b1ebc223d83b88c7457e4",
+      "size_bytes": 8753,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/isa/cpu-cl.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "isa/example.cl",
+      "blob_sha": "54bc3311a9358202b74d7f4cccc88da291e4f6de",
+      "size_bytes": 239,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/isa/example.cl",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "isa/index.html",
+      "blob_sha": "e11eb5e5000de6d56f8746f510a688e6b2ba0c4c",
+      "size_bytes": 3021,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/isa/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "isa/README.md",
+      "blob_sha": "789d1818eb239b33e5282bc60e35c8be5412c00e",
+      "size_bytes": 10085,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/isa/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "isa/test.js",
+      "blob_sha": "d561ef677323fe86199fa0a3e571d5e0fc84bc24",
+      "size_bytes": 5905,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/isa/test.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "isa/ui.js",
+      "blob_sha": "a5877b3a4db5106bed0606ab384519c4ca85a703",
+      "size_bytes": 2076,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/isa/ui.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lab.js",
+      "blob_sha": "170d5501ffffdf7002eef2c6d3e5b37f83eb42ff",
+      "size_bytes": 4601,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/lab.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "e0b6b938843e58b0593c81177f8613f0a69b0768",
+      "size_bytes": 4162,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/CHR-001.md",
+      "blob_sha": "7da8b9e50c8e0a882c7a0566101c8200445aa8a4",
+      "size_bytes": 747,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/research/CHR-001.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/CHR-002.md",
+      "blob_sha": "74c125cbd0626dfbc920af8c032bedd3eb3ec342",
+      "size_bytes": 993,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/research/CHR-002.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/CHR-003.md",
+      "blob_sha": "cde23e16129deb0e4c851a47988a879ba653e960",
+      "size_bytes": 1069,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/research/CHR-003.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/CHR-004.md",
+      "blob_sha": "56fd4208f482bab62869e1d930650ef54094369c",
+      "size_bytes": 579,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/research/CHR-004.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/CHR-005.md",
+      "blob_sha": "d29cb25249dd20816ed9da06941f74e755a222ad",
+      "size_bytes": 880,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/research/CHR-005.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/CHR-006.md",
+      "blob_sha": "817e040b1068d37e52baed7a42be6cb475820f2b",
+      "size_bytes": 902,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/research/CHR-006.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/CHR-007.md",
+      "blob_sha": "8d1c3e655cc633d5e41f96e0fb8a5c033fcf97aa",
+      "size_bytes": 12301,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/research/CHR-007.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/NEXT.md",
+      "blob_sha": "07b7975a7fd8fd8cbf2454d29b362d6e12c9eeb6",
+      "size_bytes": 927,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/research/NEXT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/PROTOCOL.json",
+      "blob_sha": "a355cea912ee1e36d3c345200e72cea33d9ac4dc",
+      "size_bytes": 2159,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/research/PROTOCOL.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/SOURCES.md",
+      "blob_sha": "424ecccf0e130718023c3a04bd7460fd0716523b",
+      "size_bytes": 1327,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/research/SOURCES.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/sources/chronologos-2025-01-29.html",
+      "blob_sha": "cc792e19d9ef6b143d0b83fb52c1b8453adb36f1",
+      "size_bytes": 8902,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/research/sources/chronologos-2025-01-29.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/baseline.json",
+      "blob_sha": "d006649c2142ef32c207caabdca0246ccaaf92cd",
+      "size_bytes": 65681,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/results/baseline.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/CHR-007.json",
+      "blob_sha": "5ce6e27b353ae8faa4b768a032bd9c7495a0b4aa",
+      "size_bytes": 865,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/results/CHR-007.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/CPU-CL-1.json",
+      "blob_sha": "9d1779646148e2cafe557ccad7b45f55559fa986",
+      "size_bytes": 238,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/results/CPU-CL-1.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "run-chronologos.js",
+      "blob_sha": "44daceee058714840719a624ccdf8d58ea737731",
+      "size_bytes": 3362,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/run-chronologos.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "run.js",
+      "blob_sha": "8cf303639bdbd21fe876499a0e3430a6a8d26703",
+      "size_bytes": 4744,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/run.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ui.js",
+      "blob_sha": "b953b588f781113590d65e3a4d85406b6d2de146",
+      "size_bytes": 5358,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/ui.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "verify-replay.js",
+      "blob_sha": "f220d5a96e5c0d399d46fa5e57ef1270127d2b36",
+      "size_bytes": 1589,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Chronos/blob/main/verify-replay.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

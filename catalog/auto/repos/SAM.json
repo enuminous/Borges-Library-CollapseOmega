@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/SAM",
   "default_branch": "main",
-  "tree_sha": "2e8d4b68b85b61bd875e74257b4ce865f93839ae",
+  "tree_sha": "a3622ad59f8d0783c5ccff43160b79db753b9950",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -90,6 +90,101 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "experiments/EFMW-SAM-PQ-002B/check_model.py",
+      "blob_sha": "6391bc83c17eaf95d14e6d5455b6eaebbccd1253",
+      "size_bytes": 1716,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/SAM/blob/main/experiments/EFMW-SAM-PQ-002B/check_model.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-SAM-PQ-002B/checkpoint.json",
+      "blob_sha": "a5e582c4f2851edbe87946db5a98adc91a2171dd",
+      "size_bytes": 290,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/SAM/blob/main/experiments/EFMW-SAM-PQ-002B/checkpoint.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-SAM-PQ-002B/obligations.smt2",
+      "blob_sha": "e66d6d26dddd1885c5add4e519e63ed7b2a2dab7",
+      "size_bytes": 2687,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/SAM/blob/main/experiments/EFMW-SAM-PQ-002B/obligations.smt2",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-SAM-PQ-002B/protocol.py",
+      "blob_sha": "ddcc73405033a09a0a73d888e18d2a779c32d16d",
+      "size_bytes": 6544,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/SAM/blob/main/experiments/EFMW-SAM-PQ-002B/protocol.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-SAM-PQ-002B/public-fixture.json.gz",
+      "blob_sha": "cac70cdbdbdb82599b824f732cf7cf7948b065df",
+      "size_bytes": 82574,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/SAM/blob/main/experiments/EFMW-SAM-PQ-002B/public-fixture.json.gz",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-SAM-PQ-002B/REPORT.md",
+      "blob_sha": "fbe20d28472c145c3fe1c2bce7e12492080e5ae2",
+      "size_bytes": 10221,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/SAM/blob/main/experiments/EFMW-SAM-PQ-002B/REPORT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-SAM-PQ-002B/results.json",
+      "blob_sha": "04c0ee045de4d99013f3cccbe374d77412fa4476",
+      "size_bytes": 5489,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/SAM/blob/main/experiments/EFMW-SAM-PQ-002B/results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-SAM-PQ-002B/run.py",
+      "blob_sha": "81991411bcc64b896ae279d1dd3b55f7c4581721",
+      "size_bytes": 13209,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/SAM/blob/main/experiments/EFMW-SAM-PQ-002B/run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EFMW-SAM-PQ-002B/solver-output.txt",
+      "blob_sha": "d869320890eeb3c883530de84f97bb0933a52a1e",
+      "size_bytes": 398,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/SAM/blob/main/experiments/EFMW-SAM-PQ-002B/solver-output.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "index.html",
       "blob_sha": "fdef1b0959049b103c30757031ca8862ca52b5a3",
       "size_bytes": 34582,
@@ -151,8 +246,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "a9b7e4e1187350cd7454c6399d5677a5d55487ba",
-      "size_bytes": 6408,
+      "blob_sha": "29409de1c8c2bbfd3defb10eadf4cad1d26718fa",
+      "size_bytes": 7000,
       "kinds": [
         "document"
       ],

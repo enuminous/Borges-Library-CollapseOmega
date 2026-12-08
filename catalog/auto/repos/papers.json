@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "cc33648245abd238f0841cb48bd7b73ace0ff8df",
+  "tree_sha": "25e52910583953dfd4338fd736421aa64463bf29",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -44,6 +44,16 @@
         "other"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/efmw-humanoid-v01.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/efmw-stop-001.yml",
+      "blob_sha": "d16863639fc03c0d823963221698eeb00face566",
+      "size_bytes": 603,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/efmw-stop-001.yml",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -470,6 +480,48 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "Cognitive-Physics-Series-I/environment.txt",
+      "blob_sha": "917461584aa903aa58825cfd4f549202cbb6cc4b",
+      "size_bytes": 56,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Cognitive-Physics-Series-I/environment.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Cognitive-Physics-Series-I/README.md",
+      "blob_sha": "be0d5955390239f2159ae48347fda6cbda487ef7",
+      "size_bytes": 1389,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Cognitive-Physics-Series-I/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Cognitive-Physics-Series-I/results.json",
+      "blob_sha": "49eb9d83eaaaa18cbc2f0ec12f6e5ef3e95a4cf6",
+      "size_bytes": 1098,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Cognitive-Physics-Series-I/results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Cognitive-Physics-Series-I/run.py",
+      "blob_sha": "cf2b7c4d979522ae1b472683a9ba1a39261f2de7",
+      "size_bytes": 2036,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Cognitive-Physics-Series-I/run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "Credits.md",
       "blob_sha": "c565a66fda0ffb759d943d8c7aae62f488d3e72c",
       "size_bytes": 4988,
@@ -714,6 +766,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/EFMW-Corridors-of-Thought-2026-10-31.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-CRUCIBLE-001.md",
+      "blob_sha": "117b5ffc4657dfa14bd296fced7c785f67cc588c",
+      "size_bytes": 8305,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-CRUCIBLE-001.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -1394,6 +1457,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/EFMW-Scientific-Validation-Roadmap-2026-11-15.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-STOP-001-What-Still-Happens-After-Stop.md",
+      "blob_sha": "df1fc28c22b0971d3c762d8f7febb9851e4abbcc",
+      "size_bytes": 9024,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-STOP-001-What-Still-Happens-After-Stop.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2785,8 +2859,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "4d135efe8187a506c3d1ff3197ab49776284a297",
-      "size_bytes": 71390,
+      "blob_sha": "28b0ffae79c53a612cb90b5077da09929309db7d",
+      "size_bytes": 71635,
       "kinds": [
         "document",
         "papers_document"
@@ -5278,6 +5352,120 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/research/efmw-orion-001/run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/efmw-stop-001/index.html",
+      "blob_sha": "943ab35b05d73405101dd917977cafd79443fd4a",
+      "size_bytes": 82787,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/efmw-stop-001/meter.py",
+      "blob_sha": "7b486e82f8fbda456d9b9bf4d68e352b92d0afac",
+      "size_bytes": 6420,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/meter.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/efmw-stop-001/PROTOCOL.md",
+      "blob_sha": "3395ffa100738722da13f95e8fefc82fe8a385e9",
+      "size_bytes": 5310,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/efmw-stop-001/race.jsonl",
+      "blob_sha": "91ebf5654c66a3dd89e607570bf85a3f4cb9297e",
+      "size_bytes": 62102,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/race.jsonl",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/efmw-stop-001/race.py",
+      "blob_sha": "d4a404bf76c17f382ea93d3590cc4d821ffb0371",
+      "size_bytes": 4221,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/race.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/efmw-stop-001/README.md",
+      "blob_sha": "981ca0d3acff815caad8fbaa256406e04bde0b4d",
+      "size_bytes": 2166,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/efmw-stop-001/replay.py",
+      "blob_sha": "de877bd782058b73a9a2e5ef85f39731c0d593bd",
+      "size_bytes": 3033,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/replay.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/efmw-stop-001/results.json",
+      "blob_sha": "dc79767cc4110a083218f4e3b1d8d4f725307310",
+      "size_bytes": 6161,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/efmw-stop-001/run.py",
+      "blob_sha": "688433e6a5709292e4ebb71c45a5644d6f434821",
+      "size_bytes": 8269,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/efmw-stop-001/traces.jsonl",
+      "blob_sha": "b09cdc2820d0569deb61f2078e68f8bd8930f0f8",
+      "size_bytes": 81850,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/traces.jsonl",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/efmw-stop-001/verify.py",
+      "blob_sha": "521c8fdded28375798787f266298829af913e9ee",
+      "size_bytes": 5378,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/verify.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-06T22:50:12+00:00
+**Snapshot:** 2026-12-08T05:13:04+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -24,6 +24,8 @@
 | CFSG-Preliminary-Audit-Source-Preflight-and-Rebuild-Status-2026-10-30.md | 18139 | [Open](https://github.com/enuminous/papers/blob/main/CFSG-Preliminary-Audit-Source-Preflight-and-Rebuild-Status-2026-10-30.md) |
 | CL33-Review-and-Reproducibility-Repair.md | 21756 | [Open](https://github.com/enuminous/papers/blob/main/CL33-Review-and-Reproducibility-Repair.md) |
 | CLAUDE-EFMW-EXP-001.md | 16065 | [Open](https://github.com/enuminous/papers/blob/main/CLAUDE-EFMW-EXP-001.md) |
+| Cognitive-Physics-Series-I/environment.txt | 56 | [Open](https://github.com/enuminous/papers/blob/main/Cognitive-Physics-Series-I/environment.txt) |
+| Cognitive-Physics-Series-I/README.md | 1389 | [Open](https://github.com/enuminous/papers/blob/main/Cognitive-Physics-Series-I/README.md) |
 | Credits.md | 4988 | [Open](https://github.com/enuminous/papers/blob/main/Credits.md) |
 | DEVS2-Protocol.md | 5163 | [Open](https://github.com/enuminous/papers/blob/main/DEVS2-Protocol.md) |
 | Devs2.0-EFMW.md | 17276 | [Open](https://github.com/enuminous/papers/blob/main/Devs2.0-EFMW.md) |
@@ -39,6 +41,7 @@
 | EFMW-C1-Scalar-Continuum-Bridge.md | 30088 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-C1-Scalar-Continuum-Bridge.md) |
 | EFMW-COORD-ORION-001-Geometric-Ontology-and-Formal-Coordination-2026-11-29.md | 7971 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-COORD-ORION-001-Geometric-Ontology-and-Formal-Coordination-2026-11-29.md) |
 | EFMW-Corridors-of-Thought-2026-10-31.md | 10545 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Corridors-of-Thought-2026-10-31.md) |
+| EFMW-CRUCIBLE-001.md | 8305 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-CRUCIBLE-001.md) |
 | EFMW-CS-001-False-Alarms-and-Contextual-Warrant-2026-11-28.md | 10828 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-CS-001-False-Alarms-and-Contextual-Warrant-2026-11-28.md) |
 | EFMW-CX-001-Complexity-of-EFMW-and-Physical-Frameworks.md | 49704 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-CX-001-Complexity-of-EFMW-and-Physical-Frameworks.md) |
 | EFMW-Dissertation-Recursive-Coherence-Evidence-Bounded-Verification-2026-11-02.html | 103657 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Dissertation-Recursive-Coherence-Evidence-Bounded-Verification-2026-11-02.html) |
@@ -92,6 +95,7 @@
 | EFMW-Roundtripping-From-Model-Critique-to-Reproducible-Correction-2026-12-06.md | 12905 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Roundtripping-From-Model-Critique-to-Reproducible-Correction-2026-12-06.md) |
 | EFMW-RP-001-Bubble-Memory-Detection-and-Identifiability.md | 34251 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-RP-001-Bubble-Memory-Detection-and-Identifiability.md) |
 | EFMW-Scientific-Validation-Roadmap-2026-11-15.md | 35435 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Scientific-Validation-Roadmap-2026-11-15.md) |
+| EFMW-STOP-001-What-Still-Happens-After-Stop.md | 9024 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-STOP-001-What-Still-Happens-After-Stop.md) |
 | EFMW-Substance-D-From-Logos-to-Uber-Logos-2026-11-28.md | 5437 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Substance-D-From-Logos-to-Uber-Logos-2026-11-28.md) |
 | EFMW-The-Unsurveyed-Boundary-Problem-2026-12-01.md | 19063 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-The-Unsurveyed-Boundary-Problem-2026-12-01.md) |
 | EFMW-TLON-001-002-Tlonification-Simulation-and-Self-Assessment-2026-11-25.md | 5657 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-TLON-001-002-Tlonification-Simulation-and-Self-Assessment-2026-11-25.md) |
@@ -171,7 +175,7 @@
 | QNET-001-artifacts/requirements.txt | 79 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/requirements.txt) |
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
-| README.md | 71390 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 71635 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | research/c1-grav-001/AUDIT.md | 5706 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/AUDIT.md) |
 | research/c1-grav-001/DERIVATIONS.md | 9084 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/DERIVATIONS.md) |
@@ -257,6 +261,9 @@
 | research/efmw-humanoid-platform-v0.1/SPEC.md | 58273 | [Open](https://github.com/enuminous/papers/blob/main/research/efmw-humanoid-platform-v0.1/SPEC.md) |
 | research/efmw-int-001-pilot-60/PILOT-60-RESULTS.md | 2434 | [Open](https://github.com/enuminous/papers/blob/main/research/efmw-int-001-pilot-60/PILOT-60-RESULTS.md) |
 | research/efmw-int-001-pilot-60/README.md | 2917 | [Open](https://github.com/enuminous/papers/blob/main/research/efmw-int-001-pilot-60/README.md) |
+| research/efmw-stop-001/index.html | 82787 | [Open](https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/index.html) |
+| research/efmw-stop-001/PROTOCOL.md | 5310 | [Open](https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/PROTOCOL.md) |
+| research/efmw-stop-001/README.md | 2166 | [Open](https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/README.md) |
 | research/higgs-gauge-lab/README.md | 4250 | [Open](https://github.com/enuminous/papers/blob/main/research/higgs-gauge-lab/README.md) |
 | research/ist-001/IST001_REPORT.md | 14075 | [Open](https://github.com/enuminous/papers/blob/main/research/ist-001/IST001_REPORT.md) |
 | research/ist-001/README.md | 3140 | [Open](https://github.com/enuminous/papers/blob/main/research/ist-001/README.md) |
@@ -396,4 +403,4 @@
 | WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md | 15106 | [Open](https://github.com/enuminous/papers/blob/main/WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md) |
 | WORLD-GRID-005-Equal-Budget-Negative-Result.md | 11723 | [Open](https://github.com/enuminous/papers/blob/main/WORLD-GRID-005-Equal-Budget-Negative-Result.md) |
 
-**Document-like files listed:** 388
+**Document-like files listed:** 395

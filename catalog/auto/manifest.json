@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-06T22:50:12+00:00",
+  "generated_at_utc": "2026-12-08T05:13:04+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
@@ -11,13 +11,13 @@
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9364,
-    "papers_document": 388,
-    "data_or_result": 30603,
-    "reproducibility_source": 119987,
+    "document": 9374,
+    "papers_document": 395,
+    "data_or_result": 30617,
+    "reproducibility_source": 119996,
     "media": 2075,
-    "other": 11059,
-    "files": 144777
+    "other": 11060,
+    "files": 144805
   },
   "errors": [
     {
@@ -34,15 +34,15 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "cc33648245abd238f0841cb48bd7b73ace0ff8df",
-      "files": 751,
+      "tree_sha": "25e52910583953dfd4338fd736421aa64463bf29",
+      "files": 769,
       "counts": {
-        "document": 388,
-        "papers_document": 388,
-        "data_or_result": 217,
-        "reproducibility_source": 104,
+        "document": 395,
+        "papers_document": 395,
+        "data_or_result": 222,
+        "reproducibility_source": 110,
         "media": 11,
-        "other": 132
+        "other": 133
       },
       "status": "COMPLETE",
       "inventory": "repos/papers.json",
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "85ad97cf299704dd03b5dc322ac6547314946185",
+      "tree_sha": "51cbb3a36dc64c51bf2f7c7df0950550f71a69d0",
       "files": 20,
       "counts": {
         "document": 10,
@@ -3017,13 +3017,13 @@
       "name": "SAM",
       "repository": "enuminous/SAM",
       "default_branch": "main",
-      "tree_sha": "2e8d4b68b85b61bd875e74257b4ce865f93839ae",
-      "files": 26,
+      "tree_sha": "a3622ad59f8d0783c5ccff43160b79db753b9950",
+      "files": 35,
       "counts": {
-        "document": 9,
+        "document": 11,
         "papers_document": 0,
-        "data_or_result": 9,
-        "reproducibility_source": 10,
+        "data_or_result": 18,
+        "reproducibility_source": 13,
         "media": 0,
         "other": 5
       },
@@ -3397,10 +3397,10 @@
       "name": "Watermelon",
       "repository": "enuminous/Watermelon",
       "default_branch": "main",
-      "tree_sha": "785869b77244f224219b4aa8d7cdc6641f3f2dd9",
-      "files": 32,
+      "tree_sha": "f722ace909882db0954491f8aac54ff7447b953c",
+      "files": 33,
       "counts": {
-        "document": 5,
+        "document": 6,
         "papers_document": 0,
         "data_or_result": 4,
         "reproducibility_source": 19,

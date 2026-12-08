@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Watermelon",
   "default_branch": "main",
-  "tree_sha": "785869b77244f224219b4aa8d7cdc6641f3f2dd9",
+  "tree_sha": "f722ace909882db0954491f8aac54ff7447b953c",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -109,8 +109,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "920c3dc3c993a7f47f215fd215649d5da1a4b792",
-      "size_bytes": 8264,
+      "blob_sha": "f76d2ae5e438d3b6b65206d41fa5d012d904831a",
+      "size_bytes": 8463,
       "kinds": [
         "document"
       ],
@@ -326,6 +326,16 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/Watermelon/blob/main/Watermelon/Thresholds.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "WOO-COUNCIL-VERDICT.md",
+      "blob_sha": "c705db8a5542dc13a62b63ce360d1c42a80d4929",
+      "size_bytes": 6106,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Watermelon/blob/main/WOO-COUNCIL-VERDICT.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     }
   ]

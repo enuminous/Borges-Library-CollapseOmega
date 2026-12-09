@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/EFMW",
   "default_branch": "main",
-  "tree_sha": "a2dba652c16c5d6f6c152c547bceaa2b20d53716",
+  "tree_sha": "b285b1c28f32f1df0c93153ba757b852956c8d99",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -402,8 +402,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "a1a3f40519356757044d404bc4986e7b01591fde",
-      "size_bytes": 10101,
+      "blob_sha": "000f3b170da50ffca9a37c67a29f82dd5a716457",
+      "size_bytes": 10415,
       "kinds": [
         "document"
       ],
@@ -438,6 +438,16 @@
         "document"
       ],
       "url": "https://github.com/enuminous/EFMW/blob/main/REPOSITORY_NAVIGATION.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/atlas/project-register.json",
+      "blob_sha": "de88e614ced6f055d9feccc3a95a4b4adf836ca2",
+      "size_bytes": 7366,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/research/atlas/project-register.json",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -608,6 +618,16 @@
         "data_or_result"
       ],
       "url": "https://github.com/enuminous/EFMW/blob/main/research/pnp-escape/result.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "RESEARCH_ATLAS.md",
+      "blob_sha": "1ca94ec808703317f7ecd0cf4bfc349a16ec9226",
+      "size_bytes": 33347,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/RESEARCH_ATLAS.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-08T05:13:04+00:00
+**Snapshot:** 2026-12-09T01:56:56+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -47,6 +47,7 @@
 | EFMW-Dissertation-Recursive-Coherence-Evidence-Bounded-Verification-2026-11-02.html | 103657 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Dissertation-Recursive-Coherence-Evidence-Bounded-Verification-2026-11-02.html) |
 | EFMW-Dissertation-Recursive-Coherence-Evidence-Bounded-Verification-2026-11-02.md | 77939 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Dissertation-Recursive-Coherence-Evidence-Bounded-Verification-2026-11-02.md) |
 | EFMW-F001-Recursive-Coherence-Dynamics.md | 4831 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-F001-Recursive-Coherence-Dynamics.md) |
+| EFMW-GHOST-RIDER-001-The-Drivers-Authority-and-Enforcement-of-Stop.md | 13863 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-GHOST-RIDER-001-The-Drivers-Authority-and-Enforcement-of-Stop.md) |
 | EFMW-GW-POL-002-Extra-Gravitational-Wave-Polarizations.md | 20747 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-GW-POL-002-Extra-Gravitational-Wave-Polarizations.md) |
 | EFMW-Humanoid-Platform-System-Engineering-Specification-v0.1-2026-11-11.md | 58273 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Humanoid-Platform-System-Engineering-Specification-v0.1-2026-11-11.md) |
 | EFMW-HYP-001-Testable-Physical-Predictions-2026-11-12.md | 5995 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-HYP-001-Testable-Physical-Predictions-2026-11-12.md) |
@@ -137,6 +138,8 @@
 | index.html | 53740 | [Open](https://github.com/enuminous/papers/blob/main/index.html) |
 | IST-001-Deriving-Informational-Stress-from-Covariant-Memory-and-Reservoir-Models-2026-11-09.md | 10938 | [Open](https://github.com/enuminous/papers/blob/main/IST-001-Deriving-Informational-Stress-from-Covariant-Memory-and-Reservoir-Models-2026-11-09.md) |
 | IST-FAM-001-Referee-Review-and-Spectral-Novelty-Audit-2026-11-09.md | 21247 | [Open](https://github.com/enuminous/papers/blob/main/IST-FAM-001-Referee-Review-and-Spectral-Novelty-Audit-2026-11-09.md) |
+| labs/megaspeed/README.md | 1550 | [Open](https://github.com/enuminous/papers/blob/main/labs/megaspeed/README.md) |
+| labs/megaspeed/results/mgl-summary.md | 1212 | [Open](https://github.com/enuminous/papers/blob/main/labs/megaspeed/results/mgl-summary.md) |
 | Master-LightWeb-Namespace.md | 25678 | [Open](https://github.com/enuminous/papers/blob/main/Master-LightWeb-Namespace.md) |
 | Matched-Error-Histories-and-Human-Confidence-Study-Protocol-2026-11-07.docx | 52702 | [Open](https://github.com/enuminous/papers/blob/main/Matched-Error-Histories-and-Human-Confidence-Study-Protocol-2026-11-07.docx) |
 | Matched-Error-Histories-and-Human-Confidence-Study-Protocol-2026-11-07.md | 36514 | [Open](https://github.com/enuminous/papers/blob/main/Matched-Error-Histories-and-Human-Confidence-Study-Protocol-2026-11-07.md) |
@@ -147,6 +150,7 @@
 | Mondello-Reproducibility-Assessment-2026-11-02.md | 3144 | [Open](https://github.com/enuminous/papers/blob/main/Mondello-Reproducibility-Assessment-2026-11-02.md) |
 | Mondello-Separable-Jacobian-Full-Zoo-Audit.md | 44785 | [Open](https://github.com/enuminous/papers/blob/main/Mondello-Separable-Jacobian-Full-Zoo-Audit.md) |
 | MONOLITHIC-23-EFMW-Physical-Falsification-Program.md | 41381 | [Open](https://github.com/enuminous/papers/blob/main/MONOLITHIC-23-EFMW-Physical-Falsification-Program.md) |
+| MONOLITHIC-CASE-001-MEGASPEED-GPU-SERVER-DIVERSION-2026-12-08.md | 16600 | [Open](https://github.com/enuminous/papers/blob/main/MONOLITHIC-CASE-001-MEGASPEED-GPU-SERVER-DIVERSION-2026-12-08.md) |
 | Monolithic-Diplomatic-Declaration-on-Peace-2026-12-01.md | 11699 | [Open](https://github.com/enuminous/papers/blob/main/Monolithic-Diplomatic-Declaration-on-Peace-2026-12-01.md) |
 | monolithic-open-mathematical-intelligence-revolution.md | 14743 | [Open](https://github.com/enuminous/papers/blob/main/monolithic-open-mathematical-intelligence-revolution.md) |
 | Monolithic-Puts-Its-Research-to-the-Test-2026-10-29.md | 23143 | [Open](https://github.com/enuminous/papers/blob/main/Monolithic-Puts-Its-Research-to-the-Test-2026-10-29.md) |
@@ -403,4 +407,4 @@
 | WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md | 15106 | [Open](https://github.com/enuminous/papers/blob/main/WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md) |
 | WORLD-GRID-005-Equal-Budget-Negative-Result.md | 11723 | [Open](https://github.com/enuminous/papers/blob/main/WORLD-GRID-005-Equal-Budget-Negative-Result.md) |
 
-**Document-like files listed:** 395
+**Document-like files listed:** 399

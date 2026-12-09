@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "25e52910583953dfd4338fd736421aa64463bf29",
+  "tree_sha": "b5ac575cddd7b3ecbc691efd8f47fd84fea76033",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -84,6 +84,16 @@
         "other"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/lean.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/mgl-lab.yml",
+      "blob_sha": "2faaa821433cfa5e6eb5da44504073d2aa8130d7",
+      "size_bytes": 888,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/mgl-lab.yml",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -834,6 +844,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/EFMW-F001-Recursive-Coherence-Dynamics.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-GHOST-RIDER-001-The-Drivers-Authority-and-Enforcement-of-Stop.md",
+      "blob_sha": "a9b333cab392550d8fa5cc5d35d9bf509fe8e2ab",
+      "size_bytes": 13863,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-GHOST-RIDER-001-The-Drivers-Authority-and-Enforcement-of-Stop.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2283,6 +2304,59 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "labs/megaspeed/mgl_lab.py",
+      "blob_sha": "653647e09553cfeeaf951155157e64c3ad9afb42",
+      "size_bytes": 7063,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/megaspeed/mgl_lab.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/megaspeed/README.md",
+      "blob_sha": "d23121ffad4adffb5fdb7ff3f8149c765988e1e0",
+      "size_bytes": 1550,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/megaspeed/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/megaspeed/results/mgl-results.json",
+      "blob_sha": "c368b65fe00b520102500879dac015733df259fc",
+      "size_bytes": 5969,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/megaspeed/results/mgl-results.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/megaspeed/results/mgl-summary.md",
+      "blob_sha": "e45151d1c0143a6b4f76877e447377b4080217c9",
+      "size_bytes": 1212,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/megaspeed/results/mgl-summary.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/megaspeed/test_mgl_lab.py",
+      "blob_sha": "382123a8418452008733bb7e15f7081920f864c7",
+      "size_bytes": 1201,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/megaspeed/test_mgl_lab.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "Master-LightWeb-Namespace.md",
       "blob_sha": "01c7566777dc1bdd0080874aee6ff799c8bc8eda",
       "size_bytes": 25678,
@@ -2393,6 +2467,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/MONOLITHIC-23-EFMW-Physical-Falsification-Program.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "MONOLITHIC-CASE-001-MEGASPEED-GPU-SERVER-DIVERSION-2026-12-08.md",
+      "blob_sha": "90c7fd0bbecba2d0f258d8a3f490a34dd5955371",
+      "size_bytes": 16600,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/MONOLITHIC-CASE-001-MEGASPEED-GPU-SERVER-DIVERSION-2026-12-08.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

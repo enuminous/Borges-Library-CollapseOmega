@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-08T05:13:04+00:00",
+  "generated_at_utc": "2026-12-09T01:56:56+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
-  "repositories_found": 185,
-  "complete_repositories": 183,
+  "repositories_found": 186,
+  "complete_repositories": 184,
   "stale_repositories": 0,
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9374,
-    "papers_document": 395,
-    "data_or_result": 30617,
-    "reproducibility_source": 119996,
+    "document": 9388,
+    "papers_document": 399,
+    "data_or_result": 30625,
+    "reproducibility_source": 120005,
     "media": 2075,
-    "other": 11060,
-    "files": 144805
+    "other": 11067,
+    "files": 144837
   },
   "errors": [
     {
@@ -34,15 +34,15 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "25e52910583953dfd4338fd736421aa64463bf29",
-      "files": 769,
+      "tree_sha": "b5ac575cddd7b3ecbc691efd8f47fd84fea76033",
+      "files": 777,
       "counts": {
-        "document": 395,
-        "papers_document": 395,
-        "data_or_result": 222,
-        "reproducibility_source": 110,
+        "document": 399,
+        "papers_document": 399,
+        "data_or_result": 224,
+        "reproducibility_source": 112,
         "media": 11,
-        "other": 133
+        "other": 134
       },
       "status": "COMPLETE",
       "inventory": "repos/papers.json",
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "51cbb3a36dc64c51bf2f7c7df0950550f71a69d0",
+      "tree_sha": "400c76410e063fe5307e1351d19e6bec335b81cb",
       "files": 20,
       "counts": {
         "document": 10,
@@ -1079,15 +1079,15 @@
       "name": "EFMW",
       "repository": "enuminous/EFMW",
       "default_branch": "main",
-      "tree_sha": "a2dba652c16c5d6f6c152c547bceaa2b20d53716",
-      "files": 74,
+      "tree_sha": "b285b1c28f32f1df0c93153ba757b852956c8d99",
+      "files": 76,
       "counts": {
-        "document": 21,
+        "document": 22,
         "papers_document": 0,
         "data_or_result": 15,
         "reproducibility_source": 15,
         "media": 0,
-        "other": 27
+        "other": 28
       },
       "status": "COMPLETE",
       "inventory": "repos/EFMW.json",
@@ -3124,6 +3124,25 @@
       },
       "status": "COMPLETE",
       "inventory": "repos/Standard-Model-Reduction.json",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Stop",
+      "repository": "enuminous/Stop",
+      "default_branch": "main",
+      "tree_sha": "a5d8897ebb13836356a88d3d2b9a9f81587175d8",
+      "files": 22,
+      "counts": {
+        "document": 9,
+        "papers_document": 0,
+        "data_or_result": 6,
+        "reproducibility_source": 7,
+        "media": 0,
+        "other": 5
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/Stop.json",
       "fork": false,
       "archived": false
     },

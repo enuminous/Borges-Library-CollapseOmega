@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-08T05:13:04+00:00 UTC  
+**Generated:** 2026-12-09T01:56:56+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
-**Discovered:** 185 repositories; 183 complete; 0 stale; 2 incomplete.
-**Inventory:** 144805 files, 9374 documents, 30617 data/result candidates, 119996 reproducibility-source candidates.
+**Discovered:** 186 repositories; 184 complete; 0 stale; 2 incomplete.
+**Inventory:** 144837 files, 9388 documents, 30625 data/result candidates, 120005 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 769 | 395 | 222 | 110 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 777 | 399 | 224 | 112 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
 | [alex-mrtb-verify-bundle](https://github.com/enuminous/alex-mrtb-verify-bundle) | 106 | 15 | 15 | 11 | COMPLETE | [Files](repos/alex-mrtb-verify-bundle.json) |
@@ -66,7 +66,7 @@
 | [Dragon](https://github.com/enuminous/Dragon) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Dragon.json) |
 | [Dude-Physics](https://github.com/enuminous/Dude-Physics) | 31 | 17 | 1 | 6 | COMPLETE | [Files](repos/Dude-Physics.json) |
 | [Eagle](https://github.com/enuminous/Eagle) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Eagle.json) |
-| [EFMW](https://github.com/enuminous/EFMW) | 74 | 21 | 15 | 15 | COMPLETE | [Files](repos/EFMW.json) |
+| [EFMW](https://github.com/enuminous/EFMW) | 76 | 22 | 15 | 15 | COMPLETE | [Files](repos/EFMW.json) |
 | [EFMW-108-Minute-Tests](https://github.com/enuminous/EFMW-108-Minute-Tests) | 15 | 7 | 5 | 5 | COMPLETE | [Files](repos/EFMW-108-Minute-Tests.json) |
 | [EFMW-ATC-Monitor](https://github.com/enuminous/EFMW-ATC-Monitor) | 5 | 5 | 1 | 0 | COMPLETE | [Files](repos/EFMW-ATC-Monitor.json) |
 | [EFMW-Axioms](https://github.com/enuminous/EFMW-Axioms) | 14 | 4 | 3 | 5 | COMPLETE | [Files](repos/EFMW-Axioms.json) |
@@ -174,6 +174,7 @@
 | [simself](https://github.com/enuminous/simself) | 267 | 204 | 5 | 57 | COMPLETE | [Files](repos/simself.json) |
 | [Spider](https://github.com/enuminous/Spider) | 18 | 3 | 4 | 7 | COMPLETE | [Files](repos/Spider.json) |
 | [Standard-Model-Reduction](https://github.com/enuminous/Standard-Model-Reduction) | 6 | 4 | 1 | 1 | COMPLETE | [Files](repos/Standard-Model-Reduction.json) |
+| [Stop](https://github.com/enuminous/Stop) | 22 | 9 | 6 | 7 | COMPLETE | [Files](repos/Stop.json) |
 | [StorySpace](https://github.com/enuminous/StorySpace) | 13 | 8 | 0 | 2 | COMPLETE | [Files](repos/StorySpace.json) |
 | [Termite](https://github.com/enuminous/Termite) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Termite.json) |
 | [The-ORION-Project](https://github.com/enuminous/The-ORION-Project) | 4178 | 2098 | 171 | 231 | COMPLETE | [Files](repos/The-ORION-Project.json) |

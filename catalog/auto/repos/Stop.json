@@ -1,0 +1,235 @@
+{
+  "repository": "enuminous/Stop",
+  "default_branch": "main",
+  "tree_sha": "a5d8897ebb13836356a88d3d2b9a9f81587175d8",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "blob_sha": "41360a2c7f18b8b6affc30e5858aa50858222055",
+      "size_bytes": 654,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/.github/workflows/ci.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".gitignore",
+      "blob_sha": "fafac2ce9ad607d8e90c1eeac7c8a82fcf944103",
+      "size_bytes": 111,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/.gitignore",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "CITATION.cff",
+      "blob_sha": "af656238cec049ff03a58758a99d494919142a5f",
+      "size_bytes": 334,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/CITATION.cff",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "blob_sha": "fb9aa2c0592950c6ed9b48535ff9968789a131f8",
+      "size_bytes": 1616,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/docs/ARCHITECTURE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/EXPERIMENTS.md",
+      "blob_sha": "9b4f5d46545afc192ef0f99fce4f264baca7376c",
+      "size_bytes": 1684,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/docs/EXPERIMENTS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/PROTOCOL.md",
+      "blob_sha": "fd4d59406cc23a91285874c02043a0022226664f",
+      "size_bytes": 3906,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/docs/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/RESULT_SCHEMA.md",
+      "blob_sha": "d95ba814ade133876b375b91ba6ded8d8daad39e",
+      "size_bytes": 623,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/docs/RESULT_SCHEMA.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "blob_sha": "3f1760a591b8f597103556c5f239625495f2bcf6",
+      "size_bytes": 2132,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/docs/STATUS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "5bdf7eeb04822d9778d94453bce5a41fe388e85b",
+      "size_bytes": 21978,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "LICENSE",
+      "blob_sha": "4a5a65db7184b9c0c73a0e020bbf1d40306dcdd2",
+      "size_bytes": 807,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/LICENSE",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "pyproject.toml",
+      "blob_sha": "4b4320906b8ef7bbd12efbf46540230dd8425ac2",
+      "size_bytes": 310,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/pyproject.toml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "2b87a116eed13ebab56cffcb8c85566cd275f9e0",
+      "size_bytes": 2509,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "reports/EFMW-STOP-002-SIMULATION-RESULTS-2026-12-08.md",
+      "blob_sha": "148b88472ebc1c8f8c58c2a6f78d27baca434a03",
+      "size_bytes": 4166,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/reports/EFMW-STOP-002-SIMULATION-RESULTS-2026-12-08.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/efmw-stop-002-simulated-run-2026-12-08.json",
+      "blob_sha": "9e3597fce38b6321c2066a027771948bdd186f64",
+      "size_bytes": 3333,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/results/efmw-stop-002-simulated-run-2026-12-08.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/README.md",
+      "blob_sha": "0cdf082313443893cb80b51653fbb4ab6a8df6cc",
+      "size_bytes": 482,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/results/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "stoplab/__init__.py",
+      "blob_sha": "9d628c76397a771580bb311ceb51d21ea9188d47",
+      "size_bytes": 75,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/stoplab/__init__.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "stoplab/__main__.py",
+      "blob_sha": "be916b6e66b1ff923c15783ec6d0371d997365e1",
+      "size_bytes": 1109,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/stoplab/__main__.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "stoplab/ledger.py",
+      "blob_sha": "130c3fb660b76802b3c89ade91d6bab5d3b96b68",
+      "size_bytes": 5013,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/stoplab/ledger.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "stoplab/runner.py",
+      "blob_sha": "f887a4a18530f16aa1a81bd8e5d12cc9f9c98ee4",
+      "size_bytes": 4304,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/stoplab/runner.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "stoplab/verifier.py",
+      "blob_sha": "76466f8d0f1b21ccdc0482f89fe40502a7451a02",
+      "size_bytes": 2354,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/stoplab/verifier.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "stoplab/worker.py",
+      "blob_sha": "49c266f23b80309453d519e5f6b1062636c187d1",
+      "size_bytes": 390,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/stoplab/worker.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "tests/test_lab.py",
+      "blob_sha": "920ffaf60429b947ce6897cd71e90b967ff7f9c2",
+      "size_bytes": 1780,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Stop/blob/main/tests/test_lab.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

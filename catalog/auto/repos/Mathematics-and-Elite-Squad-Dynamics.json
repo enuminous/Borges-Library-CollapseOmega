@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Mathematics-and-Elite-Squad-Dynamics",
   "default_branch": "main",
-  "tree_sha": "0fc950054c98a763eb39aea59802b5ad60baa6c0",
+  "tree_sha": "c89022fbdb5b50abed46b9fa93730741b3776671",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -257,6 +257,16 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "articles/26-problem-of-evil-lean-50-trillion-lines-2026-12-09.md",
+      "blob_sha": "7fd93177077a087589ba61d46015d62e84117fb0",
+      "size_bytes": 8346,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics/blob/main/articles/26-problem-of-evil-lean-50-trillion-lines-2026-12-09.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "articles/The Ixian Situation.mp3",
       "blob_sha": "29d0e2c7172e00435566be15f454d11f83978af7",
       "size_bytes": 10352289,
@@ -468,8 +478,8 @@
     },
     {
       "path": "index.html",
-      "blob_sha": "b055ece8aa46257b8569711032253adc39f32e96",
-      "size_bytes": 53922,
+      "blob_sha": "9d93bbbd1a4bdeba34c8c0a7fe30a13ad9559e98",
+      "size_bytes": 54539,
       "kinds": [
         "document"
       ],
@@ -498,8 +508,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "f02b668e3a87e5190a8d5f2aac895a9a179906ae",
-      "size_bytes": 13683,
+      "blob_sha": "d1dcfa54a2a3f03f8b3f7c206e1707a3dc2a8c85",
+      "size_bytes": 14454,
       "kinds": [
         "document"
       ],

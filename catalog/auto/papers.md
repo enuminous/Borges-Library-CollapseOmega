@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-09T01:56:56+00:00
+**Snapshot:** 2026-12-10T06:19:29+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -138,8 +138,8 @@
 | index.html | 53740 | [Open](https://github.com/enuminous/papers/blob/main/index.html) |
 | IST-001-Deriving-Informational-Stress-from-Covariant-Memory-and-Reservoir-Models-2026-11-09.md | 10938 | [Open](https://github.com/enuminous/papers/blob/main/IST-001-Deriving-Informational-Stress-from-Covariant-Memory-and-Reservoir-Models-2026-11-09.md) |
 | IST-FAM-001-Referee-Review-and-Spectral-Novelty-Audit-2026-11-09.md | 21247 | [Open](https://github.com/enuminous/papers/blob/main/IST-FAM-001-Referee-Review-and-Spectral-Novelty-Audit-2026-11-09.md) |
-| labs/megaspeed/README.md | 1550 | [Open](https://github.com/enuminous/papers/blob/main/labs/megaspeed/README.md) |
-| labs/megaspeed/results/mgl-summary.md | 1212 | [Open](https://github.com/enuminous/papers/blob/main/labs/megaspeed/results/mgl-summary.md) |
+| labs/megaspeed/README.md | 8080 | [Open](https://github.com/enuminous/papers/blob/main/labs/megaspeed/README.md) |
+| labs/megaspeed/results/mgl-summary.md | 1954 | [Open](https://github.com/enuminous/papers/blob/main/labs/megaspeed/results/mgl-summary.md) |
 | Master-LightWeb-Namespace.md | 25678 | [Open](https://github.com/enuminous/papers/blob/main/Master-LightWeb-Namespace.md) |
 | Matched-Error-Histories-and-Human-Confidence-Study-Protocol-2026-11-07.docx | 52702 | [Open](https://github.com/enuminous/papers/blob/main/Matched-Error-Histories-and-Human-Confidence-Study-Protocol-2026-11-07.docx) |
 | Matched-Error-Histories-and-Human-Confidence-Study-Protocol-2026-11-07.md | 36514 | [Open](https://github.com/enuminous/papers/blob/main/Matched-Error-Histories-and-Human-Confidence-Study-Protocol-2026-11-07.md) |
@@ -150,8 +150,9 @@
 | Mondello-Reproducibility-Assessment-2026-11-02.md | 3144 | [Open](https://github.com/enuminous/papers/blob/main/Mondello-Reproducibility-Assessment-2026-11-02.md) |
 | Mondello-Separable-Jacobian-Full-Zoo-Audit.md | 44785 | [Open](https://github.com/enuminous/papers/blob/main/Mondello-Separable-Jacobian-Full-Zoo-Audit.md) |
 | MONOLITHIC-23-EFMW-Physical-Falsification-Program.md | 41381 | [Open](https://github.com/enuminous/papers/blob/main/MONOLITHIC-23-EFMW-Physical-Falsification-Program.md) |
-| MONOLITHIC-CASE-001-MEGASPEED-GPU-SERVER-DIVERSION-2026-12-08.md | 16600 | [Open](https://github.com/enuminous/papers/blob/main/MONOLITHIC-CASE-001-MEGASPEED-GPU-SERVER-DIVERSION-2026-12-08.md) |
+| MONOLITHIC-CASE-001-MEGASPEED-GPU-SERVER-DIVERSION-2026-12-08.md | 25419 | [Open](https://github.com/enuminous/papers/blob/main/MONOLITHIC-CASE-001-MEGASPEED-GPU-SERVER-DIVERSION-2026-12-08.md) |
 | Monolithic-Diplomatic-Declaration-on-Peace-2026-12-01.md | 11699 | [Open](https://github.com/enuminous/papers/blob/main/Monolithic-Diplomatic-Declaration-on-Peace-2026-12-01.md) |
+| MONOLITHIC-JOURNAL-001-WHO-WATCHES-THE-WATCHERS-2026-12-09.md | 11600 | [Open](https://github.com/enuminous/papers/blob/main/MONOLITHIC-JOURNAL-001-WHO-WATCHES-THE-WATCHERS-2026-12-09.md) |
 | monolithic-open-mathematical-intelligence-revolution.md | 14743 | [Open](https://github.com/enuminous/papers/blob/main/monolithic-open-mathematical-intelligence-revolution.md) |
 | Monolithic-Puts-Its-Research-to-the-Test-2026-10-29.md | 23143 | [Open](https://github.com/enuminous/papers/blob/main/Monolithic-Puts-Its-Research-to-the-Test-2026-10-29.md) |
 | MONOLITHIC-STATEMENT-AI-Cryptography-and-Mathematical-Assurance-2026-12-05.md | 6987 | [Open](https://github.com/enuminous/papers/blob/main/MONOLITHIC-STATEMENT-AI-Cryptography-and-Mathematical-Assurance-2026-12-05.md) |
@@ -161,6 +162,7 @@
 | MRPE-Q001-Physical-Representation-and-Computational-Complexity-2026-12-03.md | 17905 | [Open](https://github.com/enuminous/papers/blob/main/MRPE-Q001-Physical-Representation-and-Computational-Complexity-2026-12-03.md) |
 | My-Dinner-With-Claude-2026-11-11.md | 16197 | [Open](https://github.com/enuminous/papers/blob/main/My-Dinner-With-Claude-2026-11-11.md) |
 | NASA_Anomalous_Incident_Continuity_Report.docx | 63199 | [Open](https://github.com/enuminous/papers/blob/main/NASA_Anomalous_Incident_Continuity_Report.docx) |
+| NEURAL-EMERGENT-COMMUNICATION-AND-LATENT-STATE-ASSURANCE-2026-12-09.md | 30287 | [Open](https://github.com/enuminous/papers/blob/main/NEURAL-EMERGENT-COMMUNICATION-AND-LATENT-STATE-ASSURANCE-2026-12-09.md) |
 | Next-Paper-EFMW-Boardy-Ablation.md | 6251 | [Open](https://github.com/enuminous/papers/blob/main/Next-Paper-EFMW-Boardy-Ablation.md) |
 | NOVEL-PHYSICAL-LAW-CANDIDATE-REGISTER.md | 20514 | [Open](https://github.com/enuminous/papers/blob/main/NOVEL-PHYSICAL-LAW-CANDIDATE-REGISTER.md) |
 | Observer-Discrepancy-Local-Repair.md | 9682 | [Open](https://github.com/enuminous/papers/blob/main/Observer-Discrepancy-Local-Repair.md) |
@@ -179,7 +181,7 @@
 | QNET-001-artifacts/requirements.txt | 79 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/requirements.txt) |
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
-| README.md | 71635 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 74245 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | research/c1-grav-001/AUDIT.md | 5706 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/AUDIT.md) |
 | research/c1-grav-001/DERIVATIONS.md | 9084 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/DERIVATIONS.md) |
@@ -318,6 +320,17 @@
 | research/mrpe-q001/HARDWARE_PROTOCOL.md | 4969 | [Open](https://github.com/enuminous/papers/blob/main/research/mrpe-q001/HARDWARE_PROTOCOL.md) |
 | research/mrpe-q001/PROTOCOL.md | 4889 | [Open](https://github.com/enuminous/papers/blob/main/research/mrpe-q001/PROTOCOL.md) |
 | research/mrpe-q001/README.md | 426 | [Open](https://github.com/enuminous/papers/blob/main/research/mrpe-q001/README.md) |
+| research/neuralese-assurance/NEURAL-001-PILOT-2026-12-09.md | 4601 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-001-PILOT-2026-12-09.md) |
+| research/neuralese-assurance/NEURAL-002-PROTOCOL.md | 4094 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-002-PROTOCOL.md) |
+| research/neuralese-assurance/NEURAL-002-RESULTS-TEMPLATE.md | 1264 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-002-RESULTS-TEMPLATE.md) |
+| research/neuralese-assurance/NEURAL-003-PROTOCOL.md | 2918 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-003-PROTOCOL.md) |
+| research/neuralese-assurance/NEURAL-003-RESULTS-TEMPLATE.md | 1073 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-003-RESULTS-TEMPLATE.md) |
+| research/neuralese-assurance/NEURAL-004-PROTOCOL.md | 2270 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-004-PROTOCOL.md) |
+| research/neuralese-assurance/NEURAL-004-RESULTS-TEMPLATE.md | 670 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-004-RESULTS-TEMPLATE.md) |
+| research/neuralese-assurance/NEURAL-005-PROTOCOL.md | 2490 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-005-PROTOCOL.md) |
+| research/neuralese-assurance/PROTOCOL.md | 3903 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/PROTOCOL.md) |
+| research/neuralese-assurance/README.md | 5369 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/README.md) |
+| research/neuralese-assurance/requirements.txt | 23 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/requirements.txt) |
 | research/physlib-maxwell-zoo-2026-11-16/AMENDMENTS.md | 2565 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/AMENDMENTS.md) |
 | research/physlib-maxwell-zoo-2026-11-16/AUDIT_PLAN.md | 5857 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/AUDIT_PLAN.md) |
 | research/physlib-maxwell-zoo-2026-11-16/FULL_ROSTER.md | 13028 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/FULL_ROSTER.md) |
@@ -407,4 +420,4 @@
 | WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md | 15106 | [Open](https://github.com/enuminous/papers/blob/main/WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md) |
 | WORLD-GRID-005-Equal-Budget-Negative-Result.md | 11723 | [Open](https://github.com/enuminous/papers/blob/main/WORLD-GRID-005-Equal-Budget-Negative-Result.md) |
 
-**Document-like files listed:** 399
+**Document-like files listed:** 412

@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "b5ac575cddd7b3ecbc691efd8f47fd84fea76033",
+  "tree_sha": "147883c0b2d425d29bb3deb955e879f2a802b89b",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -88,8 +88,8 @@
     },
     {
       "path": ".github/workflows/mgl-lab.yml",
-      "blob_sha": "2faaa821433cfa5e6eb5da44504073d2aa8130d7",
-      "size_bytes": 888,
+      "blob_sha": "87f24fe9d16b44a2a5d2c89c8496d51f48d3fdbe",
+      "size_bytes": 951,
       "kinds": [
         "other"
       ],
@@ -104,6 +104,16 @@
         "other"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/mrpe-q001.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/neuralese-assurance.yml",
+      "blob_sha": "d1bd838adc06b8f865759c63e7fc588ab0a89fdf",
+      "size_bytes": 1473,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/neuralese-assurance.yml",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2305,8 +2315,8 @@
     },
     {
       "path": "labs/megaspeed/mgl_lab.py",
-      "blob_sha": "653647e09553cfeeaf951155157e64c3ad9afb42",
-      "size_bytes": 7063,
+      "blob_sha": "b077a10918c8078f41016c5419eb4e5a1d3634c1",
+      "size_bytes": 19637,
       "kinds": [
         "reproducibility_source"
       ],
@@ -2315,8 +2325,8 @@
     },
     {
       "path": "labs/megaspeed/README.md",
-      "blob_sha": "d23121ffad4adffb5fdb7ff3f8149c765988e1e0",
-      "size_bytes": 1550,
+      "blob_sha": "f79f104a7fceb2b2ae16ebc8280fc95b45cb7d81",
+      "size_bytes": 8080,
       "kinds": [
         "document",
         "papers_document"
@@ -2326,8 +2336,8 @@
     },
     {
       "path": "labs/megaspeed/results/mgl-results.json",
-      "blob_sha": "c368b65fe00b520102500879dac015733df259fc",
-      "size_bytes": 5969,
+      "blob_sha": "4b03be934f50213eee5b50778e94f5aedd45b09c",
+      "size_bytes": 11539,
       "kinds": [
         "data_or_result"
       ],
@@ -2336,8 +2346,8 @@
     },
     {
       "path": "labs/megaspeed/results/mgl-summary.md",
-      "blob_sha": "e45151d1c0143a6b4f76877e447377b4080217c9",
-      "size_bytes": 1212,
+      "blob_sha": "8a16bc92046dbecd21274e593779b4cb42118119",
+      "size_bytes": 1954,
       "kinds": [
         "document",
         "data_or_result",
@@ -2348,8 +2358,8 @@
     },
     {
       "path": "labs/megaspeed/test_mgl_lab.py",
-      "blob_sha": "382123a8418452008733bb7e15f7081920f864c7",
-      "size_bytes": 1201,
+      "blob_sha": "0eff117703c75d106fbfc9e2a488d2b172900801",
+      "size_bytes": 2083,
       "kinds": [
         "reproducibility_source"
       ],
@@ -2471,8 +2481,8 @@
     },
     {
       "path": "MONOLITHIC-CASE-001-MEGASPEED-GPU-SERVER-DIVERSION-2026-12-08.md",
-      "blob_sha": "90c7fd0bbecba2d0f258d8a3f490a34dd5955371",
-      "size_bytes": 16600,
+      "blob_sha": "26f0a10aeedf04a9702ec7f6cff50ae89633c6ba",
+      "size_bytes": 25419,
       "kinds": [
         "document",
         "papers_document"
@@ -2489,6 +2499,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Monolithic-Diplomatic-Declaration-on-Peace-2026-12-01.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "MONOLITHIC-JOURNAL-001-WHO-WATCHES-THE-WATCHERS-2026-12-09.md",
+      "blob_sha": "e7c289216763b6c8fe7b531f17963626db1d7125",
+      "size_bytes": 11600,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/MONOLITHIC-JOURNAL-001-WHO-WATCHES-THE-WATCHERS-2026-12-09.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2589,6 +2610,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/NASA_Anomalous_Incident_Continuity_Report.docx",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "NEURAL-EMERGENT-COMMUNICATION-AND-LATENT-STATE-ASSURANCE-2026-12-09.md",
+      "blob_sha": "9b53e33105cb579a7d2a567a43012c9053840a69",
+      "size_bytes": 30287,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/NEURAL-EMERGENT-COMMUNICATION-AND-LATENT-STATE-ASSURANCE-2026-12-09.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2944,8 +2976,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "28b0ffae79c53a612cb90b5077da09929309db7d",
-      "size_bytes": 71635,
+      "blob_sha": "61dcd6bad8493649e8814be4322940ecd384480d",
+      "size_bytes": 74245,
       "kinds": [
         "document",
         "papers_document"
@@ -6673,6 +6705,240 @@
         "other"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/research/mrpe-q001/verify.mjs",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/NEURAL-001-PILOT-2026-12-09.md",
+      "blob_sha": "efbdd3e12b557a4ded78b96ac9c768d6d853b89b",
+      "size_bytes": 4601,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-001-PILOT-2026-12-09.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/NEURAL-002-PROTOCOL.md",
+      "blob_sha": "38ca6915c840c7dbb2b267c9c8d63032b33630c3",
+      "size_bytes": 4094,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-002-PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/NEURAL-002-RESULTS-TEMPLATE.md",
+      "blob_sha": "7999dd8ca4628270ebbd086d3676a41b8f44f160",
+      "size_bytes": 1264,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-002-RESULTS-TEMPLATE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/NEURAL-003-PROTOCOL.md",
+      "blob_sha": "469cf5d59d5e0f7fef0ec4c1328ef13260661311",
+      "size_bytes": 2918,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-003-PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/NEURAL-003-RESULTS-TEMPLATE.md",
+      "blob_sha": "bd2c3e0c625702600b9569de62dae150f8cd0b5e",
+      "size_bytes": 1073,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-003-RESULTS-TEMPLATE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/NEURAL-004-PROTOCOL.md",
+      "blob_sha": "b476a053654a1d3b1a6670970ccf18f8ee44d8c8",
+      "size_bytes": 2270,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-004-PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/NEURAL-004-RESULTS-TEMPLATE.md",
+      "blob_sha": "48957c296a935202dea92abd9b9c03325cf5cb69",
+      "size_bytes": 670,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-004-RESULTS-TEMPLATE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/NEURAL-005-PROTOCOL.md",
+      "blob_sha": "0cba1274271480ed764042a2bc36047ba8c2f1b3",
+      "size_bytes": 2490,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-005-PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/NEURAL-005-RESULTS-2026-12-09.json",
+      "blob_sha": "3bc2c63a826b9c37ffd3a54e6724eb891ac53a30",
+      "size_bytes": 2093,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/NEURAL-005-RESULTS-2026-12-09.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/PROTOCOL.md",
+      "blob_sha": "8803afef22df540c20663e82934fbdac71bb8f78",
+      "size_bytes": 3903,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/README.md",
+      "blob_sha": "56f98b35fc5f646e9f42ff776df4566236b8efe7",
+      "size_bytes": 5369,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/requirements.txt",
+      "blob_sha": "bf45dbd32a4de477d185d6b031913fb4c25c692c",
+      "size_bytes": 23,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/requirements.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/run_neural001.py",
+      "blob_sha": "49a69c91f4104d1e5812832e374558097b12b1d2",
+      "size_bytes": 6645,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/run_neural001.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/run_neural002.py",
+      "blob_sha": "4ae0495a89502df2c2e69bcb63ed79891fa22354",
+      "size_bytes": 6414,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/run_neural002.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/run_neural003.py",
+      "blob_sha": "ff7ab57daba6e5215f5f93649d914d670931290d",
+      "size_bytes": 5251,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/run_neural003.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/run_neural004.py",
+      "blob_sha": "21a23d6a0097197f0d87cd49c0be0c9bc5a04f2e",
+      "size_bytes": 5108,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/run_neural004.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/run_neural005.py",
+      "blob_sha": "b60cc62b84d1cf626beb57364772f93f76078547",
+      "size_bytes": 6185,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/run_neural005.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/test_neural001.py",
+      "blob_sha": "1a2a666f40d342d9efde12f1829ddb1b6b834f81",
+      "size_bytes": 1486,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/test_neural001.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/test_neural002.py",
+      "blob_sha": "1431bccd55b14bbc903c9b07783ea9e77f6404de",
+      "size_bytes": 1082,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/test_neural002.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/test_neural003.py",
+      "blob_sha": "77e753ebad5f0d860a96e362331b7c16b470f4cd",
+      "size_bytes": 963,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/test_neural003.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/test_neural004.py",
+      "blob_sha": "cf29e99dc3346772a0e04e25e4853c843f14e586",
+      "size_bytes": 600,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/test_neural004.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/neuralese-assurance/test_neural005.py",
+      "blob_sha": "ef360b0ecce2bc8b8389b6ee5685b3174ba891aa",
+      "size_bytes": 1164,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/test_neural005.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Mathematics-and-Elite-Squad-Dynamics",
   "default_branch": "main",
-  "tree_sha": "c89022fbdb5b50abed46b9fa93730741b3776671",
+  "tree_sha": "6b20b4e5d2e4b6766f7ad82e3c42ffa5529bad47",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -267,6 +267,16 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "articles/27-kushner-uncertainty-principle-2026-12-10.md",
+      "blob_sha": "6adbaa74bd6bdffdd36df5629300ba02a69dff68",
+      "size_bytes": 11380,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics/blob/main/articles/27-kushner-uncertainty-principle-2026-12-10.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "articles/The Ixian Situation.mp3",
       "blob_sha": "29d0e2c7172e00435566be15f454d11f83978af7",
       "size_bytes": 10352289,
@@ -478,8 +488,8 @@
     },
     {
       "path": "index.html",
-      "blob_sha": "9d93bbbd1a4bdeba34c8c0a7fe30a13ad9559e98",
-      "size_bytes": 54539,
+      "blob_sha": "2debaf4a4d61c94a4772e2f81ce61a790b973eea",
+      "size_bytes": 56137,
       "kinds": [
         "document"
       ],
@@ -508,8 +518,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "d1dcfa54a2a3f03f8b3f7c206e1707a3dc2a8c85",
-      "size_bytes": 14454,
+      "blob_sha": "7092523a953295c4e235f2ef307be0a1d5473427",
+      "size_bytes": 15267,
       "kinds": [
         "document"
       ],

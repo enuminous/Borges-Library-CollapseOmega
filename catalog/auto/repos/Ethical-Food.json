@@ -1,0 +1,321 @@
+{
+  "repository": "enuminous/Ethical-Food",
+  "default_branch": "main",
+  "tree_sha": "92817ac579b6c72e3f87b12082864cc8abdb2a9b",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": "CLAIMS_LEDGER_TEMPLATE.csv",
+      "blob_sha": "840e6458d6ddd50e5db849b9693310cbe8936573",
+      "size_bytes": 110,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/CLAIMS_LEDGER_TEMPLATE.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "blob_sha": "fd8f17d93cecb51ce36b333d1b3dc35d37f7c35d",
+      "size_bytes": 693,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/CONTRIBUTING.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "FOOD_CIRCUIT_DATA_MODEL.md",
+      "blob_sha": "294c87d109a6127c37a16997b3252391f6aed7ae",
+      "size_bytes": 1773,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/FOOD_CIRCUIT_DATA_MODEL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "GOVERNANCE_AND_ETHICS.md",
+      "blob_sha": "1e52a428e166ea247e14ee031e1d2e8df0f60b36",
+      "size_bytes": 1198,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/GOVERNANCE_AND_ETHICS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "IMPACT_RECORD_TEMPLATE.csv",
+      "blob_sha": "6d01a4f66741d5590634e32387206589ce331ce9",
+      "size_bytes": 146,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/IMPACT_RECORD_TEMPLATE.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "87b24dfde2ca28d015e1206bd45933aa458b771b",
+      "size_bytes": 22333,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "INGREDIENT_LOT_TEMPLATE.csv",
+      "blob_sha": "e2f7979d4502f50cf18b6bb0ddb8957398651f00",
+      "size_bytes": 178,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/INGREDIENT_LOT_TEMPLATE.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "INITIAL_EXPERIMENTS.md",
+      "blob_sha": "c587e2738b47ad1d022b51ef738d60b34ac3a8df",
+      "size_bytes": 1326,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/INITIAL_EXPERIMENTS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "LABORATORY_SPEC.md",
+      "blob_sha": "c67e56f39094df01d9361a513394a281822c3640",
+      "size_bytes": 1417,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/LABORATORY_SPEC.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "LICENSE_DECISION.md",
+      "blob_sha": "8446262f55fbf1673dc053863a1164de1d950820",
+      "size_bytes": 336,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/LICENSE_DECISION.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "MANIFEST.json",
+      "blob_sha": "578d0eaf254b7361adf55658b240920ef14c6ba2",
+      "size_bytes": 2866,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/MANIFEST.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "PRINTED_FOODS_RESEARCH.md",
+      "blob_sha": "e92be2443fd6c90faf1715f9fb7aeb7c863729f6",
+      "size_bytes": 2558,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/PRINTED_FOODS_RESEARCH.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "PROGRAMMABLE_NOURISHMENT.md",
+      "blob_sha": "82a6f15bb19c61338c101dea0dff3d3d3cea8fb3",
+      "size_bytes": 14866,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/PROGRAMMABLE_NOURISHMENT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "PROJECT_CHARTER.md",
+      "blob_sha": "02120694d9be88ae72bb919e2d168f91f8acb34a",
+      "size_bytes": 1505,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/PROJECT_CHARTER.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "c32363b75477d46ddeea11202cda3deb240120d9",
+      "size_bytes": 4508,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "REGIONAL_PILOT_PROTOCOL.md",
+      "blob_sha": "81187c2701b7ac738dc70b800e9d58988231c19a",
+      "size_bytes": 6254,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/REGIONAL_PILOT_PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "REPOSITORY_STRUCTURE.md",
+      "blob_sha": "1d5d402986efe0ffbc1d7e4959cee1c7f3e312a6",
+      "size_bytes": 682,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/REPOSITORY_STRUCTURE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "RESEARCH_ROADMAP.md",
+      "blob_sha": "e065221c38f4767cdecf59e7322fbb3b864a5da7",
+      "size_bytes": 1520,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/RESEARCH_ROADMAP.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SAFETY_AND_ASSURANCE.md",
+      "blob_sha": "982daa08431bf51e16e281dc045e4d249823911e",
+      "size_bytes": 1528,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/SAFETY_AND_ASSURANCE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "STATUS.md",
+      "blob_sha": "5a594e05534f2debded06826c247622ba9774baa",
+      "size_bytes": 1843,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/STATUS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SYSTEM_ARCHITECTURE.md",
+      "blob_sha": "77e1f8788836a595308f31fe28d2929f5faf3a38",
+      "size_bytes": 1384,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/SYSTEM_ARCHITECTURE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "templates/zero_hunger_cost_register.csv",
+      "blob_sha": "586b908f125a1a8c26f7dfeea7a0b5533b8ce816",
+      "size_bytes": 156,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/templates/zero_hunger_cost_register.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "templates/zero_hunger_decision_log.csv",
+      "blob_sha": "0e37cb79f971adc3a11d42006adabb3f9f194a0f",
+      "size_bytes": 176,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/templates/zero_hunger_decision_log.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "templates/zero_hunger_indicator_register.csv",
+      "blob_sha": "911a0dd12d43880ac2267eee892d35f8db6fe573",
+      "size_bytes": 183,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/templates/zero_hunger_indicator_register.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "templates/zero_hunger_risk_register.csv",
+      "blob_sha": "0f2640aa54008f09cf48786577ca0a73c50d0ef9",
+      "size_bytes": 140,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/templates/zero_hunger_risk_register.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "TRANSFORMATION_TEMPLATE.csv",
+      "blob_sha": "a427b81c80670bfd0cfd7bc911324d766970af88",
+      "size_bytes": 135,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/TRANSFORMATION_TEMPLATE.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ZERO_HUNGER_ASSURANCE_FRAMEWORK.md",
+      "blob_sha": "40e3cb3f986e2e09a705935a3b24bfc428659d9b",
+      "size_bytes": 4422,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/ZERO_HUNGER_ASSURANCE_FRAMEWORK.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ZERO_HUNGER_COST_MODEL.md",
+      "blob_sha": "984a10d2420dbfb964e6411c2fac5e72269d6ddb",
+      "size_bytes": 5834,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/ZERO_HUNGER_COST_MODEL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ZERO_HUNGER_DASHBOARD_SPEC.md",
+      "blob_sha": "e7b96eda45cd14518a51d8e46a56c06a84b37e07",
+      "size_bytes": 4731,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/ZERO_HUNGER_DASHBOARD_SPEC.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ZERO_HUNGER_OPERATING_PLAYBOOK.md",
+      "blob_sha": "fc3c9dabbdcc8c8e1a2ac34e2d9db13959fd09f4",
+      "size_bytes": 4851,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/ZERO_HUNGER_OPERATING_PLAYBOOK.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ZERO_HUNGER_PROGRAM.md",
+      "blob_sha": "27a47d828cfe59f4952d8ac97ebd7f90845e4c0c",
+      "size_bytes": 8943,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Ethical-Food/blob/main/ZERO_HUNGER_PROGRAM.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

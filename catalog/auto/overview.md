@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-10T06:19:29+00:00 UTC  
+**Generated:** 2026-12-11T08:07:05+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
-**Discovered:** 186 repositories; 184 complete; 0 stale; 2 incomplete.
-**Inventory:** 144863 files, 9402 documents, 30629 data/result candidates, 120015 reproducibility-source candidates.
+**Discovered:** 187 repositories; 185 complete; 0 stale; 2 incomplete.
+**Inventory:** 145098 files, 9429 documents, 30639 data/result candidates, 120213 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 802 | 412 | 228 | 122 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 803 | 413 | 229 | 122 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
 | [alex-mrtb-verify-bundle](https://github.com/enuminous/alex-mrtb-verify-bundle) | 106 | 15 | 15 | 11 | COMPLETE | [Files](repos/alex-mrtb-verify-bundle.json) |
@@ -90,6 +90,7 @@
 | [Einsteinian-156-Aristotle](https://github.com/enuminous/Einsteinian-156-Aristotle) | 29 | 13 | 4 | 11 | COMPLETE | [Files](repos/Einsteinian-156-Aristotle.json) |
 | [Elephant](https://github.com/enuminous/Elephant) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Elephant.json) |
 | [Emergentology](https://github.com/enuminous/Emergentology) | 21 | 8 | 5 | 6 | COMPLETE | [Files](repos/Emergentology.json) |
+| [Ethical-Food](https://github.com/enuminous/Ethical-Food) | 31 | 22 | 9 | 0 | COMPLETE | [Files](repos/Ethical-Food.json) |
 | [Extrauniversal-Warren-Report](https://github.com/enuminous/Extrauniversal-Warren-Report) | 43 | 28 | 12 | 4 | COMPLETE | [Files](repos/Extrauniversal-Warren-Report.json) |
 | [Falcon](https://github.com/enuminous/Falcon) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Falcon.json) |
 | [fieldcore](https://github.com/enuminous/fieldcore) | 37 | 30 | 0 | 3 | COMPLETE | [Files](repos/fieldcore.json) |
@@ -118,7 +119,7 @@
 | [Magpie](https://github.com/enuminous/Magpie) | 15 | 8 | 2 | 5 | COMPLETE | [Files](repos/Magpie.json) |
 | [Mantis](https://github.com/enuminous/Mantis) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Mantis.json) |
 | [math-Sat3](https://github.com/enuminous/math-Sat3) | 6 | 3 | 4 | 0 | COMPLETE | [Files](repos/math-Sat3.json) |
-| [Mathematics-and-Elite-Squad-Dynamics](https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics) | 51 | 31 | 0 | 0 | COMPLETE | [Files](repos/Mathematics-and-Elite-Squad-Dynamics.json) |
+| [Mathematics-and-Elite-Squad-Dynamics](https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics) | 52 | 32 | 0 | 0 | COMPLETE | [Files](repos/Mathematics-and-Elite-Squad-Dynamics.json) |
 | [medium](https://github.com/enuminous/medium) | 1103 | 1102 | 82 | 0 | COMPLETE | [Files](repos/medium.json) |
 | [Medium2](https://github.com/enuminous/Medium2) | 1005 | 1004 | 39 | 0 | COMPLETE | [Files](repos/Medium2.json) |
 | [Medium3](https://github.com/enuminous/Medium3) | 311 | 311 | 11 | 0 | COMPLETE | [Files](repos/Medium3.json) |
@@ -144,11 +145,11 @@
 | [Nightengale-Full-Zoo-Audit](https://github.com/enuminous/Nightengale-Full-Zoo-Audit) | 180 | 8 | 59 | 61 | COMPLETE | [Files](repos/Nightengale-Full-Zoo-Audit.json) |
 | [Observatory](https://github.com/enuminous/Observatory) | 19 | 5 | 1 | 1 | COMPLETE | [Files](repos/Observatory.json) |
 | [Octopus](https://github.com/enuminous/Octopus) | 19 | 3 | 4 | 8 | COMPLETE | [Files](repos/Octopus.json) |
-| [OpenAI-math](https://github.com/enuminous/OpenAI-math) | 57739 | 3 | 26690 | 57328 | PARTIAL_TRUNCATED | [Files](repos/OpenAI-math.json) |
+| [OpenAI-math](https://github.com/enuminous/OpenAI-math) | 57935 | 3 | 26690 | 57524 | PARTIAL_TRUNCATED | [Files](repos/OpenAI-math.json) |
 | [oph-lab](https://github.com/enuminous/oph-lab) | 150 | 26 | 12 | 74 | COMPLETE | [Files](repos/oph-lab.json) |
 | [Orca](https://github.com/enuminous/Orca) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Orca.json) |
 | [Orion](https://github.com/enuminous/Orion) | 3 | 2 | 0 | 0 | COMPLETE | [Files](repos/Orion.json) |
-| [Orion-Game](https://github.com/enuminous/Orion-Game) | 60 | 16 | 1 | 0 | COMPLETE | [Files](repos/Orion-Game.json) |
+| [Orion-Game](https://github.com/enuminous/Orion-Game) | 66 | 19 | 1 | 2 | COMPLETE | [Files](repos/Orion-Game.json) |
 | [Oroboros](https://github.com/enuminous/Oroboros) | 39 | 16 | 7 | 10 | COMPLETE | [Files](repos/Oroboros.json) |
 | [Owl](https://github.com/enuminous/Owl) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Owl.json) |
 | [P-NP](https://github.com/enuminous/P-NP) | 17 | 7 | 5 | 4 | COMPLETE | [Files](repos/P-NP.json) |

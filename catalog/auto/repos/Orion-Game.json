@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Orion-Game",
   "default_branch": "main",
-  "tree_sha": "558d9ead5b9df9a6cd883086d0c1bfb25a6378a6",
+  "tree_sha": "6413366b5af1340e34e781e6c2856056e5ec27b5",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -14,6 +14,16 @@
         "other"
       ],
       "url": "https://github.com/enuminous/Orion-Game/blob/main/.github/workflows/ascent-checks.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/orion003-lean.yml",
+      "blob_sha": "3578a22d77348dd3fa0e9eacd94eefb7caa61229",
+      "size_bytes": 777,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Orion-Game/blob/main/.github/workflows/orion003-lean.yml",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -195,6 +205,36 @@
         "other"
       ],
       "url": "https://github.com/enuminous/Orion-Game/blob/main/engine.mjs",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/ORION003.lean",
+      "blob_sha": "94ef867c30a551ed825d17a74663bd3094505d4a",
+      "size_bytes": 11550,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Orion-Game/blob/main/formal/ORION003.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/ORION003Engine-STATUS.md",
+      "blob_sha": "66a80b0ba7c8c94a0acfa779ceb19adc1d90d950",
+      "size_bytes": 316,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Orion-Game/blob/main/formal/ORION003Engine-STATUS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/ORION003Engine.lean",
+      "blob_sha": "cbaaf8c684226b605f285131ceafc9cb989e716d",
+      "size_bytes": 8050,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Orion-Game/blob/main/formal/ORION003Engine.lean",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -435,6 +475,26 @@
         "document"
       ],
       "url": "https://github.com/enuminous/Orion-Game/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/ORION-003-LAYER-DISTINGUISHABILITY.md",
+      "blob_sha": "6c0032b2bd2cc5a529fda6e5c5a199ca0d6ddd86",
+      "size_bytes": 10392,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Orion-Game/blob/main/research/ORION-003-LAYER-DISTINGUISHABILITY.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/ORION-003-LAYER12-BOUNCE-AND-BUBBLE-GENESIS.md",
+      "blob_sha": "790c8b6e2e6133f2e39355ab66015db3b5b2a04a",
+      "size_bytes": 11397,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Orion-Game/blob/main/research/ORION-003-LAYER12-BOUNCE-AND-BUBBLE-GENESIS.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

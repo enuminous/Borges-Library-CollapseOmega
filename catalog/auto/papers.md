@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-10T06:19:29+00:00
+**Snapshot:** 2026-12-11T08:07:05+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -170,6 +170,7 @@
 | One-Brain-To-Rule-Them-All.md | 5624 | [Open](https://github.com/enuminous/papers/blob/main/One-Brain-To-Rule-Them-All.md) |
 | OPH_FINITE_LATTICE_PROGRESS_AND_FORMALIZATION.md | 16782 | [Open](https://github.com/enuminous/papers/blob/main/OPH_FINITE_LATTICE_PROGRESS_AND_FORMALIZATION.md) |
 | Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md | 25267 | [Open](https://github.com/enuminous/papers/blob/main/Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md) |
+| ORION-003-Thirteen-Layers-and-the-Limits-of-a-Formal-Proof-2026-12-10.md | 20295 | [Open](https://github.com/enuminous/papers/blob/main/ORION-003-Thirteen-Layers-and-the-Limits-of-a-Formal-Proof-2026-12-10.md) |
 | ORION-MMP-002-Representation-Recognition-and-Symmetry-2026-12-02.md | 17060 | [Open](https://github.com/enuminous/papers/blob/main/ORION-MMP-002-Representation-Recognition-and-Symmetry-2026-12-02.md) |
 | ORION-MMP-003-Access-Cost-and-Nonlinear-Representation-Traps-2026-12-03.md | 17199 | [Open](https://github.com/enuminous/papers/blob/main/ORION-MMP-003-Access-Cost-and-Nonlinear-Representation-Traps-2026-12-03.md) |
 | ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md | 21775 | [Open](https://github.com/enuminous/papers/blob/main/ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md) |
@@ -420,4 +421,4 @@
 | WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md | 15106 | [Open](https://github.com/enuminous/papers/blob/main/WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md) |
 | WORLD-GRID-005-Equal-Budget-Negative-Result.md | 11723 | [Open](https://github.com/enuminous/papers/blob/main/WORLD-GRID-005-Equal-Budget-Negative-Result.md) |
 
-**Document-like files listed:** 412
+**Document-like files listed:** 413

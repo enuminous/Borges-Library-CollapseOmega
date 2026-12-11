@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-10T06:19:29+00:00",
+  "generated_at_utc": "2026-12-11T08:07:05+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
-  "repositories_found": 186,
-  "complete_repositories": 184,
+  "repositories_found": 187,
+  "complete_repositories": 185,
   "stale_repositories": 0,
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9402,
-    "papers_document": 412,
-    "data_or_result": 30629,
-    "reproducibility_source": 120015,
+    "document": 9429,
+    "papers_document": 413,
+    "data_or_result": 30639,
+    "reproducibility_source": 120213,
     "media": 2075,
-    "other": 11068,
-    "files": 144863
+    "other": 11070,
+    "files": 145098
   },
   "errors": [
     {
@@ -34,12 +34,12 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "147883c0b2d425d29bb3deb955e879f2a802b89b",
-      "files": 802,
+      "tree_sha": "e3359bcca02cdc3f767c0cbbdb1b488b228e7a59",
+      "files": 803,
       "counts": {
-        "document": 412,
-        "papers_document": 412,
-        "data_or_result": 228,
+        "document": 413,
+        "papers_document": 413,
+        "data_or_result": 229,
         "reproducibility_source": 122,
         "media": 11,
         "other": 135
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "b538846c9680f38d9733c4344862e33c663b7848",
+      "tree_sha": "a60175f9c59b8b993d52c663c0365b3333b25675",
       "files": 20,
       "counts": {
         "document": 10,
@@ -1532,6 +1532,25 @@
       "archived": false
     },
     {
+      "name": "Ethical-Food",
+      "repository": "enuminous/Ethical-Food",
+      "default_branch": "main",
+      "tree_sha": "92817ac579b6c72e3f87b12082864cc8abdb2a9b",
+      "files": 31,
+      "counts": {
+        "document": 22,
+        "papers_document": 0,
+        "data_or_result": 9,
+        "reproducibility_source": 0,
+        "media": 0,
+        "other": 1
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/Ethical-Food.json",
+      "fork": false,
+      "archived": false
+    },
+    {
       "name": "Extrauniversal-Warren-Report",
       "repository": "enuminous/Extrauniversal-Warren-Report",
       "default_branch": "main",
@@ -2067,10 +2086,10 @@
       "name": "Mathematics-and-Elite-Squad-Dynamics",
       "repository": "enuminous/Mathematics-and-Elite-Squad-Dynamics",
       "default_branch": "main",
-      "tree_sha": "c89022fbdb5b50abed46b9fa93730741b3776671",
-      "files": 51,
+      "tree_sha": "6b20b4e5d2e4b6766f7ad82e3c42ffa5529bad47",
+      "files": 52,
       "counts": {
-        "document": 31,
+        "document": 32,
         "papers_document": 0,
         "data_or_result": 0,
         "reproducibility_source": 0,
@@ -2562,12 +2581,12 @@
       "repository": "enuminous/OpenAI-math",
       "default_branch": "main",
       "tree_sha": "7f545aeaf82d3f5c9085980d1758405e1d5dd816",
-      "files": 57739,
+      "files": 57935,
       "counts": {
         "document": 3,
         "papers_document": 0,
         "data_or_result": 26690,
-        "reproducibility_source": 57328,
+        "reproducibility_source": 57524,
         "media": 0,
         "other": 408
       },
@@ -2637,15 +2656,15 @@
       "name": "Orion-Game",
       "repository": "enuminous/Orion-Game",
       "default_branch": "main",
-      "tree_sha": "558d9ead5b9df9a6cd883086d0c1bfb25a6378a6",
-      "files": 60,
+      "tree_sha": "6413366b5af1340e34e781e6c2856056e5ec27b5",
+      "files": 66,
       "counts": {
-        "document": 16,
+        "document": 19,
         "papers_document": 0,
         "data_or_result": 1,
-        "reproducibility_source": 0,
+        "reproducibility_source": 2,
         "media": 0,
-        "other": 44
+        "other": 45
       },
       "status": "COMPLETE",
       "inventory": "repos/Orion-Game.json",

@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "147883c0b2d425d29bb3deb955e879f2a802b89b",
+  "tree_sha": "e3359bcca02cdc3f767c0cbbdb1b488b228e7a59",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -2698,6 +2698,18 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ORION-003-Thirteen-Layers-and-the-Limits-of-a-Formal-Proof-2026-12-10.md",
+      "blob_sha": "0550a5f62ad58c4d83dc513945eee1245cd90a0a",
+      "size_bytes": 20295,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ORION-003-Thirteen-Layers-and-the-Limits-of-a-Formal-Proof-2026-12-10.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

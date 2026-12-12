@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-11T08:07:05+00:00
+**Snapshot:** 2026-12-12T08:17:59+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -182,6 +182,7 @@
 | QNET-001-artifacts/requirements.txt | 79 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/requirements.txt) |
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
+| RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
 | README.md | 74245 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | research/c1-grav-001/AUDIT.md | 5706 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/AUDIT.md) |
@@ -361,6 +362,7 @@
 | research/unity-001/phase-5/PREDICTION_001.md | 2664 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/phase-5/PREDICTION_001.md) |
 | research/unity-001/phase-5/README.md | 1534 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/phase-5/README.md) |
 | research/unity-001/source-screen/README.md | 6234 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/source-screen/README.md) |
+| research/voynich-001/VOYNICH-002-IDENTIFIABILITY.md | 9179 | [Open](https://github.com/enuminous/papers/blob/main/research/voynich-001/VOYNICH-002-IDENTIFIABILITY.md) |
 | RH-Reconstruction-Zoo-Audit-2026-11-24.md | 19603 | [Open](https://github.com/enuminous/papers/blob/main/RH-Reconstruction-Zoo-Audit-2026-11-24.md) |
 | RH-Reconstruction-Zoo-Audit-2026-11-24.pdf | 223132 | [Open](https://github.com/enuminous/papers/blob/main/RH-Reconstruction-Zoo-Audit-2026-11-24.pdf) |
 | RHC-001-EFMW-Rahasya-Pressure-Cycle-Formalization.md | 22712 | [Open](https://github.com/enuminous/papers/blob/main/RHC-001-EFMW-Rahasya-Pressure-Cycle-Formalization.md) |
@@ -421,4 +423,4 @@
 | WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md | 15106 | [Open](https://github.com/enuminous/papers/blob/main/WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md) |
 | WORLD-GRID-005-Equal-Budget-Negative-Result.md | 11723 | [Open](https://github.com/enuminous/papers/blob/main/WORLD-GRID-005-Equal-Budget-Negative-Result.md) |
 
-**Document-like files listed:** 413
+**Document-like files listed:** 415

@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "e3359bcca02cdc3f767c0cbbdb1b488b228e7a59",
+  "tree_sha": "a9c71b30ac02c9188d5c469501201ae1e0ae762d",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -1690,6 +1690,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "experiments/rb002_orion_mem001.py",
+      "blob_sha": "6d9eb968b3630b60f29aad89c40d50a803d6e6ba",
+      "size_bytes": 5087,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/experiments/rb002_orion_mem001.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "FieldSpace-165-Triplet-Formal-Results.md",
       "blob_sha": "6e4eb07a3d9796f682be9255096c2c759cff2530",
       "size_bytes": 20033,
@@ -2984,6 +2995,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md",
+      "blob_sha": "d7af09fc21cde3ce9233823c6ffaf4fc363db249",
+      "size_bytes": 5914,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -7794,6 +7816,27 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/research/unity-001/source-screen/screen.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/voynich-001/VOYNICH-002-IDENTIFIABILITY.md",
+      "blob_sha": "ce2320499fdc9be58a55db05caa44e04bd622dc0",
+      "size_bytes": 9179,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/voynich-001/VOYNICH-002-IDENTIFIABILITY.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/voynich-001/voynich002_identifiability.py",
+      "blob_sha": "f560ab00382322e70a9d61ab976a4a7e3ba1e88b",
+      "size_bytes": 2348,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/voynich-001/voynich002_identifiability.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

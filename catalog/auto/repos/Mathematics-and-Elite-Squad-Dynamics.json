@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Mathematics-and-Elite-Squad-Dynamics",
   "default_branch": "main",
-  "tree_sha": "6b20b4e5d2e4b6766f7ad82e3c42ffa5529bad47",
+  "tree_sha": "edd637f1736a95a1b91926327f17a7753cb433b4",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -277,6 +277,16 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "articles/28-voynich-medieval-joke-2026-12-11.md",
+      "blob_sha": "84e93e3b8f8afd97d973e39a8dad633d6691c12f",
+      "size_bytes": 13874,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics/blob/main/articles/28-voynich-medieval-joke-2026-12-11.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "articles/The Ixian Situation.mp3",
       "blob_sha": "29d0e2c7172e00435566be15f454d11f83978af7",
       "size_bytes": 10352289,
@@ -488,8 +498,8 @@
     },
     {
       "path": "index.html",
-      "blob_sha": "2debaf4a4d61c94a4772e2f81ce61a790b973eea",
-      "size_bytes": 56137,
+      "blob_sha": "e8d1ad496b54e16e4e053d5475b905b85b77ffbb",
+      "size_bytes": 57097,
       "kinds": [
         "document"
       ],
@@ -518,8 +528,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "7092523a953295c4e235f2ef307be0a1d5473427",
-      "size_bytes": 15267,
+      "blob_sha": "9d565a7f9a164297a2650ed41ebf988cbb1eac6c",
+      "size_bytes": 16068,
       "kinds": [
         "document"
       ],

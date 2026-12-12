@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-11T08:07:05+00:00",
+  "generated_at_utc": "2026-12-12T08:17:59+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
@@ -11,13 +11,13 @@
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9429,
-    "papers_document": 413,
-    "data_or_result": 30639,
-    "reproducibility_source": 120213,
+    "document": 9432,
+    "papers_document": 415,
+    "data_or_result": 30640,
+    "reproducibility_source": 120019,
     "media": 2075,
     "other": 11070,
-    "files": 145098
+    "files": 144907
   },
   "errors": [
     {
@@ -34,13 +34,13 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "e3359bcca02cdc3f767c0cbbdb1b488b228e7a59",
-      "files": 803,
+      "tree_sha": "a9c71b30ac02c9188d5c469501201ae1e0ae762d",
+      "files": 807,
       "counts": {
-        "document": 413,
-        "papers_document": 413,
-        "data_or_result": 229,
-        "reproducibility_source": 122,
+        "document": 415,
+        "papers_document": 415,
+        "data_or_result": 230,
+        "reproducibility_source": 124,
         "media": 11,
         "other": 135
       },
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "a60175f9c59b8b993d52c663c0365b3333b25675",
+      "tree_sha": "7265f747ee46984bb566f1d5f62efc471d2d42a5",
       "files": 20,
       "counts": {
         "document": 10,
@@ -2086,10 +2086,10 @@
       "name": "Mathematics-and-Elite-Squad-Dynamics",
       "repository": "enuminous/Mathematics-and-Elite-Squad-Dynamics",
       "default_branch": "main",
-      "tree_sha": "6b20b4e5d2e4b6766f7ad82e3c42ffa5529bad47",
-      "files": 52,
+      "tree_sha": "edd637f1736a95a1b91926327f17a7753cb433b4",
+      "files": 53,
       "counts": {
-        "document": 32,
+        "document": 33,
         "papers_document": 0,
         "data_or_result": 0,
         "reproducibility_source": 0,
@@ -2581,12 +2581,12 @@
       "repository": "enuminous/OpenAI-math",
       "default_branch": "main",
       "tree_sha": "7f545aeaf82d3f5c9085980d1758405e1d5dd816",
-      "files": 57935,
+      "files": 57739,
       "counts": {
         "document": 3,
         "papers_document": 0,
         "data_or_result": 26690,
-        "reproducibility_source": 57524,
+        "reproducibility_source": 57328,
         "media": 0,
         "other": 408
       },

@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "a9c71b30ac02c9188d5c469501201ae1e0ae762d",
+  "tree_sha": "828c05a04af2fda35f823b511d98167d4abce877",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -94,6 +94,16 @@
         "other"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/mgl-lab.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/mrpe-q001-replay.yml",
+      "blob_sha": "dd96929d1830345a1c6b0800e2995b18a1994c0f",
+      "size_bytes": 781,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/mrpe-q001-replay.yml",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -1690,6 +1700,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "experiments/iee_round8_singular_block_checks.py",
+      "blob_sha": "8e832f1f5c2db97a43978b5443f4701a88768041",
+      "size_bytes": 4656,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/experiments/iee_round8_singular_block_checks.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "experiments/rb002_orion_mem001.py",
       "blob_sha": "6d9eb968b3630b60f29aad89c40d50a803d6e6ba",
       "size_bytes": 5087,
@@ -2020,8 +2041,8 @@
     },
     {
       "path": "formal/efmw-local-repair/lakefile.lean",
-      "blob_sha": "21c844096aed0f54299e3ff957977427131ce36a",
-      "size_bytes": 242,
+      "blob_sha": "53c64d71e5740db7f6c20c76888d266d204f8342",
+      "size_bytes": 256,
       "kinds": [
         "reproducibility_source"
       ],
@@ -2070,6 +2091,66 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/formal/efmw-local-repair/VERIFICATION.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/efmw-local-repair/YMCoarse001.lean",
+      "blob_sha": "4ea87673b718c7229c618ed4af5b0c0fd8de43a3",
+      "size_bytes": 13001,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/formal/efmw-local-repair/YMCoarse001.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/NeutronNeuronBridge.lean",
+      "blob_sha": "56c206fae2f21a7994b4d3c090a4f2df39cb6cda",
+      "size_bytes": 3105,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/formal/NeutronNeuronBridge.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/YM004_SpectralGapDiagnostics.lean",
+      "blob_sha": "2092d20facc8f6880144bf01433534d140898f46",
+      "size_bytes": 2568,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/formal/YM004_SpectralGapDiagnostics.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/YM004_SU2_CentralDefectHessian.py",
+      "blob_sha": "9c86ddc1f2b4accb8af1b4d621afb5d37f72cfb1",
+      "size_bytes": 4521,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/formal/YM004_SU2_CentralDefectHessian.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/YM005_SU2_DefectRefinement.py",
+      "blob_sha": "c4d6710921a798effc38f87956d916c55c642275",
+      "size_bytes": 2216,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/formal/YM005_SU2_DefectRefinement.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/YM_COARSE_001_SchurComplement_StressTest.py",
+      "blob_sha": "94b5cdb645fbed8ea0a6333be68672b2f86de269",
+      "size_bytes": 2378,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/formal/YM_COARSE_001_SchurComplement_StressTest.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2288,6 +2369,185 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/HYP-001-P2/screen_decision.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-A-Singular-Boundary-Comes-Into-Focus-2026-12-13.md",
+      "blob_sha": "d1293ae2e6ce9266ed462cdf37230ba689c26fe4",
+      "size_bytes": 8399,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-A-Singular-Boundary-Comes-Into-Focus-2026-12-13.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Research-Series-Charter-2026-12-12.md",
+      "blob_sha": "f1dfcbfd05d022b61e4f0384e7e8620318eff63b",
+      "size_bytes": 8665,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Research-Series-Charter-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Round-0-Portfolio-Integrity-Audit-2026-12-12.md",
+      "blob_sha": "b15f5419c0d1148cd9bf144cb74ad5e95c920f75",
+      "size_bytes": 8214,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-0-Portfolio-Integrity-Audit-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Round-1-Execution-and-Reproduction-2026-12-12.md",
+      "blob_sha": "e5f4f1a68bd39f8455e4621ed5cd367d94e01d16",
+      "size_bytes": 8344,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-1-Execution-and-Reproduction-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Round-10-Lifting-Scalar-Slope-to-Block-Compatibility-2026-12-13.md",
+      "blob_sha": "8aee44a1db47e48213a9b0e50951ccd2b92bc9a0",
+      "size_bytes": 4333,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-10-Lifting-Scalar-Slope-to-Block-Compatibility-2026-12-13.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Round-11-Vector-Indexed-Null-Direction-Compatibility-2026-12-13.md",
+      "blob_sha": "c93a6df6b6b1ccb401ba0b949b5b0d795d291b8e",
+      "size_bytes": 3334,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-11-Vector-Indexed-Null-Direction-Compatibility-2026-12-13.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Round-12-Universal-Coarse-Direction-Null-Compatibility-2026-12-13.md",
+      "blob_sha": "5ee45217c6fd81b1b22c16d24ebb2c1ad89fdde3",
+      "size_bytes": 3138,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-12-Universal-Coarse-Direction-Null-Compatibility-2026-12-13.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Round-13-Universal-Cross-Vanishing-Adjoint-Zero-2026-12-13.md",
+      "blob_sha": "17c73411ba9fe9a737ce188d8ef4b171a24daea1",
+      "size_bytes": 3461,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-13-Universal-Cross-Vanishing-Adjoint-Zero-2026-12-13.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Round-2-Corpus-Integrity-and-Coarse-Scale-Audit-2026-12-12.md",
+      "blob_sha": "42162f8db2ba1491f8f5dd7a11e657e34b89dba6",
+      "size_bytes": 9584,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-2-Corpus-Integrity-and-Coarse-Scale-Audit-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Round-3-Coarse-Scale-and-SAM-Readiness-2026-12-12.md",
+      "blob_sha": "5c934efb5656c5ecf5d0eedb9cc77f708f3072aa",
+      "size_bytes": 5884,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-3-Coarse-Scale-and-SAM-Readiness-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Round-4-Exact-MRPE-Replay-and-Status-Reconciliation-2026-12-12.md",
+      "blob_sha": "908f63230d09feb11992e14d003bb99bf3680086",
+      "size_bytes": 5920,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-4-Exact-MRPE-Replay-and-Status-Reconciliation-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Round-5-First-Lean-Schur-Formalization-2026-12-12.md",
+      "blob_sha": "13788486934f415c8c5b49d6cf9fb668cc4997be",
+      "size_bytes": 4173,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-5-First-Lean-Schur-Formalization-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Round-6-Scalar-Positivity-and-Lean-CI-Repair-2026-12-12.md",
+      "blob_sha": "92bc3d48af310aaa92f8dc894162207f7599e77c",
+      "size_bytes": 4107,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-6-Scalar-Positivity-and-Lean-CI-Repair-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Round-7-Degenerate-Scalar-Blocks-and-PSD-Boundary-2026-12-12.md",
+      "blob_sha": "f1091396b3f7f6377ab92bb9c86533c28df39338",
+      "size_bytes": 4828,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-7-Degenerate-Scalar-Blocks-and-PSD-Boundary-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Round-8-Singular-Block-Compatibility-Generalized-Schur-2026-12-13.md",
+      "blob_sha": "20b6f70dc3804e7340b973d9f364a5a6e0b878f8",
+      "size_bytes": 5929,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-8-Singular-Block-Compatibility-Generalized-Schur-2026-12-13.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ignorance-Extraction-Engine-Round-9-Nullspace-Compatibility-Exact-Rational-Tests-2026-12-13.md",
+      "blob_sha": "858bdeb38132fa9b6e236ed295bccaeda5d9d71a",
+      "size_bytes": 6816,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-9-Nullspace-Compatibility-Exact-Rational-Tests-2026-12-13.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2635,6 +2895,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "NEUTRON-NEURON-BRIDGE-STRUCTURAL-GATEKEEPERS-AND-TESTABLE-ANALOGIES-2026-12-12.md",
+      "blob_sha": "36917f4e3486502201b74d6712fb82c56be5811a",
+      "size_bytes": 17538,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/NEUTRON-NEURON-BRIDGE-STRUCTURAL-GATEKEEPERS-AND-TESTABLE-ANALOGIES-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "Next-Paper-EFMW-Boardy-Ablation.md",
       "blob_sha": "6f6c27d9e9a7fbe59a098eb8080bc2a625f2baaf",
       "size_bytes": 6251,
@@ -2643,6 +2914,29 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Next-Paper-EFMW-Boardy-Ablation.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "NN-003-Computational-Pilot-Synthetic-Calibration-2026-12-12.md",
+      "blob_sha": "3830ee03a95d0c1a579b8af47962e3c5ba3d0433",
+      "size_bytes": 3419,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/NN-003-Computational-Pilot-Synthetic-Calibration-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "NN-003-Neutron-Neuron-Bridge-Cross-Scale-Resilience-2026-12-12.md",
+      "blob_sha": "8f663d49dac6c3dddf1418363e13af0e8da9ab56",
+      "size_bytes": 26090,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/NN-003-Neutron-Neuron-Bridge-Cross-Scale-Resilience-2026-12-12.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2817,6 +3111,17 @@
         "data_or_result"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/ORION-SD-002-evidence/SHA256SUMS",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Peddling-AI-Fear-How-CNN-Is-Dropping-The-Ball-2026-12-12.md",
+      "blob_sha": "6bbcefc4818627384f122c365df9b8f4b9ccaf1c",
+      "size_bytes": 12987,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Peddling-AI-Fear-How-CNN-Is-Dropping-The-Ball-2026-12-12.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -3010,8 +3315,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "61dcd6bad8493649e8814be4322940ecd384480d",
-      "size_bytes": 74245,
+      "blob_sha": "68e2b9b59910782413303ebf1ce326ce980aef2a",
+      "size_bytes": 87563,
       "kinds": [
         "document",
         "papers_document"
@@ -8015,6 +8320,50 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "supplements/NEUTRON-NEURON-BRIDGE-PUBLICATION-INDEX.md",
+      "blob_sha": "c30a7cbbd5fb4964eeb471a783e7abad1d5177d8",
+      "size_bytes": 2637,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/supplements/NEUTRON-NEURON-BRIDGE-PUBLICATION-INDEX.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "supplements/NEUTRON_NEURON_FORMALIZATION.md",
+      "blob_sha": "71b902ac2b924d1c60d45d32b2541a5e0a3711bf",
+      "size_bytes": 3757,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/supplements/NEUTRON_NEURON_FORMALIZATION.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "supplements/NN-003-CROSS-SCALE-RESILIENCE-SIGNATURE.md",
+      "blob_sha": "bcea7aa21c44d5d960d28d16fc41751ae02db877",
+      "size_bytes": 4719,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/supplements/NN-003-CROSS-SCALE-RESILIENCE-SIGNATURE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "supplements/NN-003-OPERATIONALIZATION-AND-REVIEW-PLAN.md",
+      "blob_sha": "b188a0a3f5e6ed1b417b6060b77f07267c219ff2",
+      "size_bytes": 6988,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/supplements/NN-003-OPERATIONALIZATION-AND-REVIEW-PLAN.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "Systemic-Corpus-Valuation.md",
       "blob_sha": "1dd57d95a16066c753fe0748446d0ab2545bc4b0",
       "size_bytes": 22481,
@@ -8210,6 +8559,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/THEOREMS_IN_PLAIN_ENGLISH.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "TIME-Entity-of-the-Year-AGI-Fictional-Cover-Story-2026-12-13.md",
+      "blob_sha": "82c63fbbde054808a193ebc116bc91c8f5ae7658",
+      "size_bytes": 9300,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/TIME-Entity-of-the-Year-AGI-Fictional-Cover-Story-2026-12-13.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -8522,6 +8882,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "What-Is-Monolithic-Pursuing-Popular-Science-Master-Index-2026-12-12.md",
+      "blob_sha": "248e71c7a88a14a686cc67cdadd7e111433109a7",
+      "size_bytes": 20745,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/What-Is-Monolithic-Pursuing-Popular-Science-Master-Index-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "What-Would-Change-Our-Minds-2026-11-22.md",
       "blob_sha": "49388103e8486fe75d0f917159015c367605e5bb",
       "size_bytes": 7242,
@@ -8597,6 +8968,85 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/WORLD-GRID-005-Equal-Budget-Negative-Result.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Yang-Mills-Existence-Mass-Gap-Critical-Reconstruction-Research-Programme-2026-12-12.md",
+      "blob_sha": "496d6f75bd82c5b8cab8ae42975f41e13d18702f",
+      "size_bytes": 23958,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Yang-Mills-Existence-Mass-Gap-Critical-Reconstruction-Research-Programme-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Yang-Mills-Existence-Mass-Gap-Integrated-Research-Series-2026-12-12.md",
+      "blob_sha": "f9cd0d040c59d555b40ba90c939a8636f421c1e8",
+      "size_bytes": 33748,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Yang-Mills-Existence-Mass-Gap-Integrated-Research-Series-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "YM-004-Conditional-Continuum-Spectral-Gap-Bridge-2026-12-12.md",
+      "blob_sha": "f5fef4bc23d05ce2153ed42ee032e7861b8bf946",
+      "size_bytes": 14312,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/YM-004-Conditional-Continuum-Spectral-Gap-Bridge-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "YM-004-Finite-Volume-SU2-Defect-Hessian-Sign-Audit-2026-12-12.md",
+      "blob_sha": "b6bd33673ed32691d099bf34eeea9115f6dcda06",
+      "size_bytes": 10593,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/YM-004-Finite-Volume-SU2-Defect-Hessian-Sign-Audit-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "YM-004-Version-7-Audit-Nontriviality-and-Flow-Defect-Obstruction-2026-12-12.md",
+      "blob_sha": "bfc9df995f93b9b67a46f6631e8b134c46d0083d",
+      "size_bytes": 10191,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/YM-004-Version-7-Audit-Nontriviality-and-Flow-Defect-Obstruction-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md",
+      "blob_sha": "8f8512c20a0812a9341a780cf8e6eba75e761073",
+      "size_bytes": 16407,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md",
+      "blob_sha": "786f1a3cdf10e068fe71f9a05aa3a3ff17ec95be",
+      "size_bytes": 13799,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     }
   ]

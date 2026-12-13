@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-12T08:17:59+00:00",
+  "generated_at_utc": "2026-12-13T06:31:09+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
@@ -11,13 +11,13 @@
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9432,
-    "papers_document": 415,
-    "data_or_result": 30640,
-    "reproducibility_source": 120019,
+    "document": 9465,
+    "papers_document": 448,
+    "data_or_result": 30648,
+    "reproducibility_source": 120026,
     "media": 2075,
     "other": 11070,
-    "files": 144907
+    "files": 144948
   },
   "errors": [
     {
@@ -34,13 +34,13 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "a9c71b30ac02c9188d5c469501201ae1e0ae762d",
-      "files": 807,
+      "tree_sha": "828c05a04af2fda35f823b511d98167d4abce877",
+      "files": 848,
       "counts": {
-        "document": 415,
-        "papers_document": 415,
-        "data_or_result": 230,
-        "reproducibility_source": 124,
+        "document": 448,
+        "papers_document": 448,
+        "data_or_result": 238,
+        "reproducibility_source": 131,
         "media": 11,
         "other": 135
       },
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "7265f747ee46984bb566f1d5f62efc471d2d42a5",
+      "tree_sha": "d133e8160f57239e52be8dd95612f20dade7d802",
       "files": 20,
       "counts": {
         "document": 10,

@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-12T08:17:59+00:00
+**Snapshot:** 2026-12-13T06:31:09+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -135,6 +135,22 @@
 | Human-Centric-AGI-Partnerships.md | 19960 | [Open](https://github.com/enuminous/papers/blob/main/Human-Centric-AGI-Partnerships.md) |
 | HYP-001-P2-Memory-Hysteresis-Experimental-Protocol-2026-11-16.docx | 56814 | [Open](https://github.com/enuminous/papers/blob/main/HYP-001-P2-Memory-Hysteresis-Experimental-Protocol-2026-11-16.docx) |
 | HYP-001-P2-Memory-Hysteresis-Experimental-Protocol-2026-11-16.md | 38693 | [Open](https://github.com/enuminous/papers/blob/main/HYP-001-P2-Memory-Hysteresis-Experimental-Protocol-2026-11-16.md) |
+| Ignorance-Extraction-Engine-A-Singular-Boundary-Comes-Into-Focus-2026-12-13.md | 8399 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-A-Singular-Boundary-Comes-Into-Focus-2026-12-13.md) |
+| Ignorance-Extraction-Engine-Research-Series-Charter-2026-12-12.md | 8665 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Research-Series-Charter-2026-12-12.md) |
+| Ignorance-Extraction-Engine-Round-0-Portfolio-Integrity-Audit-2026-12-12.md | 8214 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-0-Portfolio-Integrity-Audit-2026-12-12.md) |
+| Ignorance-Extraction-Engine-Round-1-Execution-and-Reproduction-2026-12-12.md | 8344 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-1-Execution-and-Reproduction-2026-12-12.md) |
+| Ignorance-Extraction-Engine-Round-10-Lifting-Scalar-Slope-to-Block-Compatibility-2026-12-13.md | 4333 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-10-Lifting-Scalar-Slope-to-Block-Compatibility-2026-12-13.md) |
+| Ignorance-Extraction-Engine-Round-11-Vector-Indexed-Null-Direction-Compatibility-2026-12-13.md | 3334 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-11-Vector-Indexed-Null-Direction-Compatibility-2026-12-13.md) |
+| Ignorance-Extraction-Engine-Round-12-Universal-Coarse-Direction-Null-Compatibility-2026-12-13.md | 3138 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-12-Universal-Coarse-Direction-Null-Compatibility-2026-12-13.md) |
+| Ignorance-Extraction-Engine-Round-13-Universal-Cross-Vanishing-Adjoint-Zero-2026-12-13.md | 3461 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-13-Universal-Cross-Vanishing-Adjoint-Zero-2026-12-13.md) |
+| Ignorance-Extraction-Engine-Round-2-Corpus-Integrity-and-Coarse-Scale-Audit-2026-12-12.md | 9584 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-2-Corpus-Integrity-and-Coarse-Scale-Audit-2026-12-12.md) |
+| Ignorance-Extraction-Engine-Round-3-Coarse-Scale-and-SAM-Readiness-2026-12-12.md | 5884 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-3-Coarse-Scale-and-SAM-Readiness-2026-12-12.md) |
+| Ignorance-Extraction-Engine-Round-4-Exact-MRPE-Replay-and-Status-Reconciliation-2026-12-12.md | 5920 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-4-Exact-MRPE-Replay-and-Status-Reconciliation-2026-12-12.md) |
+| Ignorance-Extraction-Engine-Round-5-First-Lean-Schur-Formalization-2026-12-12.md | 4173 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-5-First-Lean-Schur-Formalization-2026-12-12.md) |
+| Ignorance-Extraction-Engine-Round-6-Scalar-Positivity-and-Lean-CI-Repair-2026-12-12.md | 4107 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-6-Scalar-Positivity-and-Lean-CI-Repair-2026-12-12.md) |
+| Ignorance-Extraction-Engine-Round-7-Degenerate-Scalar-Blocks-and-PSD-Boundary-2026-12-12.md | 4828 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-7-Degenerate-Scalar-Blocks-and-PSD-Boundary-2026-12-12.md) |
+| Ignorance-Extraction-Engine-Round-8-Singular-Block-Compatibility-Generalized-Schur-2026-12-13.md | 5929 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-8-Singular-Block-Compatibility-Generalized-Schur-2026-12-13.md) |
+| Ignorance-Extraction-Engine-Round-9-Nullspace-Compatibility-Exact-Rational-Tests-2026-12-13.md | 6816 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-9-Nullspace-Compatibility-Exact-Rational-Tests-2026-12-13.md) |
 | index.html | 53740 | [Open](https://github.com/enuminous/papers/blob/main/index.html) |
 | IST-001-Deriving-Informational-Stress-from-Covariant-Memory-and-Reservoir-Models-2026-11-09.md | 10938 | [Open](https://github.com/enuminous/papers/blob/main/IST-001-Deriving-Informational-Stress-from-Covariant-Memory-and-Reservoir-Models-2026-11-09.md) |
 | IST-FAM-001-Referee-Review-and-Spectral-Novelty-Audit-2026-11-09.md | 21247 | [Open](https://github.com/enuminous/papers/blob/main/IST-FAM-001-Referee-Review-and-Spectral-Novelty-Audit-2026-11-09.md) |
@@ -163,7 +179,10 @@
 | My-Dinner-With-Claude-2026-11-11.md | 16197 | [Open](https://github.com/enuminous/papers/blob/main/My-Dinner-With-Claude-2026-11-11.md) |
 | NASA_Anomalous_Incident_Continuity_Report.docx | 63199 | [Open](https://github.com/enuminous/papers/blob/main/NASA_Anomalous_Incident_Continuity_Report.docx) |
 | NEURAL-EMERGENT-COMMUNICATION-AND-LATENT-STATE-ASSURANCE-2026-12-09.md | 30287 | [Open](https://github.com/enuminous/papers/blob/main/NEURAL-EMERGENT-COMMUNICATION-AND-LATENT-STATE-ASSURANCE-2026-12-09.md) |
+| NEUTRON-NEURON-BRIDGE-STRUCTURAL-GATEKEEPERS-AND-TESTABLE-ANALOGIES-2026-12-12.md | 17538 | [Open](https://github.com/enuminous/papers/blob/main/NEUTRON-NEURON-BRIDGE-STRUCTURAL-GATEKEEPERS-AND-TESTABLE-ANALOGIES-2026-12-12.md) |
 | Next-Paper-EFMW-Boardy-Ablation.md | 6251 | [Open](https://github.com/enuminous/papers/blob/main/Next-Paper-EFMW-Boardy-Ablation.md) |
+| NN-003-Computational-Pilot-Synthetic-Calibration-2026-12-12.md | 3419 | [Open](https://github.com/enuminous/papers/blob/main/NN-003-Computational-Pilot-Synthetic-Calibration-2026-12-12.md) |
+| NN-003-Neutron-Neuron-Bridge-Cross-Scale-Resilience-2026-12-12.md | 26090 | [Open](https://github.com/enuminous/papers/blob/main/NN-003-Neutron-Neuron-Bridge-Cross-Scale-Resilience-2026-12-12.md) |
 | NOVEL-PHYSICAL-LAW-CANDIDATE-REGISTER.md | 20514 | [Open](https://github.com/enuminous/papers/blob/main/NOVEL-PHYSICAL-LAW-CANDIDATE-REGISTER.md) |
 | Observer-Discrepancy-Local-Repair.md | 9682 | [Open](https://github.com/enuminous/papers/blob/main/Observer-Discrepancy-Local-Repair.md) |
 | On-Introspective-Machines-2026-11-13.md | 25760 | [Open](https://github.com/enuminous/papers/blob/main/On-Introspective-Machines-2026-11-13.md) |
@@ -175,6 +194,7 @@
 | ORION-MMP-003-Access-Cost-and-Nonlinear-Representation-Traps-2026-12-03.md | 17199 | [Open](https://github.com/enuminous/papers/blob/main/ORION-MMP-003-Access-Cost-and-Nonlinear-Representation-Traps-2026-12-03.md) |
 | ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md | 21775 | [Open](https://github.com/enuminous/papers/blob/main/ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md) |
 | ORION-SD-002-evidence/requirements.txt | 16 | [Open](https://github.com/enuminous/papers/blob/main/ORION-SD-002-evidence/requirements.txt) |
+| Peddling-AI-Fear-How-CNN-Is-Dropping-The-Ball-2026-12-12.md | 12987 | [Open](https://github.com/enuminous/papers/blob/main/Peddling-AI-Fear-How-CNN-Is-Dropping-The-Ball-2026-12-12.md) |
 | Physlib-Maxwell-Full-Zoo-Audit-2026-11-16.md | 15082 | [Open](https://github.com/enuminous/papers/blob/main/Physlib-Maxwell-Full-Zoo-Audit-2026-11-16.md) |
 | QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md | 5698 | [Open](https://github.com/enuminous/papers/blob/main/QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md) |
 | QNET-001-artifacts/PROTOCOL.md | 6652 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/PROTOCOL.md) |
@@ -183,7 +203,7 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 74245 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 87563 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | research/c1-grav-001/AUDIT.md | 5706 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/AUDIT.md) |
 | research/c1-grav-001/DERIVATIONS.md | 9084 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/DERIVATIONS.md) |
@@ -375,6 +395,10 @@
 | Starting-and-Sustaining-the-TriSphere-Oscillator-2026-11-24.md | 5143 | [Open](https://github.com/enuminous/papers/blob/main/Starting-and-Sustaining-the-TriSphere-Oscillator-2026-11-24.md) |
 | STEP-EB-CC-p9-Strike-Point-and-Fiesta-Comparison-2026-11-24.md | 11506 | [Open](https://github.com/enuminous/papers/blob/main/STEP-EB-CC-p9-Strike-Point-and-Fiesta-Comparison-2026-11-24.md) |
 | StorySpace-The-Story-Arrives-After-the-Signal-2026-11-09.md | 20621 | [Open](https://github.com/enuminous/papers/blob/main/StorySpace-The-Story-Arrives-After-the-Signal-2026-11-09.md) |
+| supplements/NEUTRON-NEURON-BRIDGE-PUBLICATION-INDEX.md | 2637 | [Open](https://github.com/enuminous/papers/blob/main/supplements/NEUTRON-NEURON-BRIDGE-PUBLICATION-INDEX.md) |
+| supplements/NEUTRON_NEURON_FORMALIZATION.md | 3757 | [Open](https://github.com/enuminous/papers/blob/main/supplements/NEUTRON_NEURON_FORMALIZATION.md) |
+| supplements/NN-003-CROSS-SCALE-RESILIENCE-SIGNATURE.md | 4719 | [Open](https://github.com/enuminous/papers/blob/main/supplements/NN-003-CROSS-SCALE-RESILIENCE-SIGNATURE.md) |
+| supplements/NN-003-OPERATIONALIZATION-AND-REVIEW-PLAN.md | 6988 | [Open](https://github.com/enuminous/papers/blob/main/supplements/NN-003-OPERATIONALIZATION-AND-REVIEW-PLAN.md) |
 | Systemic-Corpus-Valuation.md | 22481 | [Open](https://github.com/enuminous/papers/blob/main/Systemic-Corpus-Valuation.md) |
 | The-Common-Measure-Humanism-Extremism-and-American-Reconciliation-2026-11-09.md | 17062 | [Open](https://github.com/enuminous/papers/blob/main/The-Common-Measure-Humanism-Extremism-and-American-Reconciliation-2026-11-09.md) |
 | The-Monolithic-Zoo-Dissertation.md | 33012 | [Open](https://github.com/enuminous/papers/blob/main/The-Monolithic-Zoo-Dissertation.md) |
@@ -393,6 +417,7 @@
 | The_Record_Donald_J_Trump_Research_Draft.pdf | 578513 | [Open](https://github.com/enuminous/papers/blob/main/The_Record_Donald_J_Trump_Research_Draft.pdf) |
 | TheObservablePast-Reconstruction.md | 19482 | [Open](https://github.com/enuminous/papers/blob/main/TheObservablePast-Reconstruction.md) |
 | THEOREMS_IN_PLAIN_ENGLISH.md | 22191 | [Open](https://github.com/enuminous/papers/blob/main/THEOREMS_IN_PLAIN_ENGLISH.md) |
+| TIME-Entity-of-the-Year-AGI-Fictional-Cover-Story-2026-12-13.md | 9300 | [Open](https://github.com/enuminous/papers/blob/main/TIME-Entity-of-the-Year-AGI-Fictional-Cover-Story-2026-12-13.md) |
 | TOE-001-Unified-Action-and-Correspondence-Test.md | 8690 | [Open](https://github.com/enuminous/papers/blob/main/TOE-001-Unified-Action-and-Correspondence-Test.md) |
 | Tokamak-Interim-Report-OPENSTEP-001-005-2026-11-21.md | 30191 | [Open](https://github.com/enuminous/papers/blob/main/Tokamak-Interim-Report-OPENSTEP-001-005-2026-11-21.md) |
 | Tokamak-Native-Stability-and-Reactor-Requirements-OPENSTEP-006-2026-11-22.md | 17474 | [Open](https://github.com/enuminous/papers/blob/main/Tokamak-Native-Stability-and-Reactor-Requirements-OPENSTEP-006-2026-11-22.md) |
@@ -415,6 +440,7 @@
 | WE-005-Reversibility-Reachability-and-Observer-Completeness-2026-12-04.md | 12668 | [Open](https://github.com/enuminous/papers/blob/main/WE-005-Reversibility-Reachability-and-Observer-Completeness-2026-12-04.md) |
 | Weaver-OS-EFMW-Residual-Core-Formalization.md | 26155 | [Open](https://github.com/enuminous/papers/blob/main/Weaver-OS-EFMW-Residual-Core-Formalization.md) |
 | What-If-the-Whole-Universe-Is-Spinning-2026-11-18.md | 14439 | [Open](https://github.com/enuminous/papers/blob/main/What-If-the-Whole-Universe-Is-Spinning-2026-11-18.md) |
+| What-Is-Monolithic-Pursuing-Popular-Science-Master-Index-2026-12-12.md | 20745 | [Open](https://github.com/enuminous/papers/blob/main/What-Is-Monolithic-Pursuing-Popular-Science-Master-Index-2026-12-12.md) |
 | What-Would-Change-Our-Minds-2026-11-22.md | 7242 | [Open](https://github.com/enuminous/papers/blob/main/What-Would-Change-Our-Minds-2026-11-22.md) |
 | When-Errors-Agree-Directional-Coherence-in-EFMW-Residual-Memory-2026-11-06.md | 10718 | [Open](https://github.com/enuminous/papers/blob/main/When-Errors-Agree-Directional-Coherence-in-EFMW-Residual-Memory-2026-11-06.md) |
 | When-Old-Hardware-Becomes-a-Security-Emergency-2026-11-13.md | 6404 | [Open](https://github.com/enuminous/papers/blob/main/When-Old-Hardware-Becomes-a-Security-Emergency-2026-11-13.md) |
@@ -422,5 +448,12 @@
 | Where-Does-the-Heat-Go-2026-11-24.md | 3217 | [Open](https://github.com/enuminous/papers/blob/main/Where-Does-the-Heat-Go-2026-11-24.md) |
 | WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md | 15106 | [Open](https://github.com/enuminous/papers/blob/main/WITD-002-Where-Does-the-Memorys-Energy-Go-2026-11-05.md) |
 | WORLD-GRID-005-Equal-Budget-Negative-Result.md | 11723 | [Open](https://github.com/enuminous/papers/blob/main/WORLD-GRID-005-Equal-Budget-Negative-Result.md) |
+| Yang-Mills-Existence-Mass-Gap-Critical-Reconstruction-Research-Programme-2026-12-12.md | 23958 | [Open](https://github.com/enuminous/papers/blob/main/Yang-Mills-Existence-Mass-Gap-Critical-Reconstruction-Research-Programme-2026-12-12.md) |
+| Yang-Mills-Existence-Mass-Gap-Integrated-Research-Series-2026-12-12.md | 33748 | [Open](https://github.com/enuminous/papers/blob/main/Yang-Mills-Existence-Mass-Gap-Integrated-Research-Series-2026-12-12.md) |
+| YM-004-Conditional-Continuum-Spectral-Gap-Bridge-2026-12-12.md | 14312 | [Open](https://github.com/enuminous/papers/blob/main/YM-004-Conditional-Continuum-Spectral-Gap-Bridge-2026-12-12.md) |
+| YM-004-Finite-Volume-SU2-Defect-Hessian-Sign-Audit-2026-12-12.md | 10593 | [Open](https://github.com/enuminous/papers/blob/main/YM-004-Finite-Volume-SU2-Defect-Hessian-Sign-Audit-2026-12-12.md) |
+| YM-004-Version-7-Audit-Nontriviality-and-Flow-Defect-Obstruction-2026-12-12.md | 10191 | [Open](https://github.com/enuminous/papers/blob/main/YM-004-Version-7-Audit-Nontriviality-and-Flow-Defect-Obstruction-2026-12-12.md) |
+| YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md | 16407 | [Open](https://github.com/enuminous/papers/blob/main/YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md) |
+| YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 
-**Document-like files listed:** 415
+**Document-like files listed:** 448

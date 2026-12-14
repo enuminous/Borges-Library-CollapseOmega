@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/trisphere",
   "default_branch": "main",
-  "tree_sha": "aa816ea3ccbf173dbc7c63c8b2dc556273e21a06",
+  "tree_sha": "b389cab1c9b1e356333175f4de66eb770127569a",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -14,6 +14,16 @@
         "other"
       ],
       "url": "https://github.com/enuminous/trisphere/blob/main/.github/workflows/laboratory.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/vesper-visuals.yml",
+      "blob_sha": "bb5f71108f6d904e83487acd264e9ad72989bdd5",
+      "size_bytes": 2615,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/trisphere/blob/main/.github/workflows/vesper-visuals.yml",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -34,6 +44,26 @@
         "other"
       ],
       "url": "https://github.com/enuminous/trisphere/blob/main/.nojekyll",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".vesper/manifest.json",
+      "blob_sha": "df628531628f8196588752f111a4c8c2c42a91f6",
+      "size_bytes": 749,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/trisphere/blob/main/.vesper/manifest.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".vesper/oscillator-phase-portrait.hes",
+      "blob_sha": "a994ee4afe591fa0928e764c7519933e9c7444cd",
+      "size_bytes": 594,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/trisphere/blob/main/.vesper/oscillator-phase-portrait.hes",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2487,6 +2517,16 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/trisphere/blob/main/vendor/zoo/Zoo.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "VESPER_VISUALS.md",
+      "blob_sha": "bf64c131e7a7c16b29dce4c25972c674b42ef633",
+      "size_bytes": 654,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/trisphere/blob/main/VESPER_VISUALS.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

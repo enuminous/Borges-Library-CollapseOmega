@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/EFMW",
   "default_branch": "main",
-  "tree_sha": "b285b1c28f32f1df0c93153ba757b852956c8d99",
+  "tree_sha": "803384be24ec60288181fa052f613ac6ae329b79",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -67,6 +67,16 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": ".github/workflows/vesper-visuals.yml",
+      "blob_sha": "bb5f71108f6d904e83487acd264e9ad72989bdd5",
+      "size_bytes": 2615,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/.github/workflows/vesper-visuals.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": ".gitignore",
       "blob_sha": "d380af4419fad179fd10cd43b1af9a0ea325d9bc",
       "size_bytes": 55,
@@ -74,6 +84,36 @@
         "other"
       ],
       "url": "https://github.com/enuminous/EFMW/blob/main/.gitignore",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".vesper/field-interface.hes",
+      "blob_sha": "e263bfa572f5c9ba16c3c2379442321016fbed8b",
+      "size_bytes": 638,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/.vesper/field-interface.hes",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".vesper/manifest.json",
+      "blob_sha": "84cdcca2b1889635e55ae009e362130ff96c0754",
+      "size_bytes": 765,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/.vesper/manifest.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".vesper/unification-atlas.hes",
+      "blob_sha": "e73387cb44b9b985c85c5a20065ff5640b1071f6",
+      "size_bytes": 739,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/.vesper/unification-atlas.hes",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -169,9 +209,19 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "discovery/index.html",
+      "blob_sha": "d3b2f4ef32c0cb1bf2bdec47bd1fd3ffc1d542e3",
+      "size_bytes": 22059,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/discovery/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "index.html",
-      "blob_sha": "070cb5ad716f6625b57bc174ae90d3fcfa6e6617",
-      "size_bytes": 15982,
+      "blob_sha": "e0faed006be3c4731bec64cd38a094d898013516",
+      "size_bytes": 17115,
       "kinds": [
         "document"
       ],
@@ -402,8 +452,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "000f3b170da50ffca9a37c67a29f82dd5a716457",
-      "size_bytes": 10415,
+      "blob_sha": "658ebbefa5a0ccdbfe71d3bbce2d0643cb75bedf",
+      "size_bytes": 10684,
       "kinds": [
         "document"
       ],
@@ -622,8 +672,8 @@
     },
     {
       "path": "RESEARCH_ATLAS.md",
-      "blob_sha": "1ca94ec808703317f7ecd0cf4bfc349a16ec9226",
-      "size_bytes": 33347,
+      "blob_sha": "b70e34c6545c79aa0d06c081de4373aa8d5b8cb5",
+      "size_bytes": 35792,
       "kinds": [
         "document"
       ],
@@ -768,6 +818,26 @@
         "other"
       ],
       "url": "https://github.com/enuminous/EFMW/blob/main/tsconfig.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "unification/index.html",
+      "blob_sha": "e4215247c0e0865eeb2301dcd2d977fdec88418f",
+      "size_bytes": 50700,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/unification/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "VESPER_VISUALS.md",
+      "blob_sha": "eea98a409d218fbfab7454adb33e71bcce1d0a50",
+      "size_bytes": 553,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/VESPER_VISUALS.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     }
   ]

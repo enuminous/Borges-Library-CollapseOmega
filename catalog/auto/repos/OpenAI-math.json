@@ -604067,6 +604067,336 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationPeriodicBounds.lean",
+      "blob_sha": "561c5ab3ac3eed6eda3ec9f09742c23467dc313c",
+      "size_bytes": 1683,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationPeriodicBounds.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationPeriodicCell.lean",
+      "blob_sha": "02193534998451ebdd52418daf97be186ac246f0",
+      "size_bytes": 2616,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationPeriodicCell.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationPeriodicFlatJets.lean",
+      "blob_sha": "762acc8f555c2ed9dee1d2be03ee8e6c58695e56",
+      "size_bytes": 2606,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationPeriodicFlatJets.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationPeriodicJets.lean",
+      "blob_sha": "1f4e593679b178c477fe5996b36d80afdacff20c",
+      "size_bytes": 4025,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationPeriodicJets.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationPeriodicWell.lean",
+      "blob_sha": "979fd71c29908e016799dcc6a9701c1dbe039565",
+      "size_bytes": 3098,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationPeriodicWell.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationProjectedDirections.lean",
+      "blob_sha": "5beb373e1d2e8b62bccc5d366a22139e18de5caa",
+      "size_bytes": 5316,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationProjectedDirections.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationRadialJetsLemmas.lean",
+      "blob_sha": "59ea3bcb40450814f1ab76e12826905695f20f58",
+      "size_bytes": 3289,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationRadialJetsLemmas.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationRadialLoss.lean",
+      "blob_sha": "fba93642a49a95fa2e47821c1a47eb62c89af23b",
+      "size_bytes": 1742,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationRadialLoss.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationRegimeBounds.lean",
+      "blob_sha": "ecd2369bce333661976f985bf960c0d56765d554",
+      "size_bytes": 4822,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationRegimeBounds.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationRegimeErrors.lean",
+      "blob_sha": "3d5289b8c4aca234f9127e95c3b87626ee112bf6",
+      "size_bytes": 2701,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationRegimeErrors.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationScaledJetsLemmas.lean",
+      "blob_sha": "2d594af99b33bed72bfb5fc4460766404ea2f8da",
+      "size_bytes": 6681,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationScaledJetsLemmas.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationSpeed.lean",
+      "blob_sha": "3af6c57dcdac36c9bdc5532e4f517cce1930b137",
+      "size_bytes": 5561,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationSpeed.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationStrictMargin.lean",
+      "blob_sha": "15a7facd60f4e49f693b48d45f0beba5ba4a92d1",
+      "size_bytes": 4901,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationStrictMargin.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationUnitRegimeErrors.lean",
+      "blob_sha": "cfb1720e08e18bdeeb79ac68e91e06d93fd7f19a",
+      "size_bytes": 2677,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationUnitRegimeErrors.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationWellBound.lean",
+      "blob_sha": "f41042f94c55df48b6f68ea3f6fadc11fc22afa3",
+      "size_bytes": 3294,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationWellBound.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationWellChoice.lean",
+      "blob_sha": "d5fe7b28bc66acfd2dbb11bc6a29db9d62a9614a",
+      "size_bytes": 3004,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationWellChoice.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CorrugationWellSlope.lean",
+      "blob_sha": "82e31f6e5e4caf89ead4aca745967948246b87b8",
+      "size_bytes": 3456,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CorrugationWellSlope.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CubeControlExpectation.lean",
+      "blob_sha": "d3e4f00ecfdd8edc652751497241fdfa8f22c171",
+      "size_bytes": 3643,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CubeControlExpectation.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CubeGradientBound.lean",
+      "blob_sha": "640ccc7af71a939fa73e4e1148a512e8d4ff092d",
+      "size_bytes": 2373,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CubeGradientBound.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CutoffAnnulus.lean",
+      "blob_sha": "c9ed9e43e9e3e67083c07ffabc2a1c8fa750d41a",
+      "size_bytes": 3340,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CutoffAnnulus.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/CutoffProduct.lean",
+      "blob_sha": "e757ca69732b238529778ddd9769710aa93056f3",
+      "size_bytes": 3578,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/CutoffProduct.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/DirectionalJet.lean",
+      "blob_sha": "4938d90854a71fbd7def4698a50cbd4695d85a63",
+      "size_bytes": 5115,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/DirectionalJet.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/DirectionTripleAlgebra.lean",
+      "blob_sha": "7b0898420e6eb669d4bf3cd533c7954f4f2a3668",
+      "size_bytes": 2767,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/DirectionTripleAlgebra.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/Divergence.lean",
+      "blob_sha": "3d696be281bebd40edf5cfb806e2c8c4f91072ff",
+      "size_bytes": 1142,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/Divergence.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/EikonalPolynomial.lean",
+      "blob_sha": "954018d3bbae517320f7e7fd14bfa1299f9cca1c",
+      "size_bytes": 5236,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/EikonalPolynomial.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/EnvelopeContactJet.lean",
+      "blob_sha": "a7e4dda02e46da7a23f84d9c38b6df80dc8bec0e",
+      "size_bytes": 4099,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/EnvelopeContactJet.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/EnvelopeNestedDomainsLemmas.lean",
+      "blob_sha": "47a90c8aae47c4a10eaef9510de6bb696db4c466",
+      "size_bytes": 2673,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/EnvelopeNestedDomainsLemmas.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/EnvelopeParameterAdmissibility.lean",
+      "blob_sha": "8950e831af218f0066e0281c3d470c595f394768",
+      "size_bytes": 3093,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/EnvelopeParameterAdmissibility.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/EnvelopeParameterJets.lean",
+      "blob_sha": "cb91a48fb10c08c64e7763ff65d01e05d2f43b03",
+      "size_bytes": 1887,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/EnvelopeParameterJets.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/EnvelopePlacement.lean",
+      "blob_sha": "6090c0e0261ba201cf06709ad7f315619ce657c1",
+      "size_bytes": 3031,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/EnvelopePlacement.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/EnvelopeRegion.lean",
+      "blob_sha": "c1f26d6bd1365a0d6bdc23bf1456f28d0875ff4d",
+      "size_bytes": 4444,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/EnvelopeRegion.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/ExponentialIntegralSeparation.lean",
+      "blob_sha": "e96d5ba869e5519f7e074b7682c80645a4e18bb2",
+      "size_bytes": 4328,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/ExponentialIntegralSeparation.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean/OAI/Geometry/NodalSets/Elliptic/ExteriorCorrectedEquation.lean",
+      "blob_sha": "f39b920a5b9d09388004ce916b7fe6c1f2337160",
+      "size_bytes": 5852,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/OpenAI-math/blob/main/lean/OAI/Geometry/NodalSets/Elliptic/ExteriorCorrectedEquation.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "LICENSE",
       "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
       "size_bytes": 11357,

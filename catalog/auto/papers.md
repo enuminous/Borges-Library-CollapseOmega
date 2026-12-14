@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-13T06:31:09+00:00
+**Snapshot:** 2026-12-14T06:33:49+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -22,6 +22,7 @@
 | C1-GRAV-001-Pulsar-Decay-Positive-Energy-and-Vector-Resonance-2026-12-04.md | 8040 | [Open](https://github.com/enuminous/papers/blob/main/C1-GRAV-001-Pulsar-Decay-Positive-Energy-and-Vector-Resonance-2026-12-04.md) |
 | Can-Space-Be-Made-of-Quantum-Connections-2026-11-26.md | 15261 | [Open](https://github.com/enuminous/papers/blob/main/Can-Space-Be-Made-of-Quantum-Connections-2026-11-26.md) |
 | CFSG-Preliminary-Audit-Source-Preflight-and-Rebuild-Status-2026-10-30.md | 18139 | [Open](https://github.com/enuminous/papers/blob/main/CFSG-Preliminary-Audit-Source-Preflight-and-Rebuild-Status-2026-10-30.md) |
+| CIG-001-Causal-Information-Emergent-Spacetime-2026-12-13.md | 22140 | [Open](https://github.com/enuminous/papers/blob/main/CIG-001-Causal-Information-Emergent-Spacetime-2026-12-13.md) |
 | CL33-Review-and-Reproducibility-Repair.md | 21756 | [Open](https://github.com/enuminous/papers/blob/main/CL33-Review-and-Reproducibility-Repair.md) |
 | CLAUDE-EFMW-EXP-001.md | 16065 | [Open](https://github.com/enuminous/papers/blob/main/CLAUDE-EFMW-EXP-001.md) |
 | Cognitive-Physics-Series-I/environment.txt | 56 | [Open](https://github.com/enuminous/papers/blob/main/Cognitive-Physics-Series-I/environment.txt) |
@@ -120,6 +121,7 @@
 | formal/bsd-parity/README.md | 8475 | [Open](https://github.com/enuminous/papers/blob/main/formal/bsd-parity/README.md) |
 | formal/efmw-local-repair/README.md | 2360 | [Open](https://github.com/enuminous/papers/blob/main/formal/efmw-local-repair/README.md) |
 | formal/efmw-local-repair/VERIFICATION.md | 885 | [Open](https://github.com/enuminous/papers/blob/main/formal/efmw-local-repair/VERIFICATION.md) |
+| From-Architect-Weaver-to-Monolithic-Provenance-Preserving-Bridge-2026-12-13.md | 26853 | [Open](https://github.com/enuminous/papers/blob/main/From-Architect-Weaver-to-Monolithic-Provenance-Preserving-Bridge-2026-12-13.md) |
 | From-Synchronicity-to-Synchronization-7-11-13.md | 24395 | [Open](https://github.com/enuminous/papers/blob/main/From-Synchronicity-to-Synchronization-7-11-13.md) |
 | Gauvin-Information-Geometric-Matter-v2-Referee-Report.md | 16168 | [Open](https://github.com/enuminous/papers/blob/main/Gauvin-Information-Geometric-Matter-v2-Referee-Report.md) |
 | Geometry-Foundation-002-Interactive-Counterexample-Laboratory-ME006-ME007-2026-11-03.md | 27853 | [Open](https://github.com/enuminous/papers/blob/main/Geometry-Foundation-002-Interactive-Counterexample-Laboratory-ME006-ME007-2026-11-03.md) |
@@ -186,6 +188,7 @@
 | NOVEL-PHYSICAL-LAW-CANDIDATE-REGISTER.md | 20514 | [Open](https://github.com/enuminous/papers/blob/main/NOVEL-PHYSICAL-LAW-CANDIDATE-REGISTER.md) |
 | Observer-Discrepancy-Local-Repair.md | 9682 | [Open](https://github.com/enuminous/papers/blob/main/Observer-Discrepancy-Local-Repair.md) |
 | On-Introspective-Machines-2026-11-13.md | 25760 | [Open](https://github.com/enuminous/papers/blob/main/On-Introspective-Machines-2026-11-13.md) |
+| On-Mathematical-Beauty-Phi-23-Unfolding-2026-12-13.md | 14893 | [Open](https://github.com/enuminous/papers/blob/main/On-Mathematical-Beauty-Phi-23-Unfolding-2026-12-13.md) |
 | One-Brain-To-Rule-Them-All.md | 5624 | [Open](https://github.com/enuminous/papers/blob/main/One-Brain-To-Rule-Them-All.md) |
 | OPH_FINITE_LATTICE_PROGRESS_AND_FORMALIZATION.md | 16782 | [Open](https://github.com/enuminous/papers/blob/main/OPH_FINITE_LATTICE_PROGRESS_AND_FORMALIZATION.md) |
 | Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md | 25267 | [Open](https://github.com/enuminous/papers/blob/main/Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md) |
@@ -203,7 +206,7 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 87563 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 90814 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | research/c1-grav-001/AUDIT.md | 5706 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/AUDIT.md) |
 | research/c1-grav-001/DERIVATIONS.md | 9084 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/DERIVATIONS.md) |
@@ -438,6 +441,7 @@
 | WE-003A-Radix-Independence-of-the-Breath-2026-12-04.md | 14090 | [Open](https://github.com/enuminous/papers/blob/main/WE-003A-Radix-Independence-of-the-Breath-2026-12-04.md) |
 | WE-005-replay/README.md | 1452 | [Open](https://github.com/enuminous/papers/blob/main/WE-005-replay/README.md) |
 | WE-005-Reversibility-Reachability-and-Observer-Completeness-2026-12-04.md | 12668 | [Open](https://github.com/enuminous/papers/blob/main/WE-005-Reversibility-Reachability-and-Observer-Completeness-2026-12-04.md) |
+| WEAVER-NEXUS-369-MATHEMATICA-MAGNA-2026-12-13.md | 13299 | [Open](https://github.com/enuminous/papers/blob/main/WEAVER-NEXUS-369-MATHEMATICA-MAGNA-2026-12-13.md) |
 | Weaver-OS-EFMW-Residual-Core-Formalization.md | 26155 | [Open](https://github.com/enuminous/papers/blob/main/Weaver-OS-EFMW-Residual-Core-Formalization.md) |
 | What-If-the-Whole-Universe-Is-Spinning-2026-11-18.md | 14439 | [Open](https://github.com/enuminous/papers/blob/main/What-If-the-Whole-Universe-Is-Spinning-2026-11-18.md) |
 | What-Is-Monolithic-Pursuing-Popular-Science-Master-Index-2026-12-12.md | 20745 | [Open](https://github.com/enuminous/papers/blob/main/What-Is-Monolithic-Pursuing-Popular-Science-Master-Index-2026-12-12.md) |
@@ -456,4 +460,4 @@
 | YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md | 16407 | [Open](https://github.com/enuminous/papers/blob/main/YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md) |
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 
-**Document-like files listed:** 448
+**Document-like files listed:** 452

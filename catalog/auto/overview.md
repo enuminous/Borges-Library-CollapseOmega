@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-13T06:31:09+00:00 UTC  
+**Generated:** 2026-12-14T06:33:49+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
 **Discovered:** 187 repositories; 185 complete; 0 stale; 2 incomplete.
-**Inventory:** 144948 files, 9465 documents, 30648 data/result candidates, 120026 reproducibility-source candidates.
+**Inventory:** 145007 files, 9477 documents, 30649 data/result candidates, 120060 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 848 | 448 | 238 | 131 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 855 | 452 | 239 | 132 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
 | [alex-mrtb-verify-bundle](https://github.com/enuminous/alex-mrtb-verify-bundle) | 106 | 15 | 15 | 11 | COMPLETE | [Files](repos/alex-mrtb-verify-bundle.json) |
@@ -66,7 +66,7 @@
 | [Dragon](https://github.com/enuminous/Dragon) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Dragon.json) |
 | [Dude-Physics](https://github.com/enuminous/Dude-Physics) | 31 | 17 | 1 | 6 | COMPLETE | [Files](repos/Dude-Physics.json) |
 | [Eagle](https://github.com/enuminous/Eagle) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Eagle.json) |
-| [EFMW](https://github.com/enuminous/EFMW) | 76 | 22 | 15 | 15 | COMPLETE | [Files](repos/EFMW.json) |
+| [EFMW](https://github.com/enuminous/EFMW) | 83 | 25 | 15 | 15 | COMPLETE | [Files](repos/EFMW.json) |
 | [EFMW-108-Minute-Tests](https://github.com/enuminous/EFMW-108-Minute-Tests) | 15 | 7 | 5 | 5 | COMPLETE | [Files](repos/EFMW-108-Minute-Tests.json) |
 | [EFMW-ATC-Monitor](https://github.com/enuminous/EFMW-ATC-Monitor) | 5 | 5 | 1 | 0 | COMPLETE | [Files](repos/EFMW-ATC-Monitor.json) |
 | [EFMW-Axioms](https://github.com/enuminous/EFMW-Axioms) | 14 | 4 | 3 | 5 | COMPLETE | [Files](repos/EFMW-Axioms.json) |
@@ -143,9 +143,9 @@
 | [New-Eden](https://github.com/enuminous/New-Eden) | 7 | 1 | 2 | 5 | COMPLETE | [Files](repos/New-Eden.json) |
 | [Nightengale](https://github.com/enuminous/Nightengale) | 11 | 4 | 1 | 3 | COMPLETE | [Files](repos/Nightengale.json) |
 | [Nightengale-Full-Zoo-Audit](https://github.com/enuminous/Nightengale-Full-Zoo-Audit) | 180 | 8 | 59 | 61 | COMPLETE | [Files](repos/Nightengale-Full-Zoo-Audit.json) |
-| [Observatory](https://github.com/enuminous/Observatory) | 19 | 5 | 1 | 1 | COMPLETE | [Files](repos/Observatory.json) |
+| [Observatory](https://github.com/enuminous/Observatory) | 27 | 9 | 1 | 1 | COMPLETE | [Files](repos/Observatory.json) |
 | [Octopus](https://github.com/enuminous/Octopus) | 19 | 3 | 4 | 8 | COMPLETE | [Files](repos/Octopus.json) |
-| [OpenAI-math](https://github.com/enuminous/OpenAI-math) | 57739 | 3 | 26690 | 57328 | PARTIAL_TRUNCATED | [Files](repos/OpenAI-math.json) |
+| [OpenAI-math](https://github.com/enuminous/OpenAI-math) | 57772 | 3 | 26690 | 57361 | PARTIAL_TRUNCATED | [Files](repos/OpenAI-math.json) |
 | [oph-lab](https://github.com/enuminous/oph-lab) | 150 | 26 | 12 | 74 | COMPLETE | [Files](repos/oph-lab.json) |
 | [Orca](https://github.com/enuminous/Orca) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Orca.json) |
 | [Orion](https://github.com/enuminous/Orion) | 3 | 2 | 0 | 0 | COMPLETE | [Files](repos/Orion.json) |
@@ -185,7 +185,7 @@
 | [Tokamak](https://github.com/enuminous/Tokamak) | 699 | 64 | 669 | 88 | COMPLETE | [Files](repos/Tokamak.json) |
 | [Topology](https://github.com/enuminous/Topology) | 37 | 11 | 11 | 15 | COMPLETE | [Files](repos/Topology.json) |
 | [Tortoise](https://github.com/enuminous/Tortoise) | 77 | 7 | 3 | 10 | COMPLETE | [Files](repos/Tortoise.json) |
-| [trisphere](https://github.com/enuminous/trisphere) | 244 | 52 | 90 | 102 | COMPLETE | [Files](repos/trisphere.json) |
+| [trisphere](https://github.com/enuminous/trisphere) | 248 | 53 | 90 | 102 | COMPLETE | [Files](repos/trisphere.json) |
 | [Turtle](https://github.com/enuminous/Turtle) | 17 | 3 | 2 | 7 | COMPLETE | [Files](repos/Turtle.json) |
 | [Universal-Cognitive-Attractor](https://github.com/enuminous/Universal-Cognitive-Attractor) | 21 | 9 | 5 | 6 | COMPLETE | [Files](repos/Universal-Cognitive-Attractor.json) |
 | [Universe5](https://github.com/enuminous/Universe5) | 5 | 3 | 2 | 1 | COMPLETE | [Files](repos/Universe5.json) |

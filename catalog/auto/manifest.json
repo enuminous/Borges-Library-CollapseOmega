@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-13T06:31:09+00:00",
+  "generated_at_utc": "2026-12-14T06:33:49+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
@@ -11,13 +11,13 @@
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9465,
-    "papers_document": 448,
-    "data_or_result": 30648,
-    "reproducibility_source": 120026,
+    "document": 9477,
+    "papers_document": 452,
+    "data_or_result": 30649,
+    "reproducibility_source": 120060,
     "media": 2075,
-    "other": 11070,
-    "files": 144948
+    "other": 11082,
+    "files": 145007
   },
   "errors": [
     {
@@ -34,15 +34,15 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "828c05a04af2fda35f823b511d98167d4abce877",
-      "files": 848,
+      "tree_sha": "70a44ab5a90f32107a860a0277f3559eeb23f117",
+      "files": 855,
       "counts": {
-        "document": 448,
-        "papers_document": 448,
-        "data_or_result": 238,
-        "reproducibility_source": 131,
+        "document": 452,
+        "papers_document": 452,
+        "data_or_result": 239,
+        "reproducibility_source": 132,
         "media": 11,
-        "other": 135
+        "other": 136
       },
       "status": "COMPLETE",
       "inventory": "repos/papers.json",
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "d133e8160f57239e52be8dd95612f20dade7d802",
+      "tree_sha": "ebe15b3be599478a4e60d62199ab45ee41ea5efd",
       "files": 20,
       "counts": {
         "document": 10,
@@ -1079,15 +1079,15 @@
       "name": "EFMW",
       "repository": "enuminous/EFMW",
       "default_branch": "main",
-      "tree_sha": "b285b1c28f32f1df0c93153ba757b852956c8d99",
-      "files": 76,
+      "tree_sha": "803384be24ec60288181fa052f613ac6ae329b79",
+      "files": 83,
       "counts": {
-        "document": 22,
+        "document": 25,
         "papers_document": 0,
         "data_or_result": 15,
         "reproducibility_source": 15,
         "media": 0,
-        "other": 28
+        "other": 32
       },
       "status": "COMPLETE",
       "inventory": "repos/EFMW.json",
@@ -2542,15 +2542,15 @@
       "name": "Observatory",
       "repository": "enuminous/Observatory",
       "default_branch": "main",
-      "tree_sha": "7e57ebe4e5130934a5f67854c0360c99cec6e53b",
-      "files": 19,
+      "tree_sha": "6a88b763bbb9cde02a3591640a4e61d4e89b5f23",
+      "files": 27,
       "counts": {
-        "document": 5,
+        "document": 9,
         "papers_document": 0,
         "data_or_result": 1,
         "reproducibility_source": 1,
         "media": 1,
-        "other": 11
+        "other": 15
       },
       "status": "COMPLETE",
       "inventory": "repos/Observatory.json",
@@ -2581,12 +2581,12 @@
       "repository": "enuminous/OpenAI-math",
       "default_branch": "main",
       "tree_sha": "7f545aeaf82d3f5c9085980d1758405e1d5dd816",
-      "files": 57739,
+      "files": 57772,
       "counts": {
         "document": 3,
         "papers_document": 0,
         "data_or_result": 26690,
-        "reproducibility_source": 57328,
+        "reproducibility_source": 57361,
         "media": 0,
         "other": 408
       },
@@ -3340,15 +3340,15 @@
       "name": "trisphere",
       "repository": "enuminous/trisphere",
       "default_branch": "main",
-      "tree_sha": "aa816ea3ccbf173dbc7c63c8b2dc556273e21a06",
-      "files": 244,
+      "tree_sha": "b389cab1c9b1e356333175f4de66eb770127569a",
+      "files": 248,
       "counts": {
-        "document": 52,
+        "document": 53,
         "papers_document": 0,
         "data_or_result": 90,
         "reproducibility_source": 102,
         "media": 1,
-        "other": 52
+        "other": 55
       },
       "status": "COMPLETE",
       "inventory": "repos/trisphere.json",

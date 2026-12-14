@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Observatory",
   "default_branch": "main",
-  "tree_sha": "7e57ebe4e5130934a5f67854c0360c99cec6e53b",
+  "tree_sha": "6a88b763bbb9cde02a3591640a4e61d4e89b5f23",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -17,6 +17,16 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": ".github/workflows/vesper-visuals.yml",
+      "blob_sha": "bb5f71108f6d904e83487acd264e9ad72989bdd5",
+      "size_bytes": 2615,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Observatory/blob/main/.github/workflows/vesper-visuals.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": ".nojekyll",
       "blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
       "size_bytes": 0,
@@ -24,6 +34,36 @@
         "other"
       ],
       "url": "https://github.com/enuminous/Observatory/blob/main/.nojekyll",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".vesper/continuum-bridge.hes",
+      "blob_sha": "a4edf6ea262830a66bdcd0fd877468acf5a31e4e",
+      "size_bytes": 812,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Observatory/blob/main/.vesper/continuum-bridge.hes",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".vesper/manifest.json",
+      "blob_sha": "413431dbb926464879a4b13cbd4a8ed5a8aebb4c",
+      "size_bytes": 786,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Observatory/blob/main/.vesper/manifest.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".vesper/ontology-atlas.hes",
+      "blob_sha": "2fe60e92e4399c0fa9f8f7263e06d9aceae6b1c9",
+      "size_bytes": 732,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Observatory/blob/main/.vesper/ontology-atlas.hes",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -44,6 +84,26 @@
         "other"
       ],
       "url": "https://github.com/enuminous/Observatory/blob/main/assets/style.css",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "continuum.html",
+      "blob_sha": "042e3a3196fc47c5e75530080bd497fe3e8a1653",
+      "size_bytes": 15705,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Observatory/blob/main/continuum.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "CONTINUUM_BRIDGE.md",
+      "blob_sha": "8e13b718875623218bb1fd4951576adc68f8cc12",
+      "size_bytes": 11388,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Observatory/blob/main/CONTINUUM_BRIDGE.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -68,12 +128,22 @@
     },
     {
       "path": "index.html",
-      "blob_sha": "1fda79f442702ca3f0836c162ed285f56f63875d",
-      "size_bytes": 32927,
+      "blob_sha": "eed1fd338d9d55318d82a47e1204585596a8af50",
+      "size_bytes": 33311,
       "kinds": [
         "document"
       ],
       "url": "https://github.com/enuminous/Observatory/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "MATHEMATICA_MAGNA.md",
+      "blob_sha": "6a7959cb221130d41f95b541465e434b283f4273",
+      "size_bytes": 3925,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Observatory/blob/main/MATHEMATICA_MAGNA.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -194,6 +264,16 @@
         "document"
       ],
       "url": "https://github.com/enuminous/Observatory/blob/main/UNITY.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "VESPER_VISUALS.md",
+      "blob_sha": "c65a84336b1ce9e20d0009c33245822c99ceaff6",
+      "size_bytes": 1103,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Observatory/blob/main/VESPER_VISUALS.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     }
   ]

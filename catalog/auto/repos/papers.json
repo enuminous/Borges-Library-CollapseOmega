@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "828c05a04af2fda35f823b511d98167d4abce877",
+  "tree_sha": "70a44ab5a90f32107a860a0277f3559eeb23f117",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -14,6 +14,16 @@
         "other"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/bsd-parity.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/cig-001.yml",
+      "blob_sha": "db0faf33f088e2e766f323c931cd60f495eb75d0",
+      "size_bytes": 825,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/cig-001.yml",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -475,6 +485,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/CFSG-Preliminary-Audit-Source-Preflight-and-Rebuild-Status-2026-10-30.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "CIG-001-Causal-Information-Emergent-Spacetime-2026-12-13.md",
+      "blob_sha": "773f22808374c9badb30dfbdb074ede44c4d8ab7",
+      "size_bytes": 22140,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/CIG-001-Causal-Information-Emergent-Spacetime-2026-12-13.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2154,6 +2175,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "From-Architect-Weaver-to-Monolithic-Provenance-Preserving-Bridge-2026-12-13.md",
+      "blob_sha": "b796d334be6b5183cec81da6d9041153950e0925",
+      "size_bytes": 26853,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/From-Architect-Weaver-to-Monolithic-Provenance-Preserving-Bridge-2026-12-13.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "From-Synchronicity-to-Synchronization-7-11-13.md",
       "blob_sha": "fcadd14913165dec89c13357f7a7138e8e255c09",
       "size_bytes": 24395,
@@ -2973,6 +3005,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "On-Mathematical-Beauty-Phi-23-Unfolding-2026-12-13.md",
+      "blob_sha": "5b088a8734122b9af836062443054ac2aabf5929",
+      "size_bytes": 14893,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/On-Mathematical-Beauty-Phi-23-Unfolding-2026-12-13.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "One-Brain-To-Rule-Them-All.md",
       "blob_sha": "6208d81b2017f3e65c69b3c4415c03056c1f05e5",
       "size_bytes": 5624,
@@ -3315,8 +3358,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "68e2b9b59910782413303ebf1ce326ce980aef2a",
-      "size_bytes": 87563,
+      "blob_sha": "bd48a0d7c75061b6939ccb2fd796d23a41d72045",
+      "size_bytes": 90814,
       "kinds": [
         "document",
         "papers_document"
@@ -3554,6 +3597,26 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/research/c1-grav-001/symbolic_checks.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/cig-001/RESULTS-2026-12-13.json",
+      "blob_sha": "7cf028b83b1660fe08cdcfa1ff8e8e92df41ba0c",
+      "size_bytes": 1639,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/cig-001/RESULTS-2026-12-13.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/cig-001/run_cig001.py",
+      "blob_sha": "bf844e40092173127b6d9a6f4dee6cb8d648ed96",
+      "size_bytes": 4330,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/cig-001/run_cig001.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -8857,6 +8920,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/WE-005-Reversibility-Reachability-and-Observer-Completeness-2026-12-04.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "WEAVER-NEXUS-369-MATHEMATICA-MAGNA-2026-12-13.md",
+      "blob_sha": "3be6c8cf38df18cf695cdccd229c111178f2d599",
+      "size_bytes": 13299,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/WEAVER-NEXUS-369-MATHEMATICA-MAGNA-2026-12-13.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

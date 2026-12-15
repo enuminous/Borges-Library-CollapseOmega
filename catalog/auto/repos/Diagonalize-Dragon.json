@@ -1,0 +1,110 @@
+{
+  "repository": "enuminous/Diagonalize-Dragon",
+  "default_branch": "main",
+  "tree_sha": "a100760e4f3095d9f367e2651ccb7151a863850c",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "blob_sha": "7f7162b00cbf912a6e193c7daf1a39ea0673dcce",
+      "size_bytes": 257,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Diagonalize-Dragon/blob/main/CITATION.cff",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "diagonalize_dragon.py",
+      "blob_sha": "ec8c67ad92dcf01ed78a92e9f414dc78b4ec775f",
+      "size_bytes": 4854,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Diagonalize-Dragon/blob/main/diagonalize_dragon.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "example_run.py",
+      "blob_sha": "2450a7e929d7c1b4ef214d56273293843b787ed9",
+      "size_bytes": 432,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Diagonalize-Dragon/blob/main/example_run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "LICENSE",
+      "blob_sha": "0b68c4fc84efb8e0131d93e1cb2f9c3b5a762f5a",
+      "size_bytes": 832,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Diagonalize-Dragon/blob/main/LICENSE",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "pyproject.toml",
+      "blob_sha": "1792db02a88733b2514f0fc98e7eb7131ca94abc",
+      "size_bytes": 408,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Diagonalize-Dragon/blob/main/pyproject.toml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "089aa2e531afca03b886695d77661ff11c72117b",
+      "size_bytes": 4310,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Diagonalize-Dragon/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "requirements.txt",
+      "blob_sha": "9f161acad9345ad485c69c3900c8cbe263a3a9bd",
+      "size_bytes": 12,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Diagonalize-Dragon/blob/main/requirements.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SPECIFICATION.md",
+      "blob_sha": "9e1c702c0db4a30b744be3e9bc8d03356592b0a9",
+      "size_bytes": 4306,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Diagonalize-Dragon/blob/main/SPECIFICATION.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "STATUS.md",
+      "blob_sha": "d256b86ff9165d8091fdf2da41b94a2a9cb470c9",
+      "size_bytes": 2024,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Diagonalize-Dragon/blob/main/STATUS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "tests/test_diagonalize_dragon.py",
+      "blob_sha": "fdfe92deee3fa5a890e46e91b02e0512139ee2ea",
+      "size_bytes": 1878,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Diagonalize-Dragon/blob/main/tests/test_diagonalize_dragon.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-14T06:33:49+00:00
+**Snapshot:** 2026-12-15T12:51:00+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -193,6 +193,7 @@
 | OPH_FINITE_LATTICE_PROGRESS_AND_FORMALIZATION.md | 16782 | [Open](https://github.com/enuminous/papers/blob/main/OPH_FINITE_LATTICE_PROGRESS_AND_FORMALIZATION.md) |
 | Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md | 25267 | [Open](https://github.com/enuminous/papers/blob/main/Orbital-Halting-Limit-Readouts-and-Finite-Certificates.md) |
 | ORION-003-Thirteen-Layers-and-the-Limits-of-a-Formal-Proof-2026-12-10.md | 20295 | [Open](https://github.com/enuminous/papers/blob/main/ORION-003-Thirteen-Layers-and-the-Limits-of-a-Formal-Proof-2026-12-10.md) |
+| ORION-A-World-Taking-Shape-Pre-Alpha-2026-12-14.md | 9132 | [Open](https://github.com/enuminous/papers/blob/main/ORION-A-World-Taking-Shape-Pre-Alpha-2026-12-14.md) |
 | ORION-MMP-002-Representation-Recognition-and-Symmetry-2026-12-02.md | 17060 | [Open](https://github.com/enuminous/papers/blob/main/ORION-MMP-002-Representation-Recognition-and-Symmetry-2026-12-02.md) |
 | ORION-MMP-003-Access-Cost-and-Nonlinear-Representation-Traps-2026-12-03.md | 17199 | [Open](https://github.com/enuminous/papers/blob/main/ORION-MMP-003-Access-Cost-and-Nonlinear-Representation-Traps-2026-12-03.md) |
 | ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md | 21775 | [Open](https://github.com/enuminous/papers/blob/main/ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md) |
@@ -206,7 +207,7 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 90814 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 94934 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | research/c1-grav-001/AUDIT.md | 5706 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/AUDIT.md) |
 | research/c1-grav-001/DERIVATIONS.md | 9084 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/DERIVATIONS.md) |
@@ -356,6 +357,17 @@
 | research/neuralese-assurance/PROTOCOL.md | 3903 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/PROTOCOL.md) |
 | research/neuralese-assurance/README.md | 5369 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/README.md) |
 | research/neuralese-assurance/requirements.txt | 23 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/requirements.txt) |
+| research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md | 15006 | [Open](https://github.com/enuminous/papers/blob/main/research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md) |
+| research/orion-lcl-002/PROTOCOL.md | 2293 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-002/PROTOCOL.md) |
+| research/orion-lcl-002/VALIDATION-AUDIT-2026-12-14.md | 5585 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-002/VALIDATION-AUDIT-2026-12-14.md) |
+| research/orion-lcl-003/PROTOCOL.md | 2660 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-003/PROTOCOL.md) |
+| research/orion-lcl-003/VALIDATION-REPORT.md | 2252 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-003/VALIDATION-REPORT.md) |
+| research/orion-lcl-004/PROTOCOL.md | 1966 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-004/PROTOCOL.md) |
+| research/orion-lcl-004/VALIDATION-REPORT.md | 1162 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-004/VALIDATION-REPORT.md) |
+| research/orion-lcl-005/PROTOCOL.md | 1527 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-005/PROTOCOL.md) |
+| research/orion-lcl-005/VALIDATION-REPORT.md | 952 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-005/VALIDATION-REPORT.md) |
+| research/orion-lcl-cross-disciplinary-2026-12-14/PROTOCOL.md | 10911 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-cross-disciplinary-2026-12-14/PROTOCOL.md) |
+| research/orion-lcl-cross-disciplinary-2026-12-14/README.md | 696 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-cross-disciplinary-2026-12-14/README.md) |
 | research/physlib-maxwell-zoo-2026-11-16/AMENDMENTS.md | 2565 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/AMENDMENTS.md) |
 | research/physlib-maxwell-zoo-2026-11-16/AUDIT_PLAN.md | 5857 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/AUDIT_PLAN.md) |
 | research/physlib-maxwell-zoo-2026-11-16/FULL_ROSTER.md | 13028 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/FULL_ROSTER.md) |
@@ -410,10 +422,12 @@
 | The-Part-from-Another-Shop-2026-11-24.pdf | 74310 | [Open](https://github.com/enuminous/papers/blob/main/The-Part-from-Another-Shop-2026-11-24.pdf) |
 | The-Peer-Review-Apocalypse.md | 8134 | [Open](https://github.com/enuminous/papers/blob/main/The-Peer-Review-Apocalypse.md) |
 | The-Record-Donald-J-Trump-Research-Draft.md | 176221 | [Open](https://github.com/enuminous/papers/blob/main/The-Record-Donald-J-Trump-Research-Draft.md) |
+| The-Record-Outlives-the-Carrier-Distributed-Memory-ORION-2026-12-14.md | 18989 | [Open](https://github.com/enuminous/papers/blob/main/The-Record-Outlives-the-Carrier-Distributed-Memory-ORION-2026-12-14.md) |
 | The-Rug-That-Started-Dude-Physics-2026-11-07.md | 8895 | [Open](https://github.com/enuminous/papers/blob/main/The-Rug-That-Started-Dude-Physics-2026-11-07.md) |
 | The-Signed-Memory-Identity-and-Human-Self-Correction-2026-11-06.md | 17404 | [Open](https://github.com/enuminous/papers/blob/main/The-Signed-Memory-Identity-and-Human-Self-Correction-2026-11-06.md) |
 | The-Signed-Memory-Identity-Equivalence-Cancellation-and-Cognition-2026-12-04.md | 16796 | [Open](https://github.com/enuminous/papers/blob/main/The-Signed-Memory-Identity-Equivalence-Cancellation-and-Cognition-2026-12-04.md) |
 | The-Theory-That-Was-Allowed-to-Fail-2026-11-09.md | 25718 | [Open](https://github.com/enuminous/papers/blob/main/The-Theory-That-Was-Allowed-to-Fail-2026-11-09.md) |
+| The-Third-Mind-Relational-Intelligence-Human-AI-Co-Adaptation-2026-12-14.md | 22732 | [Open](https://github.com/enuminous/papers/blob/main/The-Third-Mind-Relational-Intelligence-Human-AI-Co-Adaptation-2026-12-14.md) |
 | The-Universe-Has-Been-Formally-Diagnosed-A-Satirical-Zoo-Paper.md | 11788 | [Open](https://github.com/enuminous/papers/blob/main/The-Universe-Has-Been-Formally-Diagnosed-A-Satirical-Zoo-Paper.md) |
 | The-World-Will-Be-Tlon-2026-11-25.md | 2411 | [Open](https://github.com/enuminous/papers/blob/main/The-World-Will-Be-Tlon-2026-11-25.md) |
 | The_Record_Donald_J_Trump_Research_Draft.docx | 105656 | [Open](https://github.com/enuminous/papers/blob/main/The_Record_Donald_J_Trump_Research_Draft.docx) |
@@ -429,6 +443,7 @@
 | TriSphere-Blueprint-Equation-10-Corrected-2026-11-24.docx | 1737929 | [Open](https://github.com/enuminous/papers/blob/main/TriSphere-Blueprint-Equation-10-Corrected-2026-11-24.docx) |
 | TriSphere-Equation-10-Attracting-Return-Map-2026-11-25.md | 3290 | [Open](https://github.com/enuminous/papers/blob/main/TriSphere-Equation-10-Attracting-Return-Map-2026-11-25.md) |
 | TriSphere-INT-001-Stability-Is-Not-Computational-Memory-2026-11-26.md | 3703 | [Open](https://github.com/enuminous/papers/blob/main/TriSphere-INT-001-Stability-Is-Not-Computational-Memory-2026-11-26.md) |
+| TRISPHERE-Layer-Correspondence-2026-12-14.md | 30278 | [Open](https://github.com/enuminous/papers/blob/main/TRISPHERE-Layer-Correspondence-2026-12-14.md) |
 | TriSphere-MAG-001-Net-Zero-Directional-Order-and-EuSi-2026-11-26.md | 7783 | [Open](https://github.com/enuminous/papers/blob/main/TriSphere-MAG-001-Net-Zero-Directional-Order-and-EuSi-2026-11-26.md) |
 | TriSphere-MAG-002-Emergent-Directional-Order-and-the-Scalar-Breathing-Obstruction-2026-11-26.md | 8403 | [Open](https://github.com/enuminous/papers/blob/main/TriSphere-MAG-002-Emergent-Directional-Order-and-the-Scalar-Breathing-Obstruction-2026-11-26.md) |
 | TriSphere-Tokamak-Model-Comparison-2026-11-19.md | 2711 | [Open](https://github.com/enuminous/papers/blob/main/TriSphere-Tokamak-Model-Comparison-2026-11-19.md) |
@@ -460,4 +475,4 @@
 | YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md | 16407 | [Open](https://github.com/enuminous/papers/blob/main/YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md) |
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 
-**Document-like files listed:** 452
+**Document-like files listed:** 467

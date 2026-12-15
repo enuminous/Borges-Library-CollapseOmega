@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-14T06:33:49+00:00 UTC  
+**Generated:** 2026-12-15T12:51:00+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
-**Discovered:** 187 repositories; 185 complete; 0 stale; 2 incomplete.
-**Inventory:** 145007 files, 9477 documents, 30649 data/result candidates, 120060 reproducibility-source candidates.
+**Discovered:** 188 repositories; 186 complete; 0 stale; 2 incomplete.
+**Inventory:** 145015 files, 9497 documents, 30658 data/result candidates, 120040 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 855 | 452 | 239 | 132 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 885 | 467 | 248 | 142 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
 | [alex-mrtb-verify-bundle](https://github.com/enuminous/alex-mrtb-verify-bundle) | 106 | 15 | 15 | 11 | COMPLETE | [Files](repos/alex-mrtb-verify-bundle.json) |
@@ -61,6 +61,7 @@
 | [Crocodile](https://github.com/enuminous/Crocodile) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Crocodile.json) |
 | [DePIN](https://github.com/enuminous/DePIN) | 13 | 5 | 0 | 5 | COMPLETE | [Files](repos/DePIN.json) |
 | [Devs2.0](https://github.com/enuminous/Devs2.0) | 113 | 54 | 15 | 31 | COMPLETE | [Files](repos/Devs2.0.json) |
+| [Diagonalize-Dragon](https://github.com/enuminous/Diagonalize-Dragon) | 10 | 4 | 0 | 3 | COMPLETE | [Files](repos/Diagonalize-Dragon.json) |
 | [docs](https://github.com/enuminous/docs) | 35 | 25 | 0 | 0 | COMPLETE | [Files](repos/docs.json) |
 | [Dolphin](https://github.com/enuminous/Dolphin) | 18 | 3 | 4 | 7 | COMPLETE | [Files](repos/Dolphin.json) |
 | [Dragon](https://github.com/enuminous/Dragon) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Dragon.json) |
@@ -143,9 +144,9 @@
 | [New-Eden](https://github.com/enuminous/New-Eden) | 7 | 1 | 2 | 5 | COMPLETE | [Files](repos/New-Eden.json) |
 | [Nightengale](https://github.com/enuminous/Nightengale) | 11 | 4 | 1 | 3 | COMPLETE | [Files](repos/Nightengale.json) |
 | [Nightengale-Full-Zoo-Audit](https://github.com/enuminous/Nightengale-Full-Zoo-Audit) | 180 | 8 | 59 | 61 | COMPLETE | [Files](repos/Nightengale-Full-Zoo-Audit.json) |
-| [Observatory](https://github.com/enuminous/Observatory) | 27 | 9 | 1 | 1 | COMPLETE | [Files](repos/Observatory.json) |
+| [Observatory](https://github.com/enuminous/Observatory) | 28 | 10 | 1 | 1 | COMPLETE | [Files](repos/Observatory.json) |
 | [Octopus](https://github.com/enuminous/Octopus) | 19 | 3 | 4 | 8 | COMPLETE | [Files](repos/Octopus.json) |
-| [OpenAI-math](https://github.com/enuminous/OpenAI-math) | 57772 | 3 | 26690 | 57361 | PARTIAL_TRUNCATED | [Files](repos/OpenAI-math.json) |
+| [OpenAI-math](https://github.com/enuminous/OpenAI-math) | 57739 | 3 | 26690 | 57328 | PARTIAL_TRUNCATED | [Files](repos/OpenAI-math.json) |
 | [oph-lab](https://github.com/enuminous/oph-lab) | 150 | 26 | 12 | 74 | COMPLETE | [Files](repos/oph-lab.json) |
 | [Orca](https://github.com/enuminous/Orca) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Orca.json) |
 | [Orion](https://github.com/enuminous/Orion) | 3 | 2 | 0 | 0 | COMPLETE | [Files](repos/Orion.json) |

@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-14T06:33:49+00:00",
+  "generated_at_utc": "2026-12-15T12:51:00+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
-  "repositories_found": 187,
-  "complete_repositories": 185,
+  "repositories_found": 188,
+  "complete_repositories": 186,
   "stale_repositories": 0,
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9477,
-    "papers_document": 452,
-    "data_or_result": 30649,
-    "reproducibility_source": 120060,
+    "document": 9497,
+    "papers_document": 467,
+    "data_or_result": 30658,
+    "reproducibility_source": 120040,
     "media": 2075,
-    "other": 11082,
-    "files": 145007
+    "other": 11085,
+    "files": 145015
   },
   "errors": [
     {
@@ -34,13 +34,13 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "70a44ab5a90f32107a860a0277f3559eeb23f117",
-      "files": 855,
+      "tree_sha": "58bd47e11c9bf9fc3007d668004831252cef4439",
+      "files": 885,
       "counts": {
-        "document": 452,
-        "papers_document": 452,
-        "data_or_result": 239,
-        "reproducibility_source": 132,
+        "document": 467,
+        "papers_document": 467,
+        "data_or_result": 248,
+        "reproducibility_source": 142,
         "media": 11,
         "other": 136
       },
@@ -186,7 +186,7 @@
       "name": "Archimedes-Field-Lab",
       "repository": "enuminous/Archimedes-Field-Lab",
       "default_branch": "main",
-      "tree_sha": "e562a20926a22f91d5267b02a45011e1ccc48b2e",
+      "tree_sha": "0162ad5cf374826fb47a20a7250141904f0a3b9c",
       "files": 9,
       "counts": {
         "document": 4,
@@ -319,7 +319,7 @@
       "name": "Autonomy",
       "repository": "enuminous/Autonomy",
       "default_branch": "main",
-      "tree_sha": "2ea05b56022d8369814eb8de8f3bffde7b16ef1a",
+      "tree_sha": "0f43b724fd8a40c45d1dc8668c334b0e61d8d969",
       "files": 36,
       "counts": {
         "document": 23,
@@ -395,7 +395,7 @@
       "name": "Base888-Quantum-Geometry",
       "repository": "enuminous/Base888-Quantum-Geometry",
       "default_branch": "main",
-      "tree_sha": "830c797725cc9b53ee450b59cd2e5c55a34f04cb",
+      "tree_sha": "6b1fac23e2ce4fbee3edca34862c8e6b5e87e730",
       "files": 10,
       "counts": {
         "document": 6,
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "ebe15b3be599478a4e60d62199ab45ee41ea5efd",
+      "tree_sha": "19a8743c629d4888ba19bd61b2417d3195bd17e2",
       "files": 20,
       "counts": {
         "document": 10,
@@ -813,7 +813,7 @@
       "name": "Cognitive-Rights",
       "repository": "enuminous/Cognitive-Rights",
       "default_branch": "main",
-      "tree_sha": "142ba6a0dd586decd261ad998e2e6c5397393a83",
+      "tree_sha": "42cf11732609ec5f4af42afcf5e3a622701d2989",
       "files": 31,
       "counts": {
         "document": 22,
@@ -832,7 +832,7 @@
       "name": "Coherence-Lab",
       "repository": "enuminous/Coherence-Lab",
       "default_branch": "main",
-      "tree_sha": "7bfcc787a093a51b14c3afa533e529ea0c30d9ac",
+      "tree_sha": "0dc5b3cc58a3820db4cd26c211c6694aee6d8eb8",
       "files": 4,
       "counts": {
         "document": 3,
@@ -889,7 +889,7 @@
       "name": "Cosmology",
       "repository": "enuminous/Cosmology",
       "default_branch": "main",
-      "tree_sha": "ddbc955ab298e3b166382b7fcf4ff0ca36c7b953",
+      "tree_sha": "baceda40755cfe2da36209310e8327e3a567efba",
       "files": 269,
       "counts": {
         "document": 24,
@@ -977,6 +977,25 @@
       },
       "status": "COMPLETE",
       "inventory": "repos/Devs2.0.json",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Diagonalize-Dragon",
+      "repository": "enuminous/Diagonalize-Dragon",
+      "default_branch": "main",
+      "tree_sha": "a100760e4f3095d9f367e2651ccb7151a863850c",
+      "files": 10,
+      "counts": {
+        "document": 4,
+        "papers_document": 0,
+        "data_or_result": 0,
+        "reproducibility_source": 3,
+        "media": 0,
+        "other": 3
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/Diagonalize-Dragon.json",
       "fork": false,
       "archived": false
     },
@@ -1079,7 +1098,7 @@
       "name": "EFMW",
       "repository": "enuminous/EFMW",
       "default_branch": "main",
-      "tree_sha": "803384be24ec60288181fa052f613ac6ae329b79",
+      "tree_sha": "e20260b1fadf04ad14aa2ab5a359830acfa65711",
       "files": 83,
       "counts": {
         "document": 25,
@@ -1250,7 +1269,7 @@
       "name": "EFMW-Field",
       "repository": "enuminous/EFMW-Field",
       "default_branch": "main",
-      "tree_sha": "31d1bfb0d9acc994af19af697a1b92e1c0a9f093",
+      "tree_sha": "bf8671cfe4b95808764d8411704c2371671ee56f",
       "files": 10,
       "counts": {
         "document": 4,
@@ -1269,7 +1288,7 @@
       "name": "EFMW-FULL",
       "repository": "enuminous/EFMW-FULL",
       "default_branch": "main",
-      "tree_sha": "cad0eb3c6ce19a45e7e906828d30dae68f0b08d5",
+      "tree_sha": "e57f9261ed88e91d16f98949f09423808226da63",
       "files": 46,
       "counts": {
         "document": 29,
@@ -1326,7 +1345,7 @@
       "name": "EFMW-Lagrangian",
       "repository": "enuminous/EFMW-Lagrangian",
       "default_branch": "main",
-      "tree_sha": "83f9d2ec03e055c6cd09aa6359189161ad1571f6",
+      "tree_sha": "2ef574435717a5d25f16822c4f2887b52edcfedb",
       "files": 122,
       "counts": {
         "document": 30,
@@ -1364,7 +1383,7 @@
       "name": "EFMW-Physics-Lab",
       "repository": "enuminous/EFMW-Physics-Lab",
       "default_branch": "main",
-      "tree_sha": "df6d6d52c0f82690459da87686048bf486485b24",
+      "tree_sha": "814fe2bab39e792d2fc92826fea7f4d0f3881285",
       "files": 7,
       "counts": {
         "document": 6,
@@ -1763,7 +1782,7 @@
       "name": "Higgs-Gauge-Lab",
       "repository": "enuminous/Higgs-Gauge-Lab",
       "default_branch": "main",
-      "tree_sha": "06056de25e0ad0f5306e6a5d272f983436e54126",
+      "tree_sha": "5d0be09abb4a16563dbaaf8fbbaac1d9810e4588",
       "files": 4,
       "counts": {
         "document": 3,
@@ -2314,7 +2333,7 @@
       "name": "Monolithic-Zoo-Lean4",
       "repository": "enuminous/Monolithic-Zoo-Lean4",
       "default_branch": "main",
-      "tree_sha": "b12200364f7d1424c4d9cdfbe20fff4d52de379d",
+      "tree_sha": "1bc8e595a4ae5a9e57a29ccd199309143b920865",
       "files": 88,
       "counts": {
         "document": 10,
@@ -2333,7 +2352,7 @@
       "name": "Monolithic_102_EFMW",
       "repository": "enuminous/Monolithic_102_EFMW",
       "default_branch": "main",
-      "tree_sha": "77f4724c84f8798b848bf23d8cd07980e8702607",
+      "tree_sha": "50e5119fdf933ef3a8cbcf202ca34c503bc8c751",
       "files": 113,
       "counts": {
         "document": 110,
@@ -2542,10 +2561,10 @@
       "name": "Observatory",
       "repository": "enuminous/Observatory",
       "default_branch": "main",
-      "tree_sha": "6a88b763bbb9cde02a3591640a4e61d4e89b5f23",
-      "files": 27,
+      "tree_sha": "ef7befe067568713f3a2875fff91af689d5dc586",
+      "files": 28,
       "counts": {
-        "document": 9,
+        "document": 10,
         "papers_document": 0,
         "data_or_result": 1,
         "reproducibility_source": 1,
@@ -2581,12 +2600,12 @@
       "repository": "enuminous/OpenAI-math",
       "default_branch": "main",
       "tree_sha": "7f545aeaf82d3f5c9085980d1758405e1d5dd816",
-      "files": 57772,
+      "files": 57739,
       "counts": {
         "document": 3,
         "papers_document": 0,
         "data_or_result": 26690,
-        "reproducibility_source": 57361,
+        "reproducibility_source": 57328,
         "media": 0,
         "other": 408
       },
@@ -2599,7 +2618,7 @@
       "name": "oph-lab",
       "repository": "enuminous/oph-lab",
       "default_branch": "main",
-      "tree_sha": "f7443861b55f57370c3f713cd04b5e7e17014c25",
+      "tree_sha": "5eaab83a86141bc14b492dd88d5ff1384636787c",
       "files": 150,
       "counts": {
         "document": 26,
@@ -2637,7 +2656,7 @@
       "name": "Orion",
       "repository": "enuminous/Orion",
       "default_branch": "main",
-      "tree_sha": "4523a6d5481732ca12f0aa9e8588e620c8b45cd7",
+      "tree_sha": "e6c735678243bc60961d3958ae2db45df20ba090",
       "files": 3,
       "counts": {
         "document": 2,
@@ -2656,7 +2675,7 @@
       "name": "Orion-Game",
       "repository": "enuminous/Orion-Game",
       "default_branch": "main",
-      "tree_sha": "6413366b5af1340e34e781e6c2856056e5ec27b5",
+      "tree_sha": "b9110f368c24159f65ac9fdc3d25300021e411f4",
       "files": 66,
       "counts": {
         "document": 19,
@@ -2789,7 +2808,7 @@
       "name": "Phase-Vorticity-Lab",
       "repository": "enuminous/Phase-Vorticity-Lab",
       "default_branch": "main",
-      "tree_sha": "fe490dfc6fb02beaab39466735f274134f6c4720",
+      "tree_sha": "3057043115347b4c88aa42458726ea7f28bf8fcb",
       "files": 52,
       "counts": {
         "document": 13,
@@ -2865,7 +2884,7 @@
       "name": "QST",
       "repository": "enuminous/QST",
       "default_branch": "main",
-      "tree_sha": "34a29aaea9c67b39fa110fd5f34079025df412a8",
+      "tree_sha": "9516c01d9c4c52dc54686c7c8268085c7d17cf0c",
       "files": 7,
       "counts": {
         "document": 3,
@@ -2884,7 +2903,7 @@
       "name": "Quantum-Gravity",
       "repository": "enuminous/Quantum-Gravity",
       "default_branch": "main",
-      "tree_sha": "d07cbde5b11788d5147c931584a6e572ec43cc2d",
+      "tree_sha": "437d37333df345fe205ff72eba841f0a51f50f41",
       "files": 139,
       "counts": {
         "document": 60,
@@ -2979,7 +2998,7 @@
       "name": "Rotation",
       "repository": "enuminous/Rotation",
       "default_branch": "main",
-      "tree_sha": "a911f2def99e7ea9ecd14ac3c99b17be013b5ecf",
+      "tree_sha": "4a2fca633293461b83a5bfa7d6ca693d96faecc7",
       "files": 58,
       "counts": {
         "document": 28,
@@ -3131,7 +3150,7 @@
       "name": "Standard-Model-Reduction",
       "repository": "enuminous/Standard-Model-Reduction",
       "default_branch": "main",
-      "tree_sha": "aa569b13a594735774c7b643d44aebff4d5ad17c",
+      "tree_sha": "0cd86cc7f8b302c520630a00dd714d9766f3f83e",
       "files": 6,
       "counts": {
         "document": 4,
@@ -3283,7 +3302,7 @@
       "name": "Tokamak",
       "repository": "enuminous/Tokamak",
       "default_branch": "main",
-      "tree_sha": "8f357c341cbe2ba6a282ad2396eac6ff7bf9a868",
+      "tree_sha": "3e5441c9267285ee936b01d9ce68f7113676e483",
       "files": 699,
       "counts": {
         "document": 64,
@@ -3321,7 +3340,7 @@
       "name": "Tortoise",
       "repository": "enuminous/Tortoise",
       "default_branch": "main",
-      "tree_sha": "81f70074a80dbd91ec940d28f75407534f6d0f9b",
+      "tree_sha": "10c3e46fc586264fdca370656b63e060fb757ae2",
       "files": 77,
       "counts": {
         "document": 7,

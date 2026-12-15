@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "70a44ab5a90f32107a860a0277f3559eeb23f117",
+  "tree_sha": "58bd47e11c9bf9fc3007d668004831252cef4439",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -3061,6 +3061,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "ORION-A-World-Taking-Shape-Pre-Alpha-2026-12-14.md",
+      "blob_sha": "3daf31adbf6a345d2a57896893c2ab9936ecf1ca",
+      "size_bytes": 9132,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ORION-A-World-Taking-Shape-Pre-Alpha-2026-12-14.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "ORION-MMP-002-Representation-Recognition-and-Symmetry-2026-12-02.md",
       "blob_sha": "c6c4568a22ec4f307b575b8827501bdb70a404d4",
       "size_bytes": 17060,
@@ -3358,8 +3369,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "bd48a0d7c75061b6939ccb2fd796d23a41d72045",
-      "size_bytes": 90814,
+      "blob_sha": "6ece40f6d003acd0d8fa8133848c696059c54354",
+      "size_bytes": 94934,
       "kinds": [
         "document",
         "papers_document"
@@ -7344,6 +7355,281 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md",
+      "blob_sha": "ada630970e5780f4ed2ca974b1d476690cfeccca",
+      "size_bytes": 15006,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-002/ORION-LCL-002-RESULTS-2026-12-14.json",
+      "blob_sha": "744df55ed0736e27d1c94181f651ff37153e0270",
+      "size_bytes": 1960,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-002/ORION-LCL-002-RESULTS-2026-12-14.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-002/PROTOCOL.md",
+      "blob_sha": "df6d32c2581612b8a41b4832cfb087e38c45cf1b",
+      "size_bytes": 2293,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-002/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-002/run_orion_lcl002.py",
+      "blob_sha": "27de05b48bf60fcccff140b5f34f801418091753",
+      "size_bytes": 4445,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-002/run_orion_lcl002.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-002/test_orion_lcl002.py",
+      "blob_sha": "3af0abe1000b6636a9f0743833ce8a63446a8a4c",
+      "size_bytes": 4210,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-002/test_orion_lcl002.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-002/VALIDATION-AUDIT-2026-12-14.md",
+      "blob_sha": "d3f8cf8f259761d7188691adcb39708a99cdb21f",
+      "size_bytes": 5585,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-002/VALIDATION-AUDIT-2026-12-14.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-003/ORION-LCL-003-RESULTS-2026-12-14.json",
+      "blob_sha": "8d0d0ec62f75b5753e089a72ec12f5348202140e",
+      "size_bytes": 1592,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-003/ORION-LCL-003-RESULTS-2026-12-14.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-003/PROTOCOL.md",
+      "blob_sha": "9f26c7a5174cfe0295432df33e4f474f2913614e",
+      "size_bytes": 2660,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-003/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-003/run_orion_lcl003.py",
+      "blob_sha": "f044261b9cbde92c727d5d75b575cefaa5a86259",
+      "size_bytes": 5510,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-003/run_orion_lcl003.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-003/test_orion_lcl003.py",
+      "blob_sha": "c7004ff597c0b4a7aae256a36faf1492390a20e0",
+      "size_bytes": 1321,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-003/test_orion_lcl003.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-003/VALIDATION-REPORT.md",
+      "blob_sha": "5855d5eaac328ac0e46766e55ea527da0f5a6754",
+      "size_bytes": 2252,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-003/VALIDATION-REPORT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-004/ORION-LCL-004-RESULTS-2026-12-14.json",
+      "blob_sha": "7aa29b014ed66d37e7cb92df6125e26d768fba44",
+      "size_bytes": 1378,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-004/ORION-LCL-004-RESULTS-2026-12-14.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-004/PROTOCOL.md",
+      "blob_sha": "a3764f311e83fdd4270a53180d28c35677f4b0dd",
+      "size_bytes": 1966,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-004/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-004/run_orion_lcl004.py",
+      "blob_sha": "91beb4a559c9e820ec824ea3f429b1277a04e4da",
+      "size_bytes": 5783,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-004/run_orion_lcl004.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-004/test_orion_lcl004.py",
+      "blob_sha": "0e16512959b9e027fd875833a50b8a34f69a407c",
+      "size_bytes": 1504,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-004/test_orion_lcl004.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-004/VALIDATION-REPORT.md",
+      "blob_sha": "46a25a3f0d6c4a1b4353c39ac761b5bfaf0f1418",
+      "size_bytes": 1162,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-004/VALIDATION-REPORT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-005/ORION-LCL-005-RESULTS-2026-12-14.json",
+      "blob_sha": "ed4835f3f59039f32f73d4450bee668d7198e467",
+      "size_bytes": 1468,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-005/ORION-LCL-005-RESULTS-2026-12-14.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-005/PROTOCOL.md",
+      "blob_sha": "c55cd17b7105545701b1e0e23465b9dfa81e94f6",
+      "size_bytes": 1527,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-005/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-005/run_orion_lcl005.py",
+      "blob_sha": "eded4d349cad36a4b99588edfb25dcc35108d093",
+      "size_bytes": 4866,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-005/run_orion_lcl005.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-005/test_orion_lcl005.py",
+      "blob_sha": "3faa4c23c84f18f8d63b63f030a5acb0d8ecd91e",
+      "size_bytes": 1202,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-005/test_orion_lcl005.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-005/VALIDATION-REPORT.md",
+      "blob_sha": "afa4904adc68acc5a647d3cf953c70d4d4a75712",
+      "size_bytes": 952,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-005/VALIDATION-REPORT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-cross-disciplinary-2026-12-14/ORION-LCL-LEADS-RESULTS.json",
+      "blob_sha": "a20b978b9d25cea3fca66ead7d818161b0be89be",
+      "size_bytes": 2220,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-cross-disciplinary-2026-12-14/ORION-LCL-LEADS-RESULTS.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-cross-disciplinary-2026-12-14/PROTOCOL.md",
+      "blob_sha": "158c3d2163f86d220ee927c93667897590e879bf",
+      "size_bytes": 10911,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-cross-disciplinary-2026-12-14/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-cross-disciplinary-2026-12-14/README.md",
+      "blob_sha": "66b4f84a62b288c0336c1e3accaa5c066c463bdd",
+      "size_bytes": 696,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-cross-disciplinary-2026-12-14/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-cross-disciplinary-2026-12-14/run_leads.py",
+      "blob_sha": "8e7c289821d79116c6968ce309bc30abbf41271b",
+      "size_bytes": 6421,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-cross-disciplinary-2026-12-14/run_leads.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-lcl-cross-disciplinary-2026-12-14/tests/test_run_leads.py",
+      "blob_sha": "f05e7378c9b0fb23d255e2e76a9ee0d4cdc4e5b4",
+      "size_bytes": 1052,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-cross-disciplinary-2026-12-14/tests/test_run_leads.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "research/physlib-maxwell-zoo-2026-11-16/AMENDMENTS.md",
       "blob_sha": "0d9568f262ac0a1fcaa510cdd050005cf3fca6c9",
       "size_bytes": 2565,
@@ -8515,6 +8801,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "The-Record-Outlives-the-Carrier-Distributed-Memory-ORION-2026-12-14.md",
+      "blob_sha": "e6a57449030eb54c27a19e8b292ccc342d11db89",
+      "size_bytes": 18989,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/The-Record-Outlives-the-Carrier-Distributed-Memory-ORION-2026-12-14.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "The-Rug-That-Started-Dude-Physics-2026-11-07.md",
       "blob_sha": "92083331f594e511314ce2558cb1a1c230dfd632",
       "size_bytes": 8895,
@@ -8556,6 +8853,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/The-Theory-That-Was-Allowed-to-Fail-2026-11-09.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "The-Third-Mind-Relational-Intelligence-Human-AI-Co-Adaptation-2026-12-14.md",
+      "blob_sha": "fdc49b7ea6461d05722381ffac8608b2bcb8624d",
+      "size_bytes": 22732,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/The-Third-Mind-Relational-Intelligence-Human-AI-Co-Adaptation-2026-12-14.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -8733,6 +9041,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/TriSphere-INT-001-Stability-Is-Not-Computational-Memory-2026-11-26.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "TRISPHERE-Layer-Correspondence-2026-12-14.md",
+      "blob_sha": "c98cf9848a78edaf1daf5b30d5a310181515ed24",
+      "size_bytes": 30278,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/TRISPHERE-Layer-Correspondence-2026-12-14.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

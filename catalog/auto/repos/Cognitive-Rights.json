@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Cognitive-Rights",
   "default_branch": "main",
-  "tree_sha": "142ba6a0dd586decd261ad998e2e6c5397393a83",
+  "tree_sha": "42cf11732609ec5f4af42afcf5e3a622701d2989",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -279,8 +279,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "7c9e42fbd4c0a44a1d57c1d2341b8b7974bbba41",
-      "size_bytes": 4262,
+      "blob_sha": "65a7dca0bc687e6f73b7435984db1b8df46d1bd4",
+      "size_bytes": 4437,
       "kinds": [
         "document"
       ],

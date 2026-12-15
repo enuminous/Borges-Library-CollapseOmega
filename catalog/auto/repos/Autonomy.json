@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Autonomy",
   "default_branch": "main",
-  "tree_sha": "2ea05b56022d8369814eb8de8f3bffde7b16ef1a",
+  "tree_sha": "0f43b724fd8a40c45d1dc8668c334b0e61d8d969",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -240,8 +240,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "ac8ddc0a0416804885dbc4b1864f9bec48cc341d",
-      "size_bytes": 6167,
+      "blob_sha": "cf1ff5afc34a564ee98b0224fbca86337f0b092f",
+      "size_bytes": 6342,
       "kinds": [
         "document"
       ],

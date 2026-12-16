@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-15T12:51:00+00:00",
+  "generated_at_utc": "2026-12-16T07:43:42+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
@@ -11,13 +11,13 @@
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9497,
-    "papers_document": 467,
-    "data_or_result": 30658,
-    "reproducibility_source": 120040,
+    "document": 9506,
+    "papers_document": 473,
+    "data_or_result": 30660,
+    "reproducibility_source": 120042,
     "media": 2075,
-    "other": 11085,
-    "files": 145015
+    "other": 11086,
+    "files": 145027
   },
   "errors": [
     {
@@ -34,12 +34,12 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "58bd47e11c9bf9fc3007d668004831252cef4439",
-      "files": 885,
+      "tree_sha": "3fc1130220d0051ba4c688023ceb97b80755dba1",
+      "files": 891,
       "counts": {
-        "document": 467,
-        "papers_document": 467,
-        "data_or_result": 248,
+        "document": 473,
+        "papers_document": 473,
+        "data_or_result": 249,
         "reproducibility_source": 142,
         "media": 11,
         "other": 136
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "19a8743c629d4888ba19bd61b2417d3195bd17e2",
+      "tree_sha": "ddc9e4260890e688bf1ae012a07981b594289a80",
       "files": 20,
       "counts": {
         "document": 10,
@@ -2998,15 +2998,15 @@
       "name": "Rotation",
       "repository": "enuminous/Rotation",
       "default_branch": "main",
-      "tree_sha": "4a2fca633293461b83a5bfa7d6ca693d96faecc7",
-      "files": 58,
+      "tree_sha": "85d597a66db467eb7f080eeb750bc4212e099f50",
+      "files": 64,
       "counts": {
-        "document": 28,
+        "document": 31,
         "papers_document": 0,
-        "data_or_result": 14,
-        "reproducibility_source": 17,
+        "data_or_result": 15,
+        "reproducibility_source": 19,
         "media": 0,
-        "other": 8
+        "other": 9
       },
       "status": "COMPLETE",
       "inventory": "repos/Rotation.json",

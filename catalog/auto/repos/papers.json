@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "58bd47e11c9bf9fc3007d668004831252cef4439",
+  "tree_sha": "3fc1130220d0051ba4c688023ceb97b80755dba1",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -3369,8 +3369,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "6ece40f6d003acd0d8fa8133848c696059c54354",
-      "size_bytes": 94934,
+      "blob_sha": "325bc9dad5b9559a4929f653cddfcdc68b10b4d6",
+      "size_bytes": 98452,
       "kinds": [
         "document",
         "papers_document"
@@ -7839,6 +7839,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "research/post-cryptography/AFTER-SECRECY-INTELLIGENCE-POWER-ACCOUNTABILITY-2026-12-15.md",
+      "blob_sha": "9c3dc505af381ef3c9738aacf3a4e9c64f815d82",
+      "size_bytes": 17839,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/post-cryptography/AFTER-SECRECY-INTELLIGENCE-POWER-ACCOUNTABILITY-2026-12-15.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "research/rh-reconstruction-zoo-2026-11-24/RH-Reconstruction-Zoo-Evidence.zip",
       "blob_sha": "4bf56236fa30ac03a955183721e48ae907c3dfad",
       "size_bytes": 299313,
@@ -8089,6 +8100,29 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/research/sync-71113/verify.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_B-TIER-REVISION-2-2026-12-15.md",
+      "blob_sha": "2f0d40de404d618a82da1d2b7418970cf867472f",
+      "size_bytes": 55200,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_B-TIER-REVISION-2-2026-12-15.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_ZOO_AUDIT_2026-12-15.md",
+      "blob_sha": "563d3d7eb2e2782a74fc4764de117d19c1133d41",
+      "size_bytes": 18429,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_ZOO_AUDIT_2026-12-15.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -8470,6 +8504,39 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/research/unity-001/source-screen/screen.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/unity-001/UNITY-001-GLOBAL-EXISTENCE-STABILITY-OBSERVABILITY-PROGRAMME-2026-12-15.md",
+      "blob_sha": "669ee6edb3c90f2b46cc49f14678f448fa8a4a67",
+      "size_bytes": 25731,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/unity-001/UNITY-001-GLOBAL-EXISTENCE-STABILITY-OBSERVABILITY-PROGRAMME-2026-12-15.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/unity-001/UNITY-ORION-FIELD-STRUCTURAL-BRIDGE-2026-12-15.md",
+      "blob_sha": "b3a7f97c1b18d5f23f43b286ecc6936e1a780c04",
+      "size_bytes": 17534,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/unity-001/UNITY-ORION-FIELD-STRUCTURAL-BRIDGE-2026-12-15.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/unity-001/WX01-EXPLORATORY-NUMERICAL-RUN-2026-12-15.md",
+      "blob_sha": "7a4566196bf0a0c3b8416cb1ea19ff84c7fcc0f8",
+      "size_bytes": 5035,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/unity-001/WX01-EXPLORATORY-NUMERICAL-RUN-2026-12-15.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

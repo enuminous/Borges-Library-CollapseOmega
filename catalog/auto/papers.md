@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-15T12:51:00+00:00
+**Snapshot:** 2026-12-16T07:43:42+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -207,7 +207,7 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 94934 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 98452 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | research/c1-grav-001/AUDIT.md | 5706 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/AUDIT.md) |
 | research/c1-grav-001/DERIVATIONS.md | 9084 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/DERIVATIONS.md) |
@@ -374,6 +374,7 @@
 | research/physlib-maxwell-zoo-2026-11-16/Physlib_Full_Zoo_Audit_2026-11-16.md | 14615 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/Physlib_Full_Zoo_Audit_2026-11-16.md) |
 | research/physlib-maxwell-zoo-2026-11-16/PUBLICATION_NOTICE.md | 1291 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/PUBLICATION_NOTICE.md) |
 | research/physlib-maxwell-zoo-2026-11-16/README.md | 2866 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/README.md) |
+| research/post-cryptography/AFTER-SECRECY-INTELLIGENCE-POWER-ACCOUNTABILITY-2026-12-15.md | 17839 | [Open](https://github.com/enuminous/papers/blob/main/research/post-cryptography/AFTER-SECRECY-INTELLIGENCE-POWER-ACCOUNTABILITY-2026-12-15.md) |
 | research/rotation-convergence-001/COSMOLOGY-PROTOCOL.md | 2709 | [Open](https://github.com/enuminous/papers/blob/main/research/rotation-convergence-001/COSMOLOGY-PROTOCOL.md) |
 | research/rotation-convergence-001/EXECUTION-REPORT-2026-10-21.md | 4285 | [Open](https://github.com/enuminous/papers/blob/main/research/rotation-convergence-001/EXECUTION-REPORT-2026-10-21.md) |
 | research/rotation-convergence-001/README.md | 4188 | [Open](https://github.com/enuminous/papers/blob/main/research/rotation-convergence-001/README.md) |
@@ -383,6 +384,8 @@
 | research/rsi-abstention-trap/PROPOSED-GATE.md | 7621 | [Open](https://github.com/enuminous/papers/blob/main/research/rsi-abstention-trap/PROPOSED-GATE.md) |
 | research/rsi-abstention-trap/README.md | 2459 | [Open](https://github.com/enuminous/papers/blob/main/research/rsi-abstention-trap/README.md) |
 | research/sync-71113/README.md | 4452 | [Open](https://github.com/enuminous/papers/blob/main/research/sync-71113/README.md) |
+| research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_B-TIER-REVISION-2-2026-12-15.md | 55200 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_B-TIER-REVISION-2-2026-12-15.md) |
+| research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_ZOO_AUDIT_2026-12-15.md | 18429 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_ZOO_AUDIT_2026-12-15.md) |
 | research/unity-001/phase-1/conventions.md | 2903 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/phase-1/conventions.md) |
 | research/unity-001/phase-1/PHASE1_REPORT.md | 9126 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/phase-1/PHASE1_REPORT.md) |
 | research/unity-001/phase-1/provenance-ledger.md | 5001 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/phase-1/provenance-ledger.md) |
@@ -397,6 +400,9 @@
 | research/unity-001/phase-5/PREDICTION_001.md | 2664 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/phase-5/PREDICTION_001.md) |
 | research/unity-001/phase-5/README.md | 1534 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/phase-5/README.md) |
 | research/unity-001/source-screen/README.md | 6234 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/source-screen/README.md) |
+| research/unity-001/UNITY-001-GLOBAL-EXISTENCE-STABILITY-OBSERVABILITY-PROGRAMME-2026-12-15.md | 25731 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/UNITY-001-GLOBAL-EXISTENCE-STABILITY-OBSERVABILITY-PROGRAMME-2026-12-15.md) |
+| research/unity-001/UNITY-ORION-FIELD-STRUCTURAL-BRIDGE-2026-12-15.md | 17534 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/UNITY-ORION-FIELD-STRUCTURAL-BRIDGE-2026-12-15.md) |
+| research/unity-001/WX01-EXPLORATORY-NUMERICAL-RUN-2026-12-15.md | 5035 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/WX01-EXPLORATORY-NUMERICAL-RUN-2026-12-15.md) |
 | research/voynich-001/VOYNICH-002-IDENTIFIABILITY.md | 9179 | [Open](https://github.com/enuminous/papers/blob/main/research/voynich-001/VOYNICH-002-IDENTIFIABILITY.md) |
 | RH-Reconstruction-Zoo-Audit-2026-11-24.md | 19603 | [Open](https://github.com/enuminous/papers/blob/main/RH-Reconstruction-Zoo-Audit-2026-11-24.md) |
 | RH-Reconstruction-Zoo-Audit-2026-11-24.pdf | 223132 | [Open](https://github.com/enuminous/papers/blob/main/RH-Reconstruction-Zoo-Audit-2026-11-24.pdf) |
@@ -475,4 +481,4 @@
 | YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md | 16407 | [Open](https://github.com/enuminous/papers/blob/main/YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md) |
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 
-**Document-like files listed:** 467
+**Document-like files listed:** 473

@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-16T07:43:42+00:00
+**Snapshot:** 2026-12-16T23:08:38+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -182,6 +182,7 @@
 | NASA_Anomalous_Incident_Continuity_Report.docx | 63199 | [Open](https://github.com/enuminous/papers/blob/main/NASA_Anomalous_Incident_Continuity_Report.docx) |
 | NEURAL-EMERGENT-COMMUNICATION-AND-LATENT-STATE-ASSURANCE-2026-12-09.md | 30287 | [Open](https://github.com/enuminous/papers/blob/main/NEURAL-EMERGENT-COMMUNICATION-AND-LATENT-STATE-ASSURANCE-2026-12-09.md) |
 | NEUTRON-NEURON-BRIDGE-STRUCTURAL-GATEKEEPERS-AND-TESTABLE-ANALOGIES-2026-12-12.md | 17538 | [Open](https://github.com/enuminous/papers/blob/main/NEUTRON-NEURON-BRIDGE-STRUCTURAL-GATEKEEPERS-AND-TESTABLE-ANALOGIES-2026-12-12.md) |
+| NEWKIN-EPI-001-Epistemic-Verification-and-Cross-System-Convergence-2026-12-16.md | 28191 | [Open](https://github.com/enuminous/papers/blob/main/NEWKIN-EPI-001-Epistemic-Verification-and-Cross-System-Convergence-2026-12-16.md) |
 | Next-Paper-EFMW-Boardy-Ablation.md | 6251 | [Open](https://github.com/enuminous/papers/blob/main/Next-Paper-EFMW-Boardy-Ablation.md) |
 | NN-003-Computational-Pilot-Synthetic-Calibration-2026-12-12.md | 3419 | [Open](https://github.com/enuminous/papers/blob/main/NN-003-Computational-Pilot-Synthetic-Calibration-2026-12-12.md) |
 | NN-003-Neutron-Neuron-Bridge-Cross-Scale-Resilience-2026-12-12.md | 26090 | [Open](https://github.com/enuminous/papers/blob/main/NN-003-Neutron-Neuron-Bridge-Cross-Scale-Resilience-2026-12-12.md) |
@@ -207,7 +208,7 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 98452 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 99823 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | research/c1-grav-001/AUDIT.md | 5706 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/AUDIT.md) |
 | research/c1-grav-001/DERIVATIONS.md | 9084 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/DERIVATIONS.md) |
@@ -357,6 +358,10 @@
 | research/neuralese-assurance/PROTOCOL.md | 3903 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/PROTOCOL.md) |
 | research/neuralese-assurance/README.md | 5369 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/README.md) |
 | research/neuralese-assurance/requirements.txt | 23 | [Open](https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/requirements.txt) |
+| research/newkin-epi-001/PILOT-REPORT.md | 1999 | [Open](https://github.com/enuminous/papers/blob/main/research/newkin-epi-001/PILOT-REPORT.md) |
+| research/newkin-epi-001/PROTOCOL.md | 1981 | [Open](https://github.com/enuminous/papers/blob/main/research/newkin-epi-001/PROTOCOL.md) |
+| research/newkin-epi-001/README.md | 1669 | [Open](https://github.com/enuminous/papers/blob/main/research/newkin-epi-001/README.md) |
+| research/newkin-epi-001/SCHEMA.md | 997 | [Open](https://github.com/enuminous/papers/blob/main/research/newkin-epi-001/SCHEMA.md) |
 | research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md | 15006 | [Open](https://github.com/enuminous/papers/blob/main/research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md) |
 | research/orion-lcl-002/PROTOCOL.md | 2293 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-002/PROTOCOL.md) |
 | research/orion-lcl-002/VALIDATION-AUDIT-2026-12-14.md | 5585 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-002/VALIDATION-AUDIT-2026-12-14.md) |
@@ -481,4 +486,4 @@
 | YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md | 16407 | [Open](https://github.com/enuminous/papers/blob/main/YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md) |
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 
-**Document-like files listed:** 473
+**Document-like files listed:** 478

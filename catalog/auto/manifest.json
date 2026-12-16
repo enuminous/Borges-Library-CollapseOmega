@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-16T07:43:42+00:00",
+  "generated_at_utc": "2026-12-16T23:08:38+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
@@ -11,13 +11,13 @@
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9506,
-    "papers_document": 473,
-    "data_or_result": 30660,
-    "reproducibility_source": 120042,
+    "document": 9511,
+    "papers_document": 478,
+    "data_or_result": 30665,
+    "reproducibility_source": 120044,
     "media": 2075,
-    "other": 11086,
-    "files": 145027
+    "other": 11087,
+    "files": 145036
   },
   "errors": [
     {
@@ -34,15 +34,15 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "3fc1130220d0051ba4c688023ceb97b80755dba1",
-      "files": 891,
+      "tree_sha": "50d26ebbbc71fe0593755970639810327be277ff",
+      "files": 900,
       "counts": {
-        "document": 473,
-        "papers_document": 473,
-        "data_or_result": 249,
-        "reproducibility_source": 142,
+        "document": 478,
+        "papers_document": 478,
+        "data_or_result": 254,
+        "reproducibility_source": 144,
         "media": 11,
-        "other": 136
+        "other": 137
       },
       "status": "COMPLETE",
       "inventory": "repos/papers.json",
@@ -528,7 +528,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "ddc9e4260890e688bf1ae012a07981b594289a80",
+      "tree_sha": "c22f9253e54ad427b55040fa0661fb15c60df927",
       "files": 20,
       "counts": {
         "document": 10,

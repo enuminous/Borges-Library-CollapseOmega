@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "3fc1130220d0051ba4c688023ceb97b80755dba1",
+  "tree_sha": "50d26ebbbc71fe0593755970639810327be277ff",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -134,6 +134,16 @@
         "other"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/neuralese-assurance.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/newkin-epi-001.yml",
+      "blob_sha": "9d0ee38108993667b267b7534ee5b73cb46b6c1f",
+      "size_bytes": 663,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/.github/workflows/newkin-epi-001.yml",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2938,6 +2948,18 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "NEWKIN-EPI-001-Epistemic-Verification-and-Cross-System-Convergence-2026-12-16.md",
+      "blob_sha": "9e1198b729445177450dd2ae95d1225ced217ac4",
+      "size_bytes": 28191,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/NEWKIN-EPI-001-Epistemic-Verification-and-Cross-System-Convergence-2026-12-16.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "Next-Paper-EFMW-Boardy-Ablation.md",
       "blob_sha": "6f6c27d9e9a7fbe59a098eb8080bc2a625f2baaf",
       "size_bytes": 6251,
@@ -3369,8 +3391,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "325bc9dad5b9559a4929f653cddfcdc68b10b4d6",
-      "size_bytes": 98452,
+      "blob_sha": "6bab799b99cccbe33f50840232f77f906e82c079",
+      "size_bytes": 99823,
       "kinds": [
         "document",
         "papers_document"
@@ -7352,6 +7374,83 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/research/neuralese-assurance/test_neural005.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/newkin-epi-001/PILOT-REPORT.md",
+      "blob_sha": "5812f4baa37205990037fd98c0d2ded7474c8d15",
+      "size_bytes": 1999,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/newkin-epi-001/PILOT-REPORT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/newkin-epi-001/PROTOCOL.md",
+      "blob_sha": "ebcae5c237af255fc1262ee72c19e4e8241ba814",
+      "size_bytes": 1981,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/newkin-epi-001/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/newkin-epi-001/README.md",
+      "blob_sha": "d8693e079a8f0ad0c1ec83e910d3fa238fb718b3",
+      "size_bytes": 1669,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/newkin-epi-001/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/newkin-epi-001/sample_ledger.json",
+      "blob_sha": "9493565449d0ac6ddd0c04f7c24c9605b7780f66",
+      "size_bytes": 2613,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/newkin-epi-001/sample_ledger.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/newkin-epi-001/SCHEMA.md",
+      "blob_sha": "e0a4e27d2f02a5f7e8bb872a9a831d9e9c99679d",
+      "size_bytes": 997,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/newkin-epi-001/SCHEMA.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/newkin-epi-001/tests/test_validate_ledger.py",
+      "blob_sha": "3b02afd688eed7a0d6ce6a82ed8e89a6ce04df31",
+      "size_bytes": 2456,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/newkin-epi-001/tests/test_validate_ledger.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/newkin-epi-001/validate_ledger.py",
+      "blob_sha": "bfb748acebb985508e9f62f11269c46c88a7b0e6",
+      "size_bytes": 4941,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/newkin-epi-001/validate_ledger.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

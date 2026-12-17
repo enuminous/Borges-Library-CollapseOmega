@@ -1,0 +1,231 @@
+{
+  "repository": "enuminous/CH-Lucien",
+  "default_branch": "main",
+  "tree_sha": "fd729d3c41efec23319e9f5fb57f26af1912ada0",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": "AUDIT.md",
+      "blob_sha": "237b8ae99530d1ec512882b71bca248f90c4e4a1",
+      "size_bytes": 20977,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/AUDIT.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "evidence/Circulation_Haarness_Lean_Complet.pdf",
+      "blob_sha": "1e27e4f01f747b0d440a1dd4ebe44ed27222e14a",
+      "size_bytes": 6549,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/evidence/Circulation_Haarness_Lean_Complet.pdf",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "evidence/Circulation_Haarness_Lean_Complet.txt",
+      "blob_sha": "61c59366f06fa8b3fa2f3edc9ee173e89b4fddec",
+      "size_bytes": 5260,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/evidence/Circulation_Haarness_Lean_Complet.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "evidence/Circulation_Haarness_Model.pdf",
+      "blob_sha": "6b4104ed1634bad77e2f5b2fd439f74aa3bba151",
+      "size_bytes": 7452,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/evidence/Circulation_Haarness_Model.pdf",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "evidence/Circulation_Haarness_Model.txt",
+      "blob_sha": "7b77bac4b603eba81fec7663b199fa634be80f06",
+      "size_bytes": 4292,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/evidence/Circulation_Haarness_Model.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "evidence/Dragon_Math_Code_Lean_Complet.pdf",
+      "blob_sha": "81754253d8178a6a976e5c7ae65fb7a3e162eb88",
+      "size_bytes": 8905,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/evidence/Dragon_Math_Code_Lean_Complet.pdf",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "evidence/Dragon_Math_Code_Lean_Complet.txt",
+      "blob_sha": "3879d7da0cfca71f6db580613ef637ee57f5fcdd",
+      "size_bytes": 10837,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/evidence/Dragon_Math_Code_Lean_Complet.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "evidence/Les_theoremes_0_gate_de_lavictoire.pdf",
+      "blob_sha": "eb8e421419dc4424e1f5ed2d0a6f667bd90e6a59",
+      "size_bytes": 4944,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/evidence/Les_theoremes_0_gate_de_lavictoire.pdf",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "evidence/Les_theoremes_0_gate_de_lavictoire.txt",
+      "blob_sha": "9e6e03127b4a61f24637eafb2022033b3c577973",
+      "size_bytes": 2731,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/evidence/Les_theoremes_0_gate_de_lavictoire.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "evidence/NUMERICAL_SPOT_CHECK.md",
+      "blob_sha": "538c810f87544f21358774ef9c4bb1bd6d87f229",
+      "size_bytes": 553,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/evidence/NUMERICAL_SPOT_CHECK.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "evidence/readme.md",
+      "blob_sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size_bytes": 1,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/evidence/readme.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "FINDINGS.csv",
+      "blob_sha": "f492ad75771d18ef69822496965a7957db2d8e4f",
+      "size_bytes": 2260,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/FINDINGS.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "c27002177cb3e0ce0891be8141244a71cd7d31b2",
+      "size_bytes": 13741,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "LICENSE-NOTICE.txt",
+      "blob_sha": "81c2c5bc3ab426f8326318be868f534a8fb7d2e8",
+      "size_bytes": 428,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/LICENSE-NOTICE.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "983b6e421aeb903aeaeb5a98fdf5f06f99ca80bb",
+      "size_bytes": 2201,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "review/readme.md",
+      "blob_sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size_bytes": 1,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/review/readme.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "review/REPRODUCIBILITY.md",
+      "blob_sha": "b5326d3b384621e17b71d9e6e794ce2a7c4c7753",
+      "size_bytes": 2444,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/review/REPRODUCIBILITY.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "blob_sha": "0fe0bbcfca30899f899e257fc3d5da506eff9210",
+      "size_bytes": 1606,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/SHA256SUMS.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "src/CirculationHaarness_reconstructed.lean",
+      "blob_sha": "b7a32102e65a359b7672b58235bb814204996dfa",
+      "size_bytes": 3500,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/src/CirculationHaarness_reconstructed.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "src/DragonMath_GPrime_reconstructed.lean",
+      "blob_sha": "ee2e9c152c19ecefe9d469d9bedd6bf13bebb5b1",
+      "size_bytes": 7146,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/src/DragonMath_GPrime_reconstructed.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "src/readme.md",
+      "blob_sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size_bytes": 1,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/CH-Lucien/blob/main/src/readme.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

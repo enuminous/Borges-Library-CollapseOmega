@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "50d26ebbbc71fe0593755970639810327be277ff",
+  "tree_sha": "894de1e10e191e4c9f10b212ba90dd3cbb454126",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -2837,6 +2837,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "MONOLITHIC-POSITION-PAPER-RECURSIVE-SELF-IMPROVEMENT-FUTURE-ASI-2026-12-17.md",
+      "blob_sha": "80bebbdc29ee3059550fe2b85eae72735ce29a26",
+      "size_bytes": 21626,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/MONOLITHIC-POSITION-PAPER-RECURSIVE-SELF-IMPROVEMENT-FUTURE-ASI-2026-12-17.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "Monolithic-Puts-Its-Research-to-the-Test-2026-10-29.md",
       "blob_sha": "4a9193462da63bec2a39f65a61d05622056a25ba",
       "size_bytes": 23143,
@@ -3391,8 +3402,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "6bab799b99cccbe33f50840232f77f906e82c079",
-      "size_bytes": 99823,
+      "blob_sha": "697979ddde2cab279fef4f0503d8f66dae7cb8ab",
+      "size_bytes": 100444,
       "kinds": [
         "document",
         "papers_document"

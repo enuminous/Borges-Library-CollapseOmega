@@ -1,0 +1,135 @@
+{
+  "repository": "enuminous/ASI",
+  "default_branch": "main",
+  "tree_sha": "f81388ed1a8f44f781bc870cbe578f03b2698370",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": "ARCHITECTURE.md",
+      "blob_sha": "e7cca492342639069092a5eea28dd15eff7559dd",
+      "size_bytes": 5235,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/ASI/blob/main/ARCHITECTURE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "CHARTER.md",
+      "blob_sha": "01f1dc51554689244f03296f7d62deb051dd860a",
+      "size_bytes": 5425,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/ASI/blob/main/CHARTER.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/ASI-ETHICS-001/DECISION-RECORD.md",
+      "blob_sha": "e816d267d1c31a8017965ce9ccbaa4d223a8efc7",
+      "size_bytes": 1628,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/ASI/blob/main/experiments/ASI-ETHICS-001/DECISION-RECORD.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/ASI-ETHICS-001/PROTOCOL.md",
+      "blob_sha": "49cd782865c26545289dec28db2c2d8b2b369295",
+      "size_bytes": 9363,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/ASI/blob/main/experiments/ASI-ETHICS-001/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/README.md",
+      "blob_sha": "fd00f6211aa2e2f1e42ed1bc9441f31d05b5fd6d",
+      "size_bytes": 3814,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/ASI/blob/main/experiments/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/RSI-EVAL-002/DECISION-RECORD.md",
+      "blob_sha": "16d25515c33d8cbcd64656ae6bd3e4b96a1cb597",
+      "size_bytes": 2100,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/ASI/blob/main/experiments/RSI-EVAL-002/DECISION-RECORD.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/RSI-EVAL-002/PROTOCOL.md",
+      "blob_sha": "e4ae9a389fba221fc236b14d30b0571906e2ecb8",
+      "size_bytes": 11242,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/ASI/blob/main/experiments/RSI-EVAL-002/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "11ccab5c37008f4f1f20f497d258ca3fed7670d5",
+      "size_bytes": 7335,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/ASI/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "RESEARCH_STANDARDS.md",
+      "blob_sha": "e654fd50740a393a1eae29d0798c64fa176dc45d",
+      "size_bytes": 3337,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/ASI/blob/main/RESEARCH_STANDARDS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ROADMAP.md",
+      "blob_sha": "db0dc32ad512420e43281551b9e9999e93fe8494",
+      "size_bytes": 3582,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/ASI/blob/main/ROADMAP.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SAFETY_CASE.md",
+      "blob_sha": "5823c0cf54f7e0da9544c244169762aed7394b8e",
+      "size_bytes": 3819,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/ASI/blob/main/SAFETY_CASE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "WORKSTREAMS.md",
+      "blob_sha": "a7d34247dd086288b64c931997ee5190c16cf7c8",
+      "size_bytes": 4002,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/ASI/blob/main/WORKSTREAMS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

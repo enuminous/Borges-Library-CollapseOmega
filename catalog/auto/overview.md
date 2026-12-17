@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-16T23:08:38+00:00 UTC  
+**Generated:** 2026-12-17T20:39:18+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
-**Discovered:** 188 repositories; 186 complete; 0 stale; 2 incomplete.
-**Inventory:** 145036 files, 9511 documents, 30665 data/result candidates, 120044 reproducibility-source candidates.
+**Discovered:** 190 repositories; 188 complete; 0 stale; 2 incomplete.
+**Inventory:** 145072 files, 9543 documents, 30684 data/result candidates, 120046 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 900 | 478 | 254 | 144 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 901 | 479 | 254 | 144 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
 | [alex-mrtb-verify-bundle](https://github.com/enuminous/alex-mrtb-verify-bundle) | 106 | 15 | 15 | 11 | COMPLETE | [Files](repos/alex-mrtb-verify-bundle.json) |
@@ -26,6 +26,7 @@
 | [Aristotle-eNuminous](https://github.com/enuminous/Aristotle-eNuminous) | 11 | 6 | 0 | 1 | COMPLETE | [Files](repos/Aristotle-eNuminous.json) |
 | [Aristotle-Ramtastic-Audit](https://github.com/enuminous/Aristotle-Ramtastic-Audit) | 116 | 13 | 4 | 92 | COMPLETE | [Files](repos/Aristotle-Ramtastic-Audit.json) |
 | [Aristotle_EFMW_Lean](https://github.com/enuminous/Aristotle_EFMW_Lean) | 30 | 8 | 3 | 16 | COMPLETE | [Files](repos/Aristotle_EFMW_Lean.json) |
+| [ASI](https://github.com/enuminous/ASI) | 12 | 12 | 5 | 0 | COMPLETE | [Files](repos/ASI.json) |
 | [Autonomy](https://github.com/enuminous/Autonomy) | 36 | 23 | 2 | 11 | COMPLETE | [Files](repos/Autonomy.json) |
 | [Avenue5](https://github.com/enuminous/Avenue5) | 10 | 5 | 1 | 2 | COMPLETE | [Files](repos/Avenue5.json) |
 | [Axolotl](https://github.com/enuminous/Axolotl) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Axolotl.json) |
@@ -45,6 +46,7 @@
 | [Cat](https://github.com/enuminous/Cat) | 18 | 3 | 3 | 8 | COMPLETE | [Files](repos/Cat.json) |
 | [Cat-Physics](https://github.com/enuminous/Cat-Physics) | 42 | 10 | 9 | 13 | COMPLETE | [Files](repos/Cat-Physics.json) |
 | [CFSG](https://github.com/enuminous/CFSG) | 63217 | 907 | 14 | 58041 | PARTIAL_TRUNCATED | [Files](repos/CFSG.json) |
+| [CH-Lucien](https://github.com/enuminous/CH-Lucien) | 21 | 18 | 12 | 2 | COMPLETE | [Files](repos/CH-Lucien.json) |
 | [Chameleon](https://github.com/enuminous/Chameleon) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Chameleon.json) |
 | [Chimera](https://github.com/enuminous/Chimera) | 10 | 5 | 1 | 2 | COMPLETE | [Files](repos/Chimera.json) |
 | [Chronos](https://github.com/enuminous/Chronos) | 30 | 14 | 5 | 10 | COMPLETE | [Files](repos/Chronos.json) |
@@ -168,7 +170,7 @@
 | [Research-Program](https://github.com/enuminous/Research-Program) | 8 | 5 | 0 | 2 | COMPLETE | [Files](repos/Research-Program.json) |
 | [Rhino](https://github.com/enuminous/Rhino) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Rhino.json) |
 | [Rotation](https://github.com/enuminous/Rotation) | 64 | 31 | 15 | 19 | COMPLETE | [Files](repos/Rotation.json) |
-| [RSI](https://github.com/enuminous/RSI) | 45 | 15 | 6 | 10 | COMPLETE | [Files](repos/RSI.json) |
+| [RSI](https://github.com/enuminous/RSI) | 47 | 16 | 8 | 10 | COMPLETE | [Files](repos/RSI.json) |
 | [Salmon](https://github.com/enuminous/Salmon) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Salmon.json) |
 | [SAM](https://github.com/enuminous/SAM) | 35 | 11 | 18 | 13 | COMPLETE | [Files](repos/SAM.json) |
 | [Shark](https://github.com/enuminous/Shark) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Shark.json) |

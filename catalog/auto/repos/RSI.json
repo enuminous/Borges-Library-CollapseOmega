@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/RSI",
   "default_branch": "main",
-  "tree_sha": "478908589847ab10038a80fd50df35478c0ec95f",
+  "tree_sha": "93a3032dd639ede3ec8adb8e83db88bb50a5772b",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -54,6 +54,16 @@
         "other"
       ],
       "url": "https://github.com/enuminous/RSI/blob/main/configs/protocol-v1.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "configs/rsi-eval-002-draft.json",
+      "blob_sha": "cc77070fc1643b31bee7abff1174a8ed52bd3b5f",
+      "size_bytes": 2468,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/configs/rsi-eval-002-draft.json",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -159,12 +169,23 @@
     },
     {
       "path": "docs/roadmap.md",
-      "blob_sha": "2d217d625e0ac2403080ec676451c1c11ae28942",
-      "size_bytes": 2697,
+      "blob_sha": "440e29383a2f9dbc7ee89d28083c126b23ce4361",
+      "size_bytes": 3283,
       "kinds": [
         "document"
       ],
       "url": "https://github.com/enuminous/RSI/blob/main/docs/roadmap.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/rsi-eval-002-implementation-plan.md",
+      "blob_sha": "cefaab7c4faf2fd628fb6d6aba1c073182c7d439",
+      "size_bytes": 7349,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/docs/rsi-eval-002-implementation-plan.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -329,8 +350,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "050e18a3c346ec85af98dce3000293aa0dac1b03",
-      "size_bytes": 6692,
+      "blob_sha": "3597ae5cf91339993278a0f1b6315061237d682e",
+      "size_bytes": 7550,
       "kinds": [
         "document"
       ],

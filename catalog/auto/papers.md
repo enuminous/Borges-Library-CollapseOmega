@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-16T23:08:38+00:00
+**Snapshot:** 2026-12-17T20:39:18+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -172,6 +172,7 @@
 | Monolithic-Diplomatic-Declaration-on-Peace-2026-12-01.md | 11699 | [Open](https://github.com/enuminous/papers/blob/main/Monolithic-Diplomatic-Declaration-on-Peace-2026-12-01.md) |
 | MONOLITHIC-JOURNAL-001-WHO-WATCHES-THE-WATCHERS-2026-12-09.md | 11600 | [Open](https://github.com/enuminous/papers/blob/main/MONOLITHIC-JOURNAL-001-WHO-WATCHES-THE-WATCHERS-2026-12-09.md) |
 | monolithic-open-mathematical-intelligence-revolution.md | 14743 | [Open](https://github.com/enuminous/papers/blob/main/monolithic-open-mathematical-intelligence-revolution.md) |
+| MONOLITHIC-POSITION-PAPER-RECURSIVE-SELF-IMPROVEMENT-FUTURE-ASI-2026-12-17.md | 21626 | [Open](https://github.com/enuminous/papers/blob/main/MONOLITHIC-POSITION-PAPER-RECURSIVE-SELF-IMPROVEMENT-FUTURE-ASI-2026-12-17.md) |
 | Monolithic-Puts-Its-Research-to-the-Test-2026-10-29.md | 23143 | [Open](https://github.com/enuminous/papers/blob/main/Monolithic-Puts-Its-Research-to-the-Test-2026-10-29.md) |
 | MONOLITHIC-STATEMENT-AI-Cryptography-and-Mathematical-Assurance-2026-12-05.md | 6987 | [Open](https://github.com/enuminous/papers/blob/main/MONOLITHIC-STATEMENT-AI-Cryptography-and-Mathematical-Assurance-2026-12-05.md) |
 | Monolithic-Zoo-Certified-Auditor-Licensing-Business-Model.md | 23175 | [Open](https://github.com/enuminous/papers/blob/main/Monolithic-Zoo-Certified-Auditor-Licensing-Business-Model.md) |
@@ -208,7 +209,7 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 99823 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 100444 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | research/c1-grav-001/AUDIT.md | 5706 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/AUDIT.md) |
 | research/c1-grav-001/DERIVATIONS.md | 9084 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/DERIVATIONS.md) |
@@ -486,4 +487,4 @@
 | YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md | 16407 | [Open](https://github.com/enuminous/papers/blob/main/YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md) |
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 
-**Document-like files listed:** 478
+**Document-like files listed:** 479

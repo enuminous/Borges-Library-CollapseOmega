@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-16T23:08:38+00:00",
+  "generated_at_utc": "2026-12-17T20:39:18+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
-  "repositories_found": 188,
-  "complete_repositories": 186,
+  "repositories_found": 190,
+  "complete_repositories": 188,
   "stale_repositories": 0,
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9511,
-    "papers_document": 478,
-    "data_or_result": 30665,
-    "reproducibility_source": 120044,
+    "document": 9543,
+    "papers_document": 479,
+    "data_or_result": 30684,
+    "reproducibility_source": 120046,
     "media": 2075,
     "other": 11087,
-    "files": 145036
+    "files": 145072
   },
   "errors": [
     {
@@ -34,11 +34,11 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "50d26ebbbc71fe0593755970639810327be277ff",
-      "files": 900,
+      "tree_sha": "894de1e10e191e4c9f10b212ba90dd3cbb454126",
+      "files": 901,
       "counts": {
-        "document": 478,
-        "papers_document": 478,
+        "document": 479,
+        "papers_document": 479,
         "data_or_result": 254,
         "reproducibility_source": 144,
         "media": 11,
@@ -316,6 +316,25 @@
       "archived": false
     },
     {
+      "name": "ASI",
+      "repository": "enuminous/ASI",
+      "default_branch": "main",
+      "tree_sha": "f81388ed1a8f44f781bc870cbe578f03b2698370",
+      "files": 12,
+      "counts": {
+        "document": 12,
+        "papers_document": 0,
+        "data_or_result": 5,
+        "reproducibility_source": 0,
+        "media": 0,
+        "other": 0
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/ASI.json",
+      "fork": false,
+      "archived": false
+    },
+    {
       "name": "Autonomy",
       "repository": "enuminous/Autonomy",
       "default_branch": "main",
@@ -528,7 +547,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "c22f9253e54ad427b55040fa0661fb15c60df927",
+      "tree_sha": "f4e4025456612999db06f5971eb766b4b2948b75",
       "files": 20,
       "counts": {
         "document": 10,
@@ -674,6 +693,25 @@
       "status": "PARTIAL_TRUNCATED",
       "inventory": "repos/CFSG.json",
       "fork": true,
+      "archived": false
+    },
+    {
+      "name": "CH-Lucien",
+      "repository": "enuminous/CH-Lucien",
+      "default_branch": "main",
+      "tree_sha": "fd729d3c41efec23319e9f5fb57f26af1912ada0",
+      "files": 21,
+      "counts": {
+        "document": 18,
+        "papers_document": 0,
+        "data_or_result": 12,
+        "reproducibility_source": 2,
+        "media": 0,
+        "other": 0
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/CH-Lucien.json",
+      "fork": false,
       "archived": false
     },
     {
@@ -3017,12 +3055,12 @@
       "name": "RSI",
       "repository": "enuminous/RSI",
       "default_branch": "main",
-      "tree_sha": "478908589847ab10038a80fd50df35478c0ec95f",
-      "files": 45,
+      "tree_sha": "93a3032dd639ede3ec8adb8e83db88bb50a5772b",
+      "files": 47,
       "counts": {
-        "document": 15,
+        "document": 16,
         "papers_document": 0,
-        "data_or_result": 6,
+        "data_or_result": 8,
         "reproducibility_source": 10,
         "media": 0,
         "other": 17

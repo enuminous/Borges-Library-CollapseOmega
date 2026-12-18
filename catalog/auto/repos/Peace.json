@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Peace",
   "default_branch": "main",
-  "tree_sha": "922353e301d80b3617f35bfd8b62dba8fb29a3f4",
+  "tree_sha": "140b15457eab3897386382ae5721b14a63b440c4",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -241,6 +241,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "audits/2026-12-18-closeout/README.md",
+      "blob_sha": "855d586ab966d8136d9247ad7c9cac0373d15c45",
+      "size_bytes": 4683,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Peace/blob/main/audits/2026-12-18-closeout/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "CONTRIBUTING.md",
       "blob_sha": "04f61d61b2bf8e2a4bd43b0c29d01c004ffc30f6",
       "size_bytes": 913,
@@ -303,8 +314,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "fd2491e638d8f218f20551a01df4d79391d21b3d",
-      "size_bytes": 4373,
+      "blob_sha": "73c68d4253f17a6cc2b58c50b826092edd2a6aba",
+      "size_bytes": 4485,
       "kinds": [
         "document"
       ],

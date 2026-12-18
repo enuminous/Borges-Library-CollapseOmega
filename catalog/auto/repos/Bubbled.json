@@ -1,0 +1,180 @@
+{
+  "repository": "enuminous/Bubbled",
+  "default_branch": "main",
+  "tree_sha": "d70813e1ee6a91c8f12b9932c7e421a52e269d10",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": ".github/workflows/tests.yml",
+      "blob_sha": "95c59c7976b7ed590e1e47db8c344a76648ce5b8",
+      "size_bytes": 363,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/.github/workflows/tests.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "blob_sha": "e6db2aef43b7e1b94a3699f5a1631c9fa31099bd",
+      "size_bytes": 1286,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/ATTRIBUTION.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "bubbled.py",
+      "blob_sha": "126353731ccbd1cd371f60dd2fcc2c88ed966b68",
+      "size_bytes": 3838,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/bubbled.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "CITATION.cff",
+      "blob_sha": "a4548519cf9e959efd5723463bf046fefec81637",
+      "size_bytes": 383,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/CITATION.cff",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "blob_sha": "80af25d51cf4bb66ba2c60ef8dcc167a0307db69",
+      "size_bytes": 627,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/CONTRIBUTING.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "examples/sample_ledger.json",
+      "blob_sha": "9b1708656651bc7e5a70cfc803c6852c4e30fbfa",
+      "size_bytes": 1319,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/examples/sample_ledger.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "e4a4790123abd993c97a983a6bf79351d0c36c17",
+      "size_bytes": 14943,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "LICENSE",
+      "blob_sha": "ebe6426b73e8332c1d34861c2790202a1b2c1335",
+      "size_bytes": 839,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/LICENSE",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "LIMITATIONS.md",
+      "blob_sha": "dfb772a68b2fb5a7118274322328cc1e1d92c84b",
+      "size_bytes": 1141,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/LIMITATIONS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "model.md",
+      "blob_sha": "89aab3fb5e2d1fa8dd308d0923d126ccf79bd30b",
+      "size_bytes": 1933,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/model.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "principles.md",
+      "blob_sha": "7800408a1843b5a37ee776b5aef6647e2eca6ec5",
+      "size_bytes": 2256,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/principles.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "protocol.md",
+      "blob_sha": "7ce05e11dea0d8adb126c7d38c1e31e045e62bf8",
+      "size_bytes": 1953,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/protocol.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "pyproject.toml",
+      "blob_sha": "741c153e37da64ad86561159acbb28d27f233bc9",
+      "size_bytes": 390,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/pyproject.toml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "89084bcefbd6683d2d2509c12a3b4ae81d198119",
+      "size_bytes": 3479,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "schema.json",
+      "blob_sha": "2c5ebae7f65c022fe61d89ba90252e5ad1ee0a01",
+      "size_bytes": 1447,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/schema.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SECURITY.md",
+      "blob_sha": "fd98e5515d197519a6049f79f1c2718b35d3724f",
+      "size_bytes": 460,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/SECURITY.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "tests/test_bubbled.py",
+      "blob_sha": "7530abd15ea9364e5a7601a73214c20cbc7d7439",
+      "size_bytes": 1885,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Bubbled/blob/main/tests/test_bubbled.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

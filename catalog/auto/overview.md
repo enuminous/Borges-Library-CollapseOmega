@@ -1,11 +1,11 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-17T20:39:18+00:00 UTC  
+**Generated:** 2026-12-18T20:39:00+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
-**Discovered:** 190 repositories; 188 complete; 0 stale; 2 incomplete.
-**Inventory:** 145072 files, 9543 documents, 30684 data/result candidates, 120046 reproducibility-source candidates.
+**Discovered:** 192 repositories; 190 complete; 0 stale; 2 incomplete.
+**Inventory:** 146318 files, 9914 documents, 30977 data/result candidates, 120453 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
@@ -13,6 +13,7 @@
 |---|---:|---:|---:|---:|---|---|
 | [papers](https://github.com/enuminous/papers) | 901 | 479 | 254 | 144 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
+| [ACS-Framework-Audit](https://github.com/enuminous/ACS-Framework-Audit) | 1227 | 361 | 291 | 404 | COMPLETE | [Files](repos/ACS-Framework-Audit.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
 | [alex-mrtb-verify-bundle](https://github.com/enuminous/alex-mrtb-verify-bundle) | 106 | 15 | 15 | 11 | COMPLETE | [Files](repos/alex-mrtb-verify-bundle.json) |
 | [Ant](https://github.com/enuminous/Ant) | 18 | 3 | 4 | 7 | COMPLETE | [Files](repos/Ant.json) |
@@ -41,6 +42,7 @@
 | [Borges-Library-CollapseOmega](https://github.com/enuminous/Borges-Library-CollapseOmega) | 20 | 10 | 0 | 5 | COMPLETE | [Files](repos/Borges-Library-CollapseOmega.json) |
 | [bsa-r](https://github.com/enuminous/bsa-r) | 107 | 26 | 13 | 52 | COMPLETE | [Files](repos/bsa-r.json) |
 | [Bubble-Dynamics-Test](https://github.com/enuminous/Bubble-Dynamics-Test) | 18 | 7 | 11 | 2 | COMPLETE | [Files](repos/Bubble-Dynamics-Test.json) |
+| [Bubbled](https://github.com/enuminous/Bubbled) | 17 | 9 | 1 | 2 | COMPLETE | [Files](repos/Bubbled.json) |
 | [Butterfly](https://github.com/enuminous/Butterfly) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Butterfly.json) |
 | [Cadence-Zoo-Evidence](https://github.com/enuminous/Cadence-Zoo-Evidence) | 16 | 4 | 6 | 2 | COMPLETE | [Files](repos/Cadence-Zoo-Evidence.json) |
 | [Cat](https://github.com/enuminous/Cat) | 18 | 3 | 3 | 8 | COMPLETE | [Files](repos/Cat.json) |
@@ -82,7 +84,7 @@
 | [EFMW-FULL](https://github.com/enuminous/EFMW-FULL) | 46 | 29 | 13 | 10 | COMPLETE | [Files](repos/EFMW-FULL.json) |
 | [EFMW-Grid](https://github.com/enuminous/EFMW-Grid) | 9 | 4 | 0 | 1 | COMPLETE | [Files](repos/EFMW-Grid.json) |
 | [EFMW-Humanoid](https://github.com/enuminous/EFMW-Humanoid) | 30 | 10 | 0 | 7 | COMPLETE | [Files](repos/EFMW-Humanoid.json) |
-| [EFMW-Lagrangian](https://github.com/enuminous/EFMW-Lagrangian) | 122 | 30 | 35 | 56 | COMPLETE | [Files](repos/EFMW-Lagrangian.json) |
+| [EFMW-Lagrangian](https://github.com/enuminous/EFMW-Lagrangian) | 123 | 30 | 35 | 57 | COMPLETE | [Files](repos/EFMW-Lagrangian.json) |
 | [EFMW-Neutron-Star-Glitch-Resonance](https://github.com/enuminous/EFMW-Neutron-Star-Glitch-Resonance) | 21 | 9 | 5 | 4 | COMPLETE | [Files](repos/EFMW-Neutron-Star-Glitch-Resonance.json) |
 | [EFMW-Physics-Lab](https://github.com/enuminous/EFMW-Physics-Lab) | 7 | 6 | 2 | 0 | COMPLETE | [Files](repos/EFMW-Physics-Lab.json) |
 | [efmw-research-cache](https://github.com/enuminous/efmw-research-cache) | 7 | 2 | 2 | 2 | COMPLETE | [Files](repos/efmw-research-cache.json) |
@@ -156,7 +158,7 @@
 | [Oroboros](https://github.com/enuminous/Oroboros) | 39 | 16 | 7 | 10 | COMPLETE | [Files](repos/Oroboros.json) |
 | [Owl](https://github.com/enuminous/Owl) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Owl.json) |
 | [P-NP](https://github.com/enuminous/P-NP) | 17 | 7 | 5 | 4 | COMPLETE | [Files](repos/P-NP.json) |
-| [Peace](https://github.com/enuminous/Peace) | 38 | 12 | 23 | 5 | COMPLETE | [Files](repos/Peace.json) |
+| [Peace](https://github.com/enuminous/Peace) | 39 | 13 | 24 | 5 | COMPLETE | [Files](repos/Peace.json) |
 | [Pegasus](https://github.com/enuminous/Pegasus) | 21 | 6 | 5 | 5 | COMPLETE | [Files](repos/Pegasus.json) |
 | [Penguin](https://github.com/enuminous/Penguin) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Penguin.json) |
 | [Phase-Vorticity-Lab](https://github.com/enuminous/Phase-Vorticity-Lab) | 52 | 13 | 30 | 19 | COMPLETE | [Files](repos/Phase-Vorticity-Lab.json) |

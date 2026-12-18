@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/EFMW-Lagrangian",
   "default_branch": "main",
-  "tree_sha": "2ef574435717a5d25f16822c4f2887b52edcfedb",
+  "tree_sha": "25966c237f2e616bb9a6d1e7edf1872f079874ca",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -272,12 +272,22 @@
     },
     {
       "path": "continuum/EFMWContinuum.lean",
-      "blob_sha": "1cbe308fa24aab379707c3b82f4566a5df24742b",
-      "size_bytes": 583,
+      "blob_sha": "880b9bd62d63a3eb8dc1d3d35f2320f92fc51f35",
+      "size_bytes": 617,
       "kinds": [
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/EFMW-Lagrangian/blob/main/continuum/EFMWContinuum.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "continuum/EFMWContinuum/ChurchRosser.lean",
+      "blob_sha": "7d60e211d7f7200364afc23a365ef21aee5c57c0",
+      "size_bytes": 2014,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Lagrangian/blob/main/continuum/EFMWContinuum/ChurchRosser.lean",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -442,8 +452,8 @@
     },
     {
       "path": "continuum/generate.py",
-      "blob_sha": "a657430aa3f4e06d7982162e7a144266d7f3d05c",
-      "size_bytes": 2992,
+      "blob_sha": "7fc942fe33662cb8d419250a894e4e0c9654f40a",
+      "size_bytes": 3038,
       "kinds": [
         "reproducibility_source"
       ],

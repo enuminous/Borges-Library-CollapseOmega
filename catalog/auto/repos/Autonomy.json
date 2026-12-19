@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Autonomy",
   "default_branch": "main",
-  "tree_sha": "0f43b724fd8a40c45d1dc8668c334b0e61d8d969",
+  "tree_sha": "83a44f7daae3551a26538fb3e35a019972d6a1a5",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -128,6 +128,16 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "docs/DISTRIBUTED-FOCALITY.md",
+      "blob_sha": "3a7197a7e4ca4af1fe1d6759756a873c6b0f9fa7",
+      "size_bytes": 6169,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Autonomy/blob/main/docs/DISTRIBUTED-FOCALITY.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "docs/EFMW-METHOD.md",
       "blob_sha": "1b7a884745d0352bbc9df047bc902d9f16d08c7e",
       "size_bytes": 2973,
@@ -240,8 +250,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "cf1ff5afc34a564ee98b0224fbca86337f0b092f",
-      "size_bytes": 6342,
+      "blob_sha": "7f65b5fe82841697bcc575163e1418ec5c5f01c7",
+      "size_bytes": 6491,
       "kinds": [
         "document"
       ],

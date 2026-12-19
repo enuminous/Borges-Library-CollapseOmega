@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Mathematics-and-Elite-Squad-Dynamics",
   "default_branch": "main",
-  "tree_sha": "edd637f1736a95a1b91926327f17a7753cb433b4",
+  "tree_sha": "a13a5faaa8728c15ce9fd047f59693dbabf0a63f",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -287,6 +287,16 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "articles/29-the-zeta-number-that-changed-sign-2026-12-18.md",
+      "blob_sha": "4ec891ef7c738eb11576b533a416ee8e4e10f74e",
+      "size_bytes": 8085,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics/blob/main/articles/29-the-zeta-number-that-changed-sign-2026-12-18.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "articles/The Ixian Situation.mp3",
       "blob_sha": "29d0e2c7172e00435566be15f454d11f83978af7",
       "size_bytes": 10352289,
@@ -498,8 +508,8 @@
     },
     {
       "path": "index.html",
-      "blob_sha": "e8d1ad496b54e16e4e053d5475b905b85b77ffbb",
-      "size_bytes": 57097,
+      "blob_sha": "c05aceb4487b8fbee375b2dca5a05ebab861b843",
+      "size_bytes": 58591,
       "kinds": [
         "document"
       ],
@@ -528,8 +538,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "9d565a7f9a164297a2650ed41ebf988cbb1eac6c",
-      "size_bytes": 16068,
+      "blob_sha": "6bc9c7e9888c485f36960ff520a416e7b643b6d2",
+      "size_bytes": 16739,
       "kinds": [
         "document"
       ],

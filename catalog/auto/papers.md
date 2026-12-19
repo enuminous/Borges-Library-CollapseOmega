@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-18T20:39:00+00:00
+**Snapshot:** 2026-12-19T19:53:47+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -203,6 +203,7 @@
 | Peddling-AI-Fear-How-CNN-Is-Dropping-The-Ball-2026-12-12.md | 12987 | [Open](https://github.com/enuminous/papers/blob/main/Peddling-AI-Fear-How-CNN-Is-Dropping-The-Ball-2026-12-12.md) |
 | Physlib-Maxwell-Full-Zoo-Audit-2026-11-16.md | 15082 | [Open](https://github.com/enuminous/papers/blob/main/Physlib-Maxwell-Full-Zoo-Audit-2026-11-16.md) |
 | QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md | 5698 | [Open](https://github.com/enuminous/papers/blob/main/QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md) |
+| QG-043-Vector-Zeta-Discrepancy-Preliminary-Note-2026-12-18.md | 6436 | [Open](https://github.com/enuminous/papers/blob/main/QG-043-Vector-Zeta-Discrepancy-Preliminary-Note-2026-12-18.md) |
 | QNET-001-artifacts/PROTOCOL.md | 6652 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/PROTOCOL.md) |
 | QNET-001-artifacts/README.md | 15652 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/README.md) |
 | QNET-001-artifacts/requirements.txt | 79 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-artifacts/requirements.txt) |
@@ -487,4 +488,4 @@
 | YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md | 16407 | [Open](https://github.com/enuminous/papers/blob/main/YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md) |
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 
-**Document-like files listed:** 479
+**Document-like files listed:** 480

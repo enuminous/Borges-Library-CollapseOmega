@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Orion-Game",
   "default_branch": "main",
-  "tree_sha": "b9110f368c24159f65ac9fdc3d25300021e411f4",
+  "tree_sha": "ff9b9e763c0ea3461f8a3dcc9e26a31fde0804b8",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -114,6 +114,16 @@
         "document"
       ],
       "url": "https://github.com/enuminous/Orion-Game/blob/main/docs/ASCENT_DESIGN.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/DISTRIBUTED_FOCALITY.md",
+      "blob_sha": "39ab5909d28314725a7845d3f433be8340f91e6d",
+      "size_bytes": 9040,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Orion-Game/blob/main/docs/DISTRIBUTED_FOCALITY.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -469,8 +479,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "2a590a7bedba7e78921d342d0083b1d8ae6fa1d3",
-      "size_bytes": 9585,
+      "blob_sha": "2ff30eaf14bf71c8bb743b8d7480cb0f1e828055",
+      "size_bytes": 9668,
       "kinds": [
         "document"
       ],

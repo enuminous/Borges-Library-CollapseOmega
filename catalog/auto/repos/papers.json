@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "894de1e10e191e4c9f10b212ba90dd3cbb454126",
+  "tree_sha": "3d6270fbac771cf95394f4d53952ff0fb575c40f",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -3232,6 +3232,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "QG-043-Vector-Zeta-Discrepancy-Preliminary-Note-2026-12-18.md",
+      "blob_sha": "f2b465b949f42579dca8b626d63a370470aab645",
+      "size_bytes": 6436,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/QG-043-Vector-Zeta-Discrepancy-Preliminary-Note-2026-12-18.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "3d6270fbac771cf95394f4d53952ff0fb575c40f",
+  "tree_sha": "517be02a7c480cb8e54b4d263c147a9ccf5852ec",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -2126,8 +2126,8 @@
     },
     {
       "path": "formal/efmw-local-repair/YMCoarse001.lean",
-      "blob_sha": "4ea87673b718c7229c618ed4af5b0c0fd8de43a3",
-      "size_bytes": 13001,
+      "blob_sha": "d2b30139b9267067938969dfcd537bb8526b4d02",
+      "size_bytes": 12955,
       "kinds": [
         "reproducibility_source"
       ],
@@ -2182,6 +2182,16 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/formal/YM_COARSE_001_SchurComplement_StressTest.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "formal/YMGAP001_UniformGapDiagnostics.lean",
+      "blob_sha": "6c210542ed4d6252386be24ae837d2f26edc3729",
+      "size_bytes": 893,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/formal/YMGAP001_UniformGapDiagnostics.lean",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -3413,8 +3423,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "697979ddde2cab279fef4f0503d8f66dae7cb8ab",
-      "size_bytes": 100444,
+      "blob_sha": "83766e24343de7a358fe2931b70dc051adad12cd",
+      "size_bytes": 102493,
       "kinds": [
         "document",
         "papers_document"
@@ -8224,6 +8234,16 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "research/toy-289-b/toy289b_bookkeeping.py",
+      "blob_sha": "7a1a83d196f2ee22a1ca4f28609a6683a2cddd96",
+      "size_bytes": 3190,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/toy-289-b/toy289b_bookkeeping.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_B-TIER-REVISION-2-2026-12-15.md",
       "blob_sha": "2f0d40de404d618a82da1d2b7418970cf867472f",
       "size_bytes": 55200,
@@ -8679,6 +8699,39 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/research/voynich-001/voynich002_identifiability.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/ym-gap-001/diagnostics.py",
+      "blob_sha": "6d5e5ee2966a1716209717548ad73b6e15b11583",
+      "size_bytes": 1593,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/ym-gap-001/diagnostics.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/ym-gap-001/PROTOCOL.md",
+      "blob_sha": "fcbfc7ed4f590ad36773aac33b0a5684bae52d33",
+      "size_bytes": 2100,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/ym-gap-001/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/ym-gap-001/tests/test_diagnostics.py",
+      "blob_sha": "eddf95fd20e75a3d8da8d5e982b4f4d2da2c319f",
+      "size_bytes": 1112,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/ym-gap-001/tests/test_diagnostics.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -9188,6 +9241,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "TOY-289-B-Homological-Persistence-Under-Assimilation-2026-12-20.md",
+      "blob_sha": "da76b27a9138896a86895c9a0f645c45391a17f1",
+      "size_bytes": 19588,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/TOY-289-B-Homological-Persistence-Under-Assimilation-2026-12-20.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "TRANCHE_IV_THEOREM_REGISTER.md",
       "blob_sha": "b6f68304c08c64f7b74e0da1bd5fd125988d596d",
       "size_bytes": 2539,
@@ -9628,6 +9692,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md",
+      "blob_sha": "4a4ec9b16e5e99b1249d1657379bc06cd62b5bdd",
+      "size_bytes": 13569,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/EFMW",
   "default_branch": "main",
-  "tree_sha": "e20260b1fadf04ad14aa2ab5a359830acfa65711",
+  "tree_sha": "6f716f16c30a9161386c2b31577930d323dc05e5",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -216,6 +216,16 @@
         "document"
       ],
       "url": "https://github.com/enuminous/EFMW/blob/main/discovery/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/MEMORY_INTEGRATION.md",
+      "blob_sha": "6e9ed1097b1912c57ee7235f2c75c0cc0e704e2d",
+      "size_bytes": 6200,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW/blob/main/docs/MEMORY_INTEGRATION.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -452,8 +462,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "49da10d51922eda81116061396b21df196493510",
-      "size_bytes": 11565,
+      "blob_sha": "6aa36065f4e822b14425a6c5eb61f53dcdd84c45",
+      "size_bytes": 12070,
       "kinds": [
         "document"
       ],

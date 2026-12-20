@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-19T19:53:47+00:00
+**Snapshot:** 2026-12-20T20:11:45+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -210,7 +210,7 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 100444 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 102493 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | research/c1-grav-001/AUDIT.md | 5706 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/AUDIT.md) |
 | research/c1-grav-001/DERIVATIONS.md | 9084 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/DERIVATIONS.md) |
@@ -411,6 +411,7 @@
 | research/unity-001/UNITY-ORION-FIELD-STRUCTURAL-BRIDGE-2026-12-15.md | 17534 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/UNITY-ORION-FIELD-STRUCTURAL-BRIDGE-2026-12-15.md) |
 | research/unity-001/WX01-EXPLORATORY-NUMERICAL-RUN-2026-12-15.md | 5035 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/WX01-EXPLORATORY-NUMERICAL-RUN-2026-12-15.md) |
 | research/voynich-001/VOYNICH-002-IDENTIFIABILITY.md | 9179 | [Open](https://github.com/enuminous/papers/blob/main/research/voynich-001/VOYNICH-002-IDENTIFIABILITY.md) |
+| research/ym-gap-001/PROTOCOL.md | 2100 | [Open](https://github.com/enuminous/papers/blob/main/research/ym-gap-001/PROTOCOL.md) |
 | RH-Reconstruction-Zoo-Audit-2026-11-24.md | 19603 | [Open](https://github.com/enuminous/papers/blob/main/RH-Reconstruction-Zoo-Audit-2026-11-24.md) |
 | RH-Reconstruction-Zoo-Audit-2026-11-24.pdf | 223132 | [Open](https://github.com/enuminous/papers/blob/main/RH-Reconstruction-Zoo-Audit-2026-11-24.pdf) |
 | RHC-001-EFMW-Rahasya-Pressure-Cycle-Formalization.md | 22712 | [Open](https://github.com/enuminous/papers/blob/main/RHC-001-EFMW-Rahasya-Pressure-Cycle-Formalization.md) |
@@ -452,6 +453,7 @@
 | Tokamak-Interim-Report-OPENSTEP-001-005-2026-11-21.md | 30191 | [Open](https://github.com/enuminous/papers/blob/main/Tokamak-Interim-Report-OPENSTEP-001-005-2026-11-21.md) |
 | Tokamak-Native-Stability-and-Reactor-Requirements-OPENSTEP-006-2026-11-22.md | 17474 | [Open](https://github.com/enuminous/papers/blob/main/Tokamak-Native-Stability-and-Reactor-Requirements-OPENSTEP-006-2026-11-22.md) |
 | TORTOISE-KAIROSEED-Independent-Evidence-Ablation-2026-11-08.md | 10720 | [Open](https://github.com/enuminous/papers/blob/main/TORTOISE-KAIROSEED-Independent-Evidence-Ablation-2026-11-08.md) |
+| TOY-289-B-Homological-Persistence-Under-Assimilation-2026-12-20.md | 19588 | [Open](https://github.com/enuminous/papers/blob/main/TOY-289-B-Homological-Persistence-Under-Assimilation-2026-12-20.md) |
 | TRANCHE_IV_THEOREM_REGISTER.md | 2539 | [Open](https://github.com/enuminous/papers/blob/main/TRANCHE_IV_THEOREM_REGISTER.md) |
 | TriSphere-Blueprint-Equation-10-Corrected-2026-11-24.docx | 1737929 | [Open](https://github.com/enuminous/papers/blob/main/TriSphere-Blueprint-Equation-10-Corrected-2026-11-24.docx) |
 | TriSphere-Equation-10-Attracting-Return-Map-2026-11-25.md | 3290 | [Open](https://github.com/enuminous/papers/blob/main/TriSphere-Equation-10-Attracting-Return-Map-2026-11-25.md) |
@@ -487,5 +489,6 @@
 | YM-004-Version-7-Audit-Nontriviality-and-Flow-Defect-Obstruction-2026-12-12.md | 10191 | [Open](https://github.com/enuminous/papers/blob/main/YM-004-Version-7-Audit-Nontriviality-and-Flow-Defect-Obstruction-2026-12-12.md) |
 | YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md | 16407 | [Open](https://github.com/enuminous/papers/blob/main/YM-005-Monadic-Coherence-Uniform-Spectral-Bounds-2026-12-12.md) |
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
+| YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md | 13569 | [Open](https://github.com/enuminous/papers/blob/main/YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md) |
 
-**Document-like files listed:** 480
+**Document-like files listed:** 483

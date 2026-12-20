@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-19T19:53:47+00:00",
+  "generated_at_utc": "2026-12-20T20:11:45+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
@@ -11,13 +11,13 @@
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9927,
-    "papers_document": 480,
-    "data_or_result": 30978,
-    "reproducibility_source": 120458,
+    "document": 9932,
+    "papers_document": 483,
+    "data_or_result": 30980,
+    "reproducibility_source": 120462,
     "media": 2119,
     "other": 11355,
-    "files": 146339
+    "files": 146348
   },
   "errors": [
     {
@@ -34,13 +34,13 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "3d6270fbac771cf95394f4d53952ff0fb575c40f",
-      "files": 902,
+      "tree_sha": "517be02a7c480cb8e54b4d263c147a9ccf5852ec",
+      "files": 909,
       "counts": {
-        "document": 480,
-        "papers_document": 480,
-        "data_or_result": 254,
-        "reproducibility_source": 144,
+        "document": 483,
+        "papers_document": 483,
+        "data_or_result": 256,
+        "reproducibility_source": 148,
         "media": 11,
         "other": 137
       },
@@ -566,7 +566,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "95d2fa4550a042be79d973f7884e2aa6e080b63f",
+      "tree_sha": "b804ba35b6a45db6618712d3b9f7d6da275faee9",
       "files": 20,
       "counts": {
         "document": 10,
@@ -1174,10 +1174,10 @@
       "name": "EFMW",
       "repository": "enuminous/EFMW",
       "default_branch": "main",
-      "tree_sha": "e20260b1fadf04ad14aa2ab5a359830acfa65711",
-      "files": 83,
+      "tree_sha": "6f716f16c30a9161386c2b31577930d323dc05e5",
+      "files": 84,
       "counts": {
-        "document": 25,
+        "document": 26,
         "papers_document": 0,
         "data_or_result": 15,
         "reproducibility_source": 15,
@@ -2770,10 +2770,10 @@
       "name": "Orion-Game",
       "repository": "enuminous/Orion-Game",
       "default_branch": "main",
-      "tree_sha": "ff9b9e763c0ea3461f8a3dcc9e26a31fde0804b8",
-      "files": 67,
+      "tree_sha": "1b5dc5741e9dde9d1b68106a3bbbe70b579300e5",
+      "files": 68,
       "counts": {
-        "document": 20,
+        "document": 21,
         "papers_document": 0,
         "data_or_result": 1,
         "reproducibility_source": 2,

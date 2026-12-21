@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-20T20:11:45+00:00",
+  "generated_at_utc": "2026-12-21T23:07:33+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
@@ -11,13 +11,13 @@
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9932,
-    "papers_document": 483,
-    "data_or_result": 30980,
+    "document": 9945,
+    "papers_document": 492,
+    "data_or_result": 30981,
     "reproducibility_source": 120462,
     "media": 2119,
     "other": 11355,
-    "files": 146348
+    "files": 146361
   },
   "errors": [
     {
@@ -34,12 +34,12 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "517be02a7c480cb8e54b4d263c147a9ccf5852ec",
-      "files": 909,
+      "tree_sha": "d636f4ec200e512a1a2ab0802e90acbe428d9708",
+      "files": 918,
       "counts": {
-        "document": 483,
-        "papers_document": 483,
-        "data_or_result": 256,
+        "document": 492,
+        "papers_document": 492,
+        "data_or_result": 257,
         "reproducibility_source": 148,
         "media": 11,
         "other": 137
@@ -566,7 +566,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "b804ba35b6a45db6618712d3b9f7d6da275faee9",
+      "tree_sha": "a5a826e183c12692f7c2cbbb61560c66e804fa0d",
       "files": 20,
       "counts": {
         "document": 10,
@@ -1174,7 +1174,7 @@
       "name": "EFMW",
       "repository": "enuminous/EFMW",
       "default_branch": "main",
-      "tree_sha": "6f716f16c30a9161386c2b31577930d323dc05e5",
+      "tree_sha": "ccc49b541ec0042b6a2f5b66654ba335353bf3ca",
       "files": 84,
       "counts": {
         "document": 26,
@@ -2656,7 +2656,7 @@
       "name": "Observatory",
       "repository": "enuminous/Observatory",
       "default_branch": "main",
-      "tree_sha": "ef7befe067568713f3a2875fff91af689d5dc586",
+      "tree_sha": "75981687dd376096c8c4221c785a4cb57b96c361",
       "files": 28,
       "counts": {
         "document": 10,
@@ -2751,10 +2751,10 @@
       "name": "Orion",
       "repository": "enuminous/Orion",
       "default_branch": "main",
-      "tree_sha": "e6c735678243bc60961d3958ae2db45df20ba090",
-      "files": 3,
+      "tree_sha": "04b519ab1eff5e1038293af670f49b99054638d4",
+      "files": 4,
       "counts": {
-        "document": 2,
+        "document": 3,
         "papers_document": 0,
         "data_or_result": 0,
         "reproducibility_source": 0,
@@ -2770,10 +2770,10 @@
       "name": "Orion-Game",
       "repository": "enuminous/Orion-Game",
       "default_branch": "main",
-      "tree_sha": "1b5dc5741e9dde9d1b68106a3bbbe70b579300e5",
-      "files": 68,
+      "tree_sha": "be81f71eeb2aa77a4be2432270fbd5d65a6d9913",
+      "files": 69,
       "counts": {
-        "document": 21,
+        "document": 22,
         "papers_document": 0,
         "data_or_result": 1,
         "reproducibility_source": 2,
@@ -3321,10 +3321,10 @@
       "name": "The-ORION-Project",
       "repository": "enuminous/The-ORION-Project",
       "default_branch": "main",
-      "tree_sha": "c1aff5a4b0d7c676a90a66da75cadc4c0ddebf2e",
-      "files": 4178,
+      "tree_sha": "8c5ef639d7e11f66b400fb0e48ac316467f99bd5",
+      "files": 4179,
       "counts": {
-        "document": 2098,
+        "document": 2099,
         "papers_document": 0,
         "data_or_result": 171,
         "reproducibility_source": 231,
@@ -3454,10 +3454,10 @@
       "name": "trisphere",
       "repository": "enuminous/trisphere",
       "default_branch": "main",
-      "tree_sha": "b389cab1c9b1e356333175f4de66eb770127569a",
-      "files": 248,
+      "tree_sha": "f10558d134acc69afabf67b6c067aef8855f04ca",
+      "files": 249,
       "counts": {
-        "document": 53,
+        "document": 54,
         "papers_document": 0,
         "data_or_result": 90,
         "reproducibility_source": 102,

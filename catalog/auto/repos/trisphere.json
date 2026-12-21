@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/trisphere",
   "default_branch": "main",
-  "tree_sha": "b389cab1c9b1e356333175f4de66eb770127569a",
+  "tree_sha": "f10558d134acc69afabf67b6c067aef8855f04ca",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -969,8 +969,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "48ff72fa733fca64304cbce52dfcda13ebc52e14",
-      "size_bytes": 5900,
+      "blob_sha": "b2ee5181232daa56e35a2622c38d7e9cc28743f5",
+      "size_bytes": 6248,
       "kinds": [
         "document"
       ],
@@ -1017,6 +1017,16 @@
         "document"
       ],
       "url": "https://github.com/enuminous/trisphere/blob/main/ROSTER.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "ROW-298-DIRECTIONAL-BREATH-CONVENTION.md",
+      "blob_sha": "f7bdc8cf0e90872fbd01bddd2568eabb544d2b71",
+      "size_bytes": 3071,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/trisphere/blob/main/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -1273,8 +1283,8 @@
     },
     {
       "path": "source/blueprint-corrected.txt",
-      "blob_sha": "46b8651e2bad0de36c980987d7ace60a35ab5a34",
-      "size_bytes": 158746,
+      "blob_sha": "059c8716aee9f1da0264c10ab723f4c0770ca0d6",
+      "size_bytes": 159240,
       "kinds": [
         "document"
       ],
@@ -1283,8 +1293,8 @@
     },
     {
       "path": "source/blueprint.md",
-      "blob_sha": "cbd1c36496e2fd59934635fa66751c23c29c9b7e",
-      "size_bytes": 133723,
+      "blob_sha": "df9d33930dfbcfbe696070ad4377102f79936510",
+      "size_bytes": 134217,
       "kinds": [
         "document"
       ],

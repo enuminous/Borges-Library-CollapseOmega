@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-20T20:11:45+00:00
+**Snapshot:** 2026-12-21T23:07:33+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -23,6 +23,7 @@
 | Can-Space-Be-Made-of-Quantum-Connections-2026-11-26.md | 15261 | [Open](https://github.com/enuminous/papers/blob/main/Can-Space-Be-Made-of-Quantum-Connections-2026-11-26.md) |
 | CFSG-Preliminary-Audit-Source-Preflight-and-Rebuild-Status-2026-10-30.md | 18139 | [Open](https://github.com/enuminous/papers/blob/main/CFSG-Preliminary-Audit-Source-Preflight-and-Rebuild-Status-2026-10-30.md) |
 | CIG-001-Causal-Information-Emergent-Spacetime-2026-12-13.md | 22140 | [Open](https://github.com/enuminous/papers/blob/main/CIG-001-Causal-Information-Emergent-Spacetime-2026-12-13.md) |
+| CIM-001-Coherent-Individuality-Model-Organizational-Persistence-2026-12-21.md | 18981 | [Open](https://github.com/enuminous/papers/blob/main/CIM-001-Coherent-Individuality-Model-Organizational-Persistence-2026-12-21.md) |
 | CL33-Review-and-Reproducibility-Repair.md | 21756 | [Open](https://github.com/enuminous/papers/blob/main/CL33-Review-and-Reproducibility-Repair.md) |
 | CLAUDE-EFMW-EXP-001.md | 16065 | [Open](https://github.com/enuminous/papers/blob/main/CLAUDE-EFMW-EXP-001.md) |
 | Cognitive-Physics-Series-I/environment.txt | 56 | [Open](https://github.com/enuminous/papers/blob/main/Cognitive-Physics-Series-I/environment.txt) |
@@ -210,8 +211,11 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 102493 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 104272 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
+| Relational-Continuity-Ablation-Residue-Framework-Independent-Research-Programme-2026-12-21.md | 20388 | [Open](https://github.com/enuminous/papers/blob/main/Relational-Continuity-Ablation-Residue-Framework-Independent-Research-Programme-2026-12-21.md) |
+| research/ab-001/AB-001-EXECUTION-LOG-001-GRAY-ENCODING-2026-12-21.md | 3542 | [Open](https://github.com/enuminous/papers/blob/main/research/ab-001/AB-001-EXECUTION-LOG-001-GRAY-ENCODING-2026-12-21.md) |
+| research/ab-001/AB-001-RESIDUAL-STRUCTURE-AFTER-FRAMEWORK-REMOVAL-2026-12-21.md | 13251 | [Open](https://github.com/enuminous/papers/blob/main/research/ab-001/AB-001-RESIDUAL-STRUCTURE-AFTER-FRAMEWORK-REMOVAL-2026-12-21.md) |
 | research/c1-grav-001/AUDIT.md | 5706 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/AUDIT.md) |
 | research/c1-grav-001/DERIVATIONS.md | 9084 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/DERIVATIONS.md) |
 | research/c1-grav-001/FINDINGS.md | 7293 | [Open](https://github.com/enuminous/papers/blob/main/research/c1-grav-001/FINDINGS.md) |
@@ -230,6 +234,7 @@
 | research/cmb-alignment/README.md | 19417 | [Open](https://github.com/enuminous/papers/blob/main/research/cmb-alignment/README.md) |
 | research/cmb-alignment/recovered/Universe_003_Audit.md | 3428 | [Open](https://github.com/enuminous/papers/blob/main/research/cmb-alignment/recovered/Universe_003_Audit.md) |
 | research/cmb-alignment/requirements-map.txt | 57 | [Open](https://github.com/enuminous/papers/blob/main/research/cmb-alignment/requirements-map.txt) |
+| research/consciousness-recognition/CR-001-CONSCIOUSNESS-RECOGNITION-AND-OBSERVATIONAL-EQUIVALENCE-2026-12-21.md | 14003 | [Open](https://github.com/enuminous/papers/blob/main/research/consciousness-recognition/CR-001-CONSCIOUSNESS-RECOGNITION-AND-OBSERVATIONAL-EQUIVALENCE-2026-12-21.md) |
 | research/dev2-001/APPROVALS.md | 2489 | [Open](https://github.com/enuminous/papers/blob/main/research/dev2-001/APPROVALS.md) |
 | research/dev2-001/arms/A-plain.txt | 116 | [Open](https://github.com/enuminous/papers/blob/main/research/dev2-001/arms/A-plain.txt) |
 | research/dev2-001/arms/B-status.txt | 586 | [Open](https://github.com/enuminous/papers/blob/main/research/dev2-001/arms/B-status.txt) |
@@ -294,6 +299,7 @@
 | research/efmw-humanoid-platform-v0.1/PUBLICATION_NOTICE.md | 2622 | [Open](https://github.com/enuminous/papers/blob/main/research/efmw-humanoid-platform-v0.1/PUBLICATION_NOTICE.md) |
 | research/efmw-humanoid-platform-v0.1/README.md | 3301 | [Open](https://github.com/enuminous/papers/blob/main/research/efmw-humanoid-platform-v0.1/README.md) |
 | research/efmw-humanoid-platform-v0.1/SPEC.md | 58273 | [Open](https://github.com/enuminous/papers/blob/main/research/efmw-humanoid-platform-v0.1/SPEC.md) |
+| research/efmw-independent-citations/EFMW-INDEPENDENT-CITATION-REGISTER-001.md | 13908 | [Open](https://github.com/enuminous/papers/blob/main/research/efmw-independent-citations/EFMW-INDEPENDENT-CITATION-REGISTER-001.md) |
 | research/efmw-int-001-pilot-60/PILOT-60-RESULTS.md | 2434 | [Open](https://github.com/enuminous/papers/blob/main/research/efmw-int-001-pilot-60/PILOT-60-RESULTS.md) |
 | research/efmw-int-001-pilot-60/README.md | 2917 | [Open](https://github.com/enuminous/papers/blob/main/research/efmw-int-001-pilot-60/README.md) |
 | research/efmw-stop-001/index.html | 82787 | [Open](https://github.com/enuminous/papers/blob/main/research/efmw-stop-001/index.html) |
@@ -365,6 +371,8 @@
 | research/newkin-epi-001/README.md | 1669 | [Open](https://github.com/enuminous/papers/blob/main/research/newkin-epi-001/README.md) |
 | research/newkin-epi-001/SCHEMA.md | 997 | [Open](https://github.com/enuminous/papers/blob/main/research/newkin-epi-001/SCHEMA.md) |
 | research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md | 15006 | [Open](https://github.com/enuminous/papers/blob/main/research/ORION-EFMW-001-Eight-Point-Witness-Boundary-and-Information-Preserving-Release-2026-12-14.md) |
+| research/orion-framework/ORION-FRAMEWORK-1.0-DISTRIBUTED-FOCALITY-REPRESENTATION-CONTINUATION-2026-12-20.md | 22946 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-framework/ORION-FRAMEWORK-1.0-DISTRIBUTED-FOCALITY-REPRESENTATION-CONTINUATION-2026-12-20.md) |
+| research/orion-framework/ORION-LEAN-FORMALIZATION-MILESTONE-REPORT-2026-12-20.md | 15249 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-framework/ORION-LEAN-FORMALIZATION-MILESTONE-REPORT-2026-12-20.md) |
 | research/orion-lcl-002/PROTOCOL.md | 2293 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-002/PROTOCOL.md) |
 | research/orion-lcl-002/VALIDATION-AUDIT-2026-12-14.md | 5585 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-002/VALIDATION-AUDIT-2026-12-14.md) |
 | research/orion-lcl-003/PROTOCOL.md | 2660 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-003/PROTOCOL.md) |
@@ -375,6 +383,7 @@
 | research/orion-lcl-005/VALIDATION-REPORT.md | 952 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-005/VALIDATION-REPORT.md) |
 | research/orion-lcl-cross-disciplinary-2026-12-14/PROTOCOL.md | 10911 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-cross-disciplinary-2026-12-14/PROTOCOL.md) |
 | research/orion-lcl-cross-disciplinary-2026-12-14/README.md | 696 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-lcl-cross-disciplinary-2026-12-14/README.md) |
+| research/orion-row-298/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md | 2658 | [Open](https://github.com/enuminous/papers/blob/main/research/orion-row-298/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md) |
 | research/physlib-maxwell-zoo-2026-11-16/AMENDMENTS.md | 2565 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/AMENDMENTS.md) |
 | research/physlib-maxwell-zoo-2026-11-16/AUDIT_PLAN.md | 5857 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/AUDIT_PLAN.md) |
 | research/physlib-maxwell-zoo-2026-11-16/FULL_ROSTER.md | 13028 | [Open](https://github.com/enuminous/papers/blob/main/research/physlib-maxwell-zoo-2026-11-16/FULL_ROSTER.md) |
@@ -453,7 +462,7 @@
 | Tokamak-Interim-Report-OPENSTEP-001-005-2026-11-21.md | 30191 | [Open](https://github.com/enuminous/papers/blob/main/Tokamak-Interim-Report-OPENSTEP-001-005-2026-11-21.md) |
 | Tokamak-Native-Stability-and-Reactor-Requirements-OPENSTEP-006-2026-11-22.md | 17474 | [Open](https://github.com/enuminous/papers/blob/main/Tokamak-Native-Stability-and-Reactor-Requirements-OPENSTEP-006-2026-11-22.md) |
 | TORTOISE-KAIROSEED-Independent-Evidence-Ablation-2026-11-08.md | 10720 | [Open](https://github.com/enuminous/papers/blob/main/TORTOISE-KAIROSEED-Independent-Evidence-Ablation-2026-11-08.md) |
-| TOY-289-B-Homological-Persistence-Under-Assimilation-2026-12-20.md | 19588 | [Open](https://github.com/enuminous/papers/blob/main/TOY-289-B-Homological-Persistence-Under-Assimilation-2026-12-20.md) |
+| TOY-289-B-Homological-Persistence-Under-Assimilation-2026-12-20.md | 20726 | [Open](https://github.com/enuminous/papers/blob/main/TOY-289-B-Homological-Persistence-Under-Assimilation-2026-12-20.md) |
 | TRANCHE_IV_THEOREM_REGISTER.md | 2539 | [Open](https://github.com/enuminous/papers/blob/main/TRANCHE_IV_THEOREM_REGISTER.md) |
 | TriSphere-Blueprint-Equation-10-Corrected-2026-11-24.docx | 1737929 | [Open](https://github.com/enuminous/papers/blob/main/TriSphere-Blueprint-Equation-10-Corrected-2026-11-24.docx) |
 | TriSphere-Equation-10-Attracting-Return-Map-2026-11-25.md | 3290 | [Open](https://github.com/enuminous/papers/blob/main/TriSphere-Equation-10-Attracting-Return-Map-2026-11-25.md) |
@@ -491,4 +500,4 @@
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 | YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md | 13569 | [Open](https://github.com/enuminous/papers/blob/main/YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md) |
 
-**Document-like files listed:** 483
+**Document-like files listed:** 492

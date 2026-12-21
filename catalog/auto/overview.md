@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-20T20:11:45+00:00 UTC  
+**Generated:** 2026-12-21T23:07:33+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
 **Discovered:** 193 repositories; 191 complete; 0 stale; 2 incomplete.
-**Inventory:** 146348 files, 9932 documents, 30980 data/result candidates, 120462 reproducibility-source candidates.
+**Inventory:** 146361 files, 9945 documents, 30981 data/result candidates, 120462 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 909 | 483 | 256 | 148 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 918 | 492 | 257 | 148 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [ACS-Framework-Audit](https://github.com/enuminous/ACS-Framework-Audit) | 1227 | 361 | 291 | 404 | COMPLETE | [Files](repos/ACS-Framework-Audit.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
@@ -154,8 +154,8 @@
 | [OpenAI-math](https://github.com/enuminous/OpenAI-math) | 57739 | 3 | 26690 | 57328 | PARTIAL_TRUNCATED | [Files](repos/OpenAI-math.json) |
 | [oph-lab](https://github.com/enuminous/oph-lab) | 150 | 26 | 12 | 74 | COMPLETE | [Files](repos/oph-lab.json) |
 | [Orca](https://github.com/enuminous/Orca) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Orca.json) |
-| [Orion](https://github.com/enuminous/Orion) | 3 | 2 | 0 | 0 | COMPLETE | [Files](repos/Orion.json) |
-| [Orion-Game](https://github.com/enuminous/Orion-Game) | 68 | 21 | 1 | 2 | COMPLETE | [Files](repos/Orion-Game.json) |
+| [Orion](https://github.com/enuminous/Orion) | 4 | 3 | 0 | 0 | COMPLETE | [Files](repos/Orion.json) |
+| [Orion-Game](https://github.com/enuminous/Orion-Game) | 69 | 22 | 1 | 2 | COMPLETE | [Files](repos/Orion-Game.json) |
 | [Oroboros](https://github.com/enuminous/Oroboros) | 39 | 16 | 7 | 10 | COMPLETE | [Files](repos/Oroboros.json) |
 | [Owl](https://github.com/enuminous/Owl) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Owl.json) |
 | [P-NP](https://github.com/enuminous/P-NP) | 17 | 7 | 5 | 4 | COMPLETE | [Files](repos/P-NP.json) |
@@ -184,14 +184,14 @@
 | [Stop](https://github.com/enuminous/Stop) | 22 | 9 | 6 | 7 | COMPLETE | [Files](repos/Stop.json) |
 | [StorySpace](https://github.com/enuminous/StorySpace) | 13 | 8 | 0 | 2 | COMPLETE | [Files](repos/StorySpace.json) |
 | [Termite](https://github.com/enuminous/Termite) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Termite.json) |
-| [The-ORION-Project](https://github.com/enuminous/The-ORION-Project) | 4178 | 2098 | 171 | 231 | COMPLETE | [Files](repos/The-ORION-Project.json) |
+| [The-ORION-Project](https://github.com/enuminous/The-ORION-Project) | 4179 | 2099 | 171 | 231 | COMPLETE | [Files](repos/The-ORION-Project.json) |
 | [Tlonify](https://github.com/enuminous/Tlonify) | 28 | 9 | 20 | 4 | COMPLETE | [Files](repos/Tlonify.json) |
 | [Toast-Cat-Gravity](https://github.com/enuminous/Toast-Cat-Gravity) | 26 | 4 | 1 | 4 | COMPLETE | [Files](repos/Toast-Cat-Gravity.json) |
 | [TOE-001](https://github.com/enuminous/TOE-001) | 38 | 11 | 11 | 18 | COMPLETE | [Files](repos/TOE-001.json) |
 | [Tokamak](https://github.com/enuminous/Tokamak) | 699 | 64 | 669 | 88 | COMPLETE | [Files](repos/Tokamak.json) |
 | [Topology](https://github.com/enuminous/Topology) | 37 | 11 | 11 | 15 | COMPLETE | [Files](repos/Topology.json) |
 | [Tortoise](https://github.com/enuminous/Tortoise) | 77 | 7 | 3 | 10 | COMPLETE | [Files](repos/Tortoise.json) |
-| [trisphere](https://github.com/enuminous/trisphere) | 248 | 53 | 90 | 102 | COMPLETE | [Files](repos/trisphere.json) |
+| [trisphere](https://github.com/enuminous/trisphere) | 249 | 54 | 90 | 102 | COMPLETE | [Files](repos/trisphere.json) |
 | [Turtle](https://github.com/enuminous/Turtle) | 17 | 3 | 2 | 7 | COMPLETE | [Files](repos/Turtle.json) |
 | [Universal-Cognitive-Attractor](https://github.com/enuminous/Universal-Cognitive-Attractor) | 21 | 9 | 5 | 6 | COMPLETE | [Files](repos/Universal-Cognitive-Attractor.json) |
 | [Universe5](https://github.com/enuminous/Universe5) | 5 | 3 | 2 | 1 | COMPLETE | [Files](repos/Universe5.json) |

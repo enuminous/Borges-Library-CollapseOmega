@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "517be02a7c480cb8e54b4d263c147a9ccf5852ec",
+  "tree_sha": "d636f4ec200e512a1a2ab0802e90acbe428d9708",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -506,6 +506,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/CIG-001-Causal-Information-Emergent-Spacetime-2026-12-13.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "CIM-001-Coherent-Individuality-Model-Organizational-Persistence-2026-12-21.md",
+      "blob_sha": "b093f68d5411ab6176bafb384ab6df4c936f2340",
+      "size_bytes": 18981,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/CIM-001-Coherent-Individuality-Model-Organizational-Persistence-2026-12-21.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -3423,8 +3434,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "83766e24343de7a358fe2931b70dc051adad12cd",
-      "size_bytes": 102493,
+      "blob_sha": "761ebb0c68e35b9981fbb9ec0abe38b1e4472a9d",
+      "size_bytes": 104272,
       "kinds": [
         "document",
         "papers_document"
@@ -3441,6 +3452,39 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Relational-Continuity-Ablation-Residue-Framework-Independent-Research-Programme-2026-12-21.md",
+      "blob_sha": "2ec3b09e15ebd175c1315f437e18c49c5787935f",
+      "size_bytes": 20388,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Relational-Continuity-Ablation-Residue-Framework-Independent-Research-Programme-2026-12-21.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/ab-001/AB-001-EXECUTION-LOG-001-GRAY-ENCODING-2026-12-21.md",
+      "blob_sha": "7aeb2964ed598889be3ed96a707fec30af22b230",
+      "size_bytes": 3542,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/ab-001/AB-001-EXECUTION-LOG-001-GRAY-ENCODING-2026-12-21.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/ab-001/AB-001-RESIDUAL-STRUCTURE-AFTER-FRAMEWORK-REMOVAL-2026-12-21.md",
+      "blob_sha": "d3291d8519de030c2f318bf2351920795c81a947",
+      "size_bytes": 13251,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/ab-001/AB-001-RESIDUAL-STRUCTURE-AFTER-FRAMEWORK-REMOVAL-2026-12-21.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -4174,6 +4218,17 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/research/cmb-alignment/verify_recovered.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/consciousness-recognition/CR-001-CONSCIOUSNESS-RECOGNITION-AND-OBSERVATIONAL-EQUIVALENCE-2026-12-21.md",
+      "blob_sha": "0421031149adebb80a1534483c97d1bbb7e9820c",
+      "size_bytes": 14003,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/consciousness-recognition/CR-001-CONSCIOUSNESS-RECOGNITION-AND-OBSERVATIONAL-EQUIVALENCE-2026-12-21.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -5846,6 +5901,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "research/efmw-independent-citations/EFMW-INDEPENDENT-CITATION-REGISTER-001.md",
+      "blob_sha": "14d3e0a5272cc7c92a59ece7ac83c30a5ff6d0e9",
+      "size_bytes": 13908,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/efmw-independent-citations/EFMW-INDEPENDENT-CITATION-REGISTER-001.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "research/efmw-int-001-pilot-60/freeze.json",
       "blob_sha": "296c5387735dffbc4e35a5e24212fd0dfc315ab3",
       "size_bytes": 797,
@@ -7497,6 +7563,29 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "research/orion-framework/ORION-FRAMEWORK-1.0-DISTRIBUTED-FOCALITY-REPRESENTATION-CONTINUATION-2026-12-20.md",
+      "blob_sha": "0203efd3fb07e443d0e2c55fcacd21ef79953c5c",
+      "size_bytes": 22946,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-framework/ORION-FRAMEWORK-1.0-DISTRIBUTED-FOCALITY-REPRESENTATION-CONTINUATION-2026-12-20.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-framework/ORION-LEAN-FORMALIZATION-MILESTONE-REPORT-2026-12-20.md",
+      "blob_sha": "1663c62e49f1c4e1443148b3d4294991c8d3a75b",
+      "size_bytes": 15249,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-framework/ORION-LEAN-FORMALIZATION-MILESTONE-REPORT-2026-12-20.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "research/orion-lcl-002/ORION-LCL-002-RESULTS-2026-12-14.json",
       "blob_sha": "744df55ed0736e27d1c94181f651ff37153e0270",
       "size_bytes": 1960,
@@ -7758,6 +7847,17 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/research/orion-lcl-cross-disciplinary-2026-12-14/tests/test_run_leads.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/orion-row-298/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md",
+      "blob_sha": "00490a776e74d1b576545c43ae6832594076ee3e",
+      "size_bytes": 2658,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/orion-row-298/ROW-298-DIRECTIONAL-BREATH-CONVENTION.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -9242,8 +9342,8 @@
     },
     {
       "path": "TOY-289-B-Homological-Persistence-Under-Assimilation-2026-12-20.md",
-      "blob_sha": "da76b27a9138896a86895c9a0f645c45391a17f1",
-      "size_bytes": 19588,
+      "blob_sha": "38b7acb729e064292b836972ef953c74970d1056",
+      "size_bytes": 20726,
       "kinds": [
         "document",
         "papers_document"

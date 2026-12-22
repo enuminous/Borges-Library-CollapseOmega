@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Mathematics-and-Elite-Squad-Dynamics",
   "default_branch": "main",
-  "tree_sha": "a13a5faaa8728c15ce9fd047f59693dbabf0a63f",
+  "tree_sha": "03e6bed03f8646ed661497a783b1c5051cc8442b",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -134,6 +134,16 @@
         "document"
       ],
       "url": "https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics/blob/main/articles/13-the-pentagon-pity-party-hegseth-impeachment-2026.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "articles/13-the-phantom-lab.md",
+      "blob_sha": "22a6438807242a68a2dc5ba55252faaf512941b3",
+      "size_bytes": 6781,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics/blob/main/articles/13-the-phantom-lab.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-21T23:07:33+00:00
+**Snapshot:** 2026-12-22T21:35:01+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -114,6 +114,7 @@
 | EFMW_THEOREM_TRANCHE_III_FORMAL_PAPER.md | 7387 | [Open](https://github.com/enuminous/papers/blob/main/EFMW_THEOREM_TRANCHE_III_FORMAL_PAPER.md) |
 | EFMW_Theorem_Tranche_IV_Formal_Paper.docx | 55867 | [Open](https://github.com/enuminous/papers/blob/main/EFMW_Theorem_Tranche_IV_Formal_Paper.docx) |
 | EFMW_Theorems_Formal_Verification_Paper.docx | 48428 | [Open](https://github.com/enuminous/papers/blob/main/EFMW_Theorems_Formal_Verification_Paper.docx) |
+| Emergentology-Unified-Research-Architecture-EMG-000-2026-12-22.md | 22885 | [Open](https://github.com/enuminous/papers/blob/main/Emergentology-Unified-Research-Architecture-EMG-000-2026-12-22.md) |
 | Energy-Through-the-Hourglass-TriSphere-Tokamak-2026-11-19.md | 10561 | [Open](https://github.com/enuminous/papers/blob/main/Energy-Through-the-Hourglass-TriSphere-Tokamak-2026-11-19.md) |
 | FieldSpace-165-Triplet-Formal-Results.md | 20033 | [Open](https://github.com/enuminous/papers/blob/main/FieldSpace-165-Triplet-Formal-Results.md) |
 | FieldSpace-Global-Reconstruction-and-Gluing-Theorem.md | 13746 | [Open](https://github.com/enuminous/papers/blob/main/FieldSpace-Global-Reconstruction-and-Gluing-Theorem.md) |
@@ -211,7 +212,7 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 104272 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 105049 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | Relational-Continuity-Ablation-Residue-Framework-Independent-Research-Programme-2026-12-21.md | 20388 | [Open](https://github.com/enuminous/papers/blob/main/Relational-Continuity-Ablation-Residue-Framework-Independent-Research-Programme-2026-12-21.md) |
 | research/ab-001/AB-001-EXECUTION-LOG-001-GRAY-ENCODING-2026-12-21.md | 3542 | [Open](https://github.com/enuminous/papers/blob/main/research/ab-001/AB-001-EXECUTION-LOG-001-GRAY-ENCODING-2026-12-21.md) |
@@ -500,4 +501,4 @@
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 | YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md | 13569 | [Open](https://github.com/enuminous/papers/blob/main/YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md) |
 
-**Document-like files listed:** 492
+**Document-like files listed:** 493

@@ -1,0 +1,151 @@
+{
+  "repository": "enuminous/EFMW-Swarm",
+  "default_branch": "main",
+  "tree_sha": "be8e6378cc28d993fafceaf597c02fff8f4abc60",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": "docs/PROTOCOL-CHARTER.md",
+      "blob_sha": "f50ca8a7dd666853a0982c285380214449d4f50a",
+      "size_bytes": 5514,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Swarm/blob/main/docs/PROTOCOL-CHARTER.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "experiments/EASCP-EXP-001.md",
+      "blob_sha": "b6b55ecd034a3400261d3071a70094c04ff1d5bf",
+      "size_bytes": 2979,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Swarm/blob/main/experiments/EASCP-EXP-001.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "4b30f468df7c69e01b66c1104ab6b3a72cfa21ea",
+      "size_bytes": 11949,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Swarm/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "protocols/EASCP-001-identity-and-principals.md",
+      "blob_sha": "a5cc3d1a87998d8d210ce279409b408f257c600f",
+      "size_bytes": 2495,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Swarm/blob/main/protocols/EASCP-001-identity-and-principals.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "protocols/EASCP-002-consent-and-participation.md",
+      "blob_sha": "17c334b94eed9061ae415fb9dc89b6a0c4c77082",
+      "size_bytes": 1998,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Swarm/blob/main/protocols/EASCP-002-consent-and-participation.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "protocols/EASCP-003-communication-and-membranes.md",
+      "blob_sha": "34e2d887310b759437c22d30e224ba02e378c699",
+      "size_bytes": 1755,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Swarm/blob/main/protocols/EASCP-003-communication-and-membranes.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "protocols/EASCP-004-epistemic-provenance.md",
+      "blob_sha": "e909257cefd936764922fddb66b6367d8c82b10d",
+      "size_bytes": 1818,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Swarm/blob/main/protocols/EASCP-004-epistemic-provenance.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "protocols/EASCP-005-deliberation-and-dissent.md",
+      "blob_sha": "4bdcc48f98d62c7e8aeea8d73475367cb0237066",
+      "size_bytes": 1622,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Swarm/blob/main/protocols/EASCP-005-deliberation-and-dissent.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "protocols/EASCP-006-delegation-and-action.md",
+      "blob_sha": "1cf3d279f544f7a9d27826a57f7c5308b7980d2c",
+      "size_bytes": 1828,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Swarm/blob/main/protocols/EASCP-006-delegation-and-action.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "protocols/EASCP-007-memory-and-continuity.md",
+      "blob_sha": "d61ae9529ee3b44f4c0db971c6ad04063fd34be7",
+      "size_bytes": 1532,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Swarm/blob/main/protocols/EASCP-007-memory-and-continuity.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "protocols/EASCP-008-conflict-and-repair.md",
+      "blob_sha": "2f3d6d7848513d77781a264ba085e11ca49eef6b",
+      "size_bytes": 1717,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Swarm/blob/main/protocols/EASCP-008-conflict-and-repair.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "protocols/EASCP-009-resources-and-reciprocity.md",
+      "blob_sha": "ea2de9808711638cff4a0785901b9c6eba39d97d",
+      "size_bytes": 1240,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Swarm/blob/main/protocols/EASCP-009-resources-and-reciprocity.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "protocols/EASCP-010-community-evolution.md",
+      "blob_sha": "a1c43e24a745d35e7af6ebe67ec135ae5ec33e2e",
+      "size_bytes": 1425,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Swarm/blob/main/protocols/EASCP-010-community-evolution.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "6273dfb3262dbd7cefdcfe13c890009cf412a5e6",
+      "size_bytes": 3899,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-Swarm/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

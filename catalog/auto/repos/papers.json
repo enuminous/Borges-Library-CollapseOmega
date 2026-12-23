@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "bf4a254730ee013b9cc9a49330fd70774614fdea",
+  "tree_sha": "cd34c6b3ddd7d47825f3311889c92c18b05398a1",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -391,6 +391,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "Biological-Emergence-2026-12-23.md",
+      "blob_sha": "4b682532063cd8ae7ccccd02393d9e56eb826923",
+      "size_bytes": 12707,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Biological-Emergence-2026-12-23.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "Bloke-Parallel-Qudit-Sheets-Referee-Report-2026-11-01.md",
       "blob_sha": "621e9f3ca1a8d11f067ca5b858c2ef1174dc97ba",
       "size_bytes": 19715,
@@ -464,6 +475,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "Bubbles.md",
+      "blob_sha": "b0dd3fc8768fb745028a0b2c770ead12a1c9d624",
+      "size_bytes": 38259,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Bubbles.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "C1-GRAV-001-Pulsar-Decay-Positive-Energy-and-Vector-Resonance-2026-12-04.md",
       "blob_sha": "bf74627d4b8bd43013373695ea1669c55a051cdf",
       "size_bytes": 8040,
@@ -483,6 +505,28 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Can-Space-Be-Made-of-Quantum-Connections-2026-11-26.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Case-Zero-Nested-Individuality-Biological-Mechanisms-CZ-002-2026-12-23.md",
+      "blob_sha": "af22a94da029516bdad7d3c7cfe8cf69e9349813",
+      "size_bytes": 30835,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Case-Zero-Nested-Individuality-Biological-Mechanisms-CZ-002-2026-12-23.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Case-Zero-Relational-Identity-CZ-001-2026-12-22.md",
+      "blob_sha": "481e4a55a2ebe19337a8c7431ba03b74b68c67e6",
+      "size_bytes": 23178,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Case-Zero-Relational-Identity-CZ-001-2026-12-22.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -1728,6 +1772,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/EFMW_Theorems_Formal_Verification_Paper.docx",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EIM1-Fallout-at-Monolithic-2026-12-23.md",
+      "blob_sha": "0af1ebaa264ddc9b4e1192e69181a2e0fec6aa1b",
+      "size_bytes": 23934,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EIM1-Fallout-at-Monolithic-2026-12-23.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -3445,8 +3500,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "54cd65211c0779d7682934be8aa0919339acfdf8",
-      "size_bytes": 105049,
+      "blob_sha": "cf2569954f0235b403cf8a533d3b35e39172f06d",
+      "size_bytes": 5627,
       "kinds": [
         "document",
         "papers_document"

@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-22T21:35:01+00:00
+**Snapshot:** 2026-12-23T21:24:23+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -17,10 +17,14 @@
 | archimedes-engine-efmw-paper.md | 9678 | [Open](https://github.com/enuminous/papers/blob/main/archimedes-engine-efmw-paper.md) |
 | ARISTOTLE_156_TOTAL_NOVELTY_AUDIT.md | 28752 | [Open](https://github.com/enuminous/papers/blob/main/ARISTOTLE_156_TOTAL_NOVELTY_AUDIT.md) |
 | Beyond-the-Trace-ROT-009-Exact-Einstein-Source-Obstruction-2026-11-17.md | 21163 | [Open](https://github.com/enuminous/papers/blob/main/Beyond-the-Trace-ROT-009-Exact-Einstein-Source-Obstruction-2026-11-17.md) |
+| Biological-Emergence-2026-12-23.md | 12707 | [Open](https://github.com/enuminous/papers/blob/main/Biological-Emergence-2026-12-23.md) |
 | Bloke-Parallel-Qudit-Sheets-Referee-Report-2026-11-01.md | 19715 | [Open](https://github.com/enuminous/papers/blob/main/Bloke-Parallel-Qudit-Sheets-Referee-Report-2026-11-01.md) |
 | BSD-Three-Prime-Parity-and-Fixed-Invariants.md | 24024 | [Open](https://github.com/enuminous/papers/blob/main/BSD-Three-Prime-Parity-and-Fixed-Invariants.md) |
+| Bubbles.md | 38259 | [Open](https://github.com/enuminous/papers/blob/main/Bubbles.md) |
 | C1-GRAV-001-Pulsar-Decay-Positive-Energy-and-Vector-Resonance-2026-12-04.md | 8040 | [Open](https://github.com/enuminous/papers/blob/main/C1-GRAV-001-Pulsar-Decay-Positive-Energy-and-Vector-Resonance-2026-12-04.md) |
 | Can-Space-Be-Made-of-Quantum-Connections-2026-11-26.md | 15261 | [Open](https://github.com/enuminous/papers/blob/main/Can-Space-Be-Made-of-Quantum-Connections-2026-11-26.md) |
+| Case-Zero-Nested-Individuality-Biological-Mechanisms-CZ-002-2026-12-23.md | 30835 | [Open](https://github.com/enuminous/papers/blob/main/Case-Zero-Nested-Individuality-Biological-Mechanisms-CZ-002-2026-12-23.md) |
+| Case-Zero-Relational-Identity-CZ-001-2026-12-22.md | 23178 | [Open](https://github.com/enuminous/papers/blob/main/Case-Zero-Relational-Identity-CZ-001-2026-12-22.md) |
 | CFSG-Preliminary-Audit-Source-Preflight-and-Rebuild-Status-2026-10-30.md | 18139 | [Open](https://github.com/enuminous/papers/blob/main/CFSG-Preliminary-Audit-Source-Preflight-and-Rebuild-Status-2026-10-30.md) |
 | CIG-001-Causal-Information-Emergent-Spacetime-2026-12-13.md | 22140 | [Open](https://github.com/enuminous/papers/blob/main/CIG-001-Causal-Information-Emergent-Spacetime-2026-12-13.md) |
 | CIM-001-Coherent-Individuality-Model-Organizational-Persistence-2026-12-21.md | 18981 | [Open](https://github.com/enuminous/papers/blob/main/CIM-001-Coherent-Individuality-Model-Organizational-Persistence-2026-12-21.md) |
@@ -114,6 +118,7 @@
 | EFMW_THEOREM_TRANCHE_III_FORMAL_PAPER.md | 7387 | [Open](https://github.com/enuminous/papers/blob/main/EFMW_THEOREM_TRANCHE_III_FORMAL_PAPER.md) |
 | EFMW_Theorem_Tranche_IV_Formal_Paper.docx | 55867 | [Open](https://github.com/enuminous/papers/blob/main/EFMW_Theorem_Tranche_IV_Formal_Paper.docx) |
 | EFMW_Theorems_Formal_Verification_Paper.docx | 48428 | [Open](https://github.com/enuminous/papers/blob/main/EFMW_Theorems_Formal_Verification_Paper.docx) |
+| EIM1-Fallout-at-Monolithic-2026-12-23.md | 23934 | [Open](https://github.com/enuminous/papers/blob/main/EIM1-Fallout-at-Monolithic-2026-12-23.md) |
 | Emergentology-Unified-Research-Architecture-EMG-000-2026-12-22.md | 22885 | [Open](https://github.com/enuminous/papers/blob/main/Emergentology-Unified-Research-Architecture-EMG-000-2026-12-22.md) |
 | Energy-Through-the-Hourglass-TriSphere-Tokamak-2026-11-19.md | 10561 | [Open](https://github.com/enuminous/papers/blob/main/Energy-Through-the-Hourglass-TriSphere-Tokamak-2026-11-19.md) |
 | FieldSpace-165-Triplet-Formal-Results.md | 20033 | [Open](https://github.com/enuminous/papers/blob/main/FieldSpace-165-Triplet-Formal-Results.md) |
@@ -212,7 +217,7 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 105049 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 5627 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | Relational-Continuity-Ablation-Residue-Framework-Independent-Research-Programme-2026-12-21.md | 20388 | [Open](https://github.com/enuminous/papers/blob/main/Relational-Continuity-Ablation-Residue-Framework-Independent-Research-Programme-2026-12-21.md) |
 | research/ab-001/AB-001-EXECUTION-LOG-001-GRAY-ENCODING-2026-12-21.md | 3542 | [Open](https://github.com/enuminous/papers/blob/main/research/ab-001/AB-001-EXECUTION-LOG-001-GRAY-ENCODING-2026-12-21.md) |
@@ -501,4 +506,4 @@
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 | YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md | 13569 | [Open](https://github.com/enuminous/papers/blob/main/YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md) |
 
-**Document-like files listed:** 493
+**Document-like files listed:** 498

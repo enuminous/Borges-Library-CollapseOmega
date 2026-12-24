@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Mathematics-and-Elite-Squad-Dynamics",
   "default_branch": "main",
-  "tree_sha": "03e6bed03f8646ed661497a783b1c5051cc8442b",
+  "tree_sha": "d41d38fc78b29c3bf801b9947a9346f865e302be",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -307,6 +307,16 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "articles/30-maya-long-count-conspiracy-2112-2026-12-24.md",
+      "blob_sha": "bab86021c9290bb7e1205187767cb73da5db1d52",
+      "size_bytes": 11447,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics/blob/main/articles/30-maya-long-count-conspiracy-2112-2026-12-24.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "articles/The Ixian Situation.mp3",
       "blob_sha": "29d0e2c7172e00435566be15f454d11f83978af7",
       "size_bytes": 10352289,
@@ -518,8 +528,8 @@
     },
     {
       "path": "index.html",
-      "blob_sha": "c05aceb4487b8fbee375b2dca5a05ebab861b843",
-      "size_bytes": 58591,
+      "blob_sha": "97d72e1b12bcebc392d68df2292bd553ad0123d3",
+      "size_bytes": 60259,
       "kinds": [
         "document"
       ],
@@ -548,8 +558,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "6bc9c7e9888c485f36960ff520a416e7b643b6d2",
-      "size_bytes": 16739,
+      "blob_sha": "62061ee4e81b5e358375d628a87b25ab1ddfb7b1",
+      "size_bytes": 17525,
       "kinds": [
         "document"
       ],

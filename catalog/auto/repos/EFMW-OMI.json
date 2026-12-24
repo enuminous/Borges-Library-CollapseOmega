@@ -1,0 +1,120 @@
+{
+  "repository": "enuminous/EFMW-OMI",
+  "default_branch": "main",
+  "tree_sha": "f1df50855dd56f5aa4534116c7cafb2638f4fdd8",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": "CoherenceLab/index.html",
+      "blob_sha": "d8165bad973b9827a87909643d483b53400ff5fd",
+      "size_bytes": 8158,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-OMI/blob/main/CoherenceLab/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW_OMI.lean",
+      "blob_sha": "50d1cca2c5d60099ec20ca14eaab20397c74218b",
+      "size_bytes": 114,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW-OMI/blob/main/EFMW_OMI.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW_OMI/Ablation.lean",
+      "blob_sha": "2dfee93d8073f4f3a894e677d569c4f344a6ce7d",
+      "size_bytes": 1144,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW-OMI/blob/main/EFMW_OMI/Ablation.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW_OMI/Conjecture.lean",
+      "blob_sha": "d2b608e311c0060c05f416439a07486fc5fc044d",
+      "size_bytes": 1595,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW-OMI/blob/main/EFMW_OMI/Conjecture.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW_OMI/Core.lean",
+      "blob_sha": "b3f3a8aeaa0a084e26c3adcac4b44dee3dd44654",
+      "size_bytes": 754,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW-OMI/blob/main/EFMW_OMI/Core.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW_OMI/EFMW.lean",
+      "blob_sha": "757b363f6c843ff55c2c9b328c797db2c8d2da25",
+      "size_bytes": 814,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW-OMI/blob/main/EFMW_OMI/EFMW.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW_OMI/OMI.lean",
+      "blob_sha": "5725318a52e8e13d927200a859b49c7a9e624abd",
+      "size_bytes": 892,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW-OMI/blob/main/EFMW_OMI/OMI.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "d8165bad973b9827a87909643d483b53400ff5fd",
+      "size_bytes": 8158,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-OMI/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lakefile.lean",
+      "blob_sha": "bdee05aed8a7b148c3e364ec669d1b567244a94e",
+      "size_bytes": 156,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/EFMW-OMI/blob/main/lakefile.lean",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "lean-toolchain",
+      "blob_sha": "7638861cfca3940d9c33bbe5127a5f5fc24bad3f",
+      "size_bytes": 24,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/EFMW-OMI/blob/main/lean-toolchain",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "e8aa22129eade5f011e8075d7e0f4f6cd90146eb",
+      "size_bytes": 2372,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/EFMW-OMI/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

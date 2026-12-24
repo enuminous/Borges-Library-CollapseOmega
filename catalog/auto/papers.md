@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-23T21:24:23+00:00
+**Snapshot:** 2026-12-24T21:21:30+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -40,6 +40,7 @@
 | ECHOSWARM-001/README.md | 4846 | [Open](https://github.com/enuminous/papers/blob/main/ECHOSWARM-001/README.md) |
 | Efficient_Coding_The_EFMW_System.docx | 16983 | [Open](https://github.com/enuminous/papers/blob/main/Efficient_Coding_The_EFMW_System.docx) |
 | EFMW Neural CA.html | 26068 | [Open](https://github.com/enuminous/papers/blob/main/EFMW%20Neural%20CA.html) |
+| EFMW-256-Direct-Registry-Memory-Addressing-2026-12-23.md | 24991 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-256-Direct-Registry-Memory-Addressing-2026-12-23.md) |
 | EFMW-and-Boardy-Methods-Paper.md | 11103 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-and-Boardy-Methods-Paper.md) |
 | EFMW-Binance-Traceback-Bounded-Public-Evidence-Audit-2026-10-30.md | 19791 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Binance-Traceback-Bounded-Public-Evidence-Audit-2026-10-30.md) |
 | EFMW-BIO-001-Cellular-Memory-Negative-Result.md | 24925 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-BIO-001-Cellular-Memory-Negative-Result.md) |
@@ -99,6 +100,7 @@
 | EFMW-QG-034-Volkov-Wipf-Finite-Spectral-Constant-Correction-2026-11-28.md | 9512 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-QG-034-Volkov-Wipf-Finite-Spectral-Constant-Correction-2026-11-28.md) |
 | EFMW-Quantum-Gravity-Interim-Report-QG-003-013-2026-11-26.md | 15669 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Quantum-Gravity-Interim-Report-QG-003-013-2026-11-26.md) |
 | EFMW-Quantum-Gravity-Microscopic-Constraint-Obstruction-QST-001-QG-030-2026-11-27.md | 34906 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Quantum-Gravity-Microscopic-Constraint-Obstruction-QST-001-QG-030-2026-11-27.md) |
+| EFMW-Recursive-Coherence-Faithful-Closure-2026-12-23.md | 15838 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Recursive-Coherence-Faithful-Closure-2026-12-23.md) |
 | EFMW-Roundtripping-From-Model-Critique-to-Reproducible-Correction-2026-12-06.md | 12905 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Roundtripping-From-Model-Critique-to-Reproducible-Correction-2026-12-06.md) |
 | EFMW-RP-001-Bubble-Memory-Detection-and-Identifiability.md | 34251 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-RP-001-Bubble-Memory-Detection-and-Identifiability.md) |
 | EFMW-Scientific-Validation-Roadmap-2026-11-15.md | 35435 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Scientific-Validation-Roadmap-2026-11-15.md) |
@@ -121,6 +123,7 @@
 | EIM1-Fallout-at-Monolithic-2026-12-23.md | 23934 | [Open](https://github.com/enuminous/papers/blob/main/EIM1-Fallout-at-Monolithic-2026-12-23.md) |
 | Emergentology-Unified-Research-Architecture-EMG-000-2026-12-22.md | 22885 | [Open](https://github.com/enuminous/papers/blob/main/Emergentology-Unified-Research-Architecture-EMG-000-2026-12-22.md) |
 | Energy-Through-the-Hourglass-TriSphere-Tokamak-2026-11-19.md | 10561 | [Open](https://github.com/enuminous/papers/blob/main/Energy-Through-the-Hourglass-TriSphere-Tokamak-2026-11-19.md) |
+| Faithful-Recursive-Closure-Falsification-First-Formalization-2026-12-23.md | 21310 | [Open](https://github.com/enuminous/papers/blob/main/Faithful-Recursive-Closure-Falsification-First-Formalization-2026-12-23.md) |
 | FieldSpace-165-Triplet-Formal-Results.md | 20033 | [Open](https://github.com/enuminous/papers/blob/main/FieldSpace-165-Triplet-Formal-Results.md) |
 | FieldSpace-Global-Reconstruction-and-Gluing-Theorem.md | 13746 | [Open](https://github.com/enuminous/papers/blob/main/FieldSpace-Global-Reconstruction-and-Gluing-Theorem.md) |
 | Five_Experiments_for_Testing_EFMW_Coherence_Monitoring.docx | 49856 | [Open](https://github.com/enuminous/papers/blob/main/Five_Experiments_for_Testing_EFMW_Coherence_Monitoring.docx) |
@@ -196,6 +199,7 @@
 | NN-003-Neutron-Neuron-Bridge-Cross-Scale-Resilience-2026-12-12.md | 26090 | [Open](https://github.com/enuminous/papers/blob/main/NN-003-Neutron-Neuron-Bridge-Cross-Scale-Resilience-2026-12-12.md) |
 | NOVEL-PHYSICAL-LAW-CANDIDATE-REGISTER.md | 20514 | [Open](https://github.com/enuminous/papers/blob/main/NOVEL-PHYSICAL-LAW-CANDIDATE-REGISTER.md) |
 | Observer-Discrepancy-Local-Repair.md | 9682 | [Open](https://github.com/enuminous/papers/blob/main/Observer-Discrepancy-Local-Repair.md) |
+| OM-I-EFMW-Zero-Point-Intersection-Conjecture-2026-12-24.md | 15549 | [Open](https://github.com/enuminous/papers/blob/main/OM-I-EFMW-Zero-Point-Intersection-Conjecture-2026-12-24.md) |
 | On-Introspective-Machines-2026-11-13.md | 25760 | [Open](https://github.com/enuminous/papers/blob/main/On-Introspective-Machines-2026-11-13.md) |
 | On-Mathematical-Beauty-Phi-23-Unfolding-2026-12-13.md | 14893 | [Open](https://github.com/enuminous/papers/blob/main/On-Mathematical-Beauty-Phi-23-Unfolding-2026-12-13.md) |
 | One-Brain-To-Rule-Them-All.md | 5624 | [Open](https://github.com/enuminous/papers/blob/main/One-Brain-To-Rule-Them-All.md) |
@@ -217,7 +221,7 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 5627 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 7751 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | Relational-Continuity-Ablation-Residue-Framework-Independent-Research-Programme-2026-12-21.md | 20388 | [Open](https://github.com/enuminous/papers/blob/main/Relational-Continuity-Ablation-Residue-Framework-Independent-Research-Programme-2026-12-21.md) |
 | research/ab-001/AB-001-EXECUTION-LOG-001-GRAY-ENCODING-2026-12-21.md | 3542 | [Open](https://github.com/enuminous/papers/blob/main/research/ab-001/AB-001-EXECUTION-LOG-001-GRAY-ENCODING-2026-12-21.md) |
@@ -506,4 +510,4 @@
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 | YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md | 13569 | [Open](https://github.com/enuminous/papers/blob/main/YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md) |
 
-**Document-like files listed:** 498
+**Document-like files listed:** 502

@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "cd34c6b3ddd7d47825f3311889c92c18b05398a1",
+  "tree_sha": "593e08420626b385cb12f3fd87158b6f12b5d248",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -806,6 +806,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "EFMW-256-Direct-Registry-Memory-Addressing-2026-12-23.md",
+      "blob_sha": "500b0717ec18b5d7562d7af8d24679f52dd49771",
+      "size_bytes": 24991,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-256-Direct-Registry-Memory-Addressing-2026-12-23.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "EFMW-and-Boardy-Methods-Paper.md",
       "blob_sha": "7a592faeabff0df96546fe43e8e3c0275aaf07f9",
       "size_bytes": 11103,
@@ -1553,6 +1564,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "EFMW-Recursive-Coherence-Faithful-Closure-2026-12-23.md",
+      "blob_sha": "afba6f2069c02409ed567185c3acb81129c75f03",
+      "size_bytes": 15838,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-Recursive-Coherence-Faithful-Closure-2026-12-23.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "EFMW-Roundtripping-From-Model-Critique-to-Reproducible-Correction-2026-12-06.md",
       "blob_sha": "c81927dff0cc85a61c4b02b8e218b434ff375145",
       "size_bytes": 12905,
@@ -1827,6 +1849,17 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/experiments/rb002_orion_mem001.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Faithful-Recursive-Closure-Falsification-First-Formalization-2026-12-23.md",
+      "blob_sha": "fc587cdbfc1f826fa926b5baf6204ff9ff9430f5",
+      "size_bytes": 21310,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Faithful-Recursive-Closure-Falsification-First-Formalization-2026-12-23.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -3114,6 +3147,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "OM-I-EFMW-Zero-Point-Intersection-Conjecture-2026-12-24.md",
+      "blob_sha": "85408a2903b7148b73390f5be60aac5405fbd4d6",
+      "size_bytes": 15549,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/OM-I-EFMW-Zero-Point-Intersection-Conjecture-2026-12-24.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "On-Introspective-Machines-2026-11-13.md",
       "blob_sha": "43ec8c3110371603d495e1cc7675e9c53e86767e",
       "size_bytes": 25760,
@@ -3500,8 +3544,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "cf2569954f0235b403cf8a533d3b35e39172f06d",
-      "size_bytes": 5627,
+      "blob_sha": "1d9aed9a6612cbf02322ad1b12790c40ddf39324",
+      "size_bytes": 7751,
       "kinds": [
         "document",
         "papers_document"

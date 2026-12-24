@@ -1,0 +1,60 @@
+{
+  "repository": "enuminous/pareidoliachain-solfunmeme",
+  "default_branch": "main",
+  "tree_sha": "5749d1067b643aea1ce755b44fb140b92eb014b3",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": "app.js",
+      "blob_sha": "12f3e37aee9c1bfd80a5a28dfe55877e9f3d0893",
+      "size_bytes": 36743,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/pareidoliachain-solfunmeme/blob/main/app.js",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "index.html",
+      "blob_sha": "339d1b8233e51a3273501228809412abd83b1ef2",
+      "size_bytes": 13116,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/pareidoliachain-solfunmeme/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "LICENSE",
+      "blob_sha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+      "size_bytes": 34523,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/pareidoliachain-solfunmeme/blob/main/LICENSE",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "styles.css",
+      "blob_sha": "1263ea1e905b75df4b9b8f4aa90ab4589d72df0a",
+      "size_bytes": 20758,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/pareidoliachain-solfunmeme/blob/main/styles.css",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "theme.css",
+      "blob_sha": "bbebb218ced8cf223a99333dd3d1f1067a95257f",
+      "size_bytes": 387,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/pareidoliachain-solfunmeme/blob/main/theme.css",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

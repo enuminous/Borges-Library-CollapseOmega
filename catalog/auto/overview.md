@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-23T21:24:23+00:00 UTC  
+**Generated:** 2026-12-24T21:21:30+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
-**Discovered:** 194 repositories; 192 complete; 0 stale; 2 incomplete.
-**Inventory:** 146382 files, 9966 documents, 30982 data/result candidates, 120462 reproducibility-source candidates.
+**Discovered:** 196 repositories; 194 complete; 0 stale; 2 incomplete.
+**Inventory:** 146403 files, 9975 documents, 30982 data/result candidates, 120470 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 924 | 498 | 257 | 148 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 928 | 502 | 257 | 148 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [ACS-Framework-Audit](https://github.com/enuminous/ACS-Framework-Audit) | 1227 | 361 | 291 | 404 | COMPLETE | [Files](repos/ACS-Framework-Audit.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
@@ -86,6 +86,7 @@
 | [EFMW-Humanoid](https://github.com/enuminous/EFMW-Humanoid) | 30 | 10 | 0 | 7 | COMPLETE | [Files](repos/EFMW-Humanoid.json) |
 | [EFMW-Lagrangian](https://github.com/enuminous/EFMW-Lagrangian) | 123 | 30 | 35 | 57 | COMPLETE | [Files](repos/EFMW-Lagrangian.json) |
 | [EFMW-Neutron-Star-Glitch-Resonance](https://github.com/enuminous/EFMW-Neutron-Star-Glitch-Resonance) | 21 | 9 | 5 | 4 | COMPLETE | [Files](repos/EFMW-Neutron-Star-Glitch-Resonance.json) |
+| [EFMW-OMI](https://github.com/enuminous/EFMW-OMI) | 11 | 3 | 0 | 7 | COMPLETE | [Files](repos/EFMW-OMI.json) |
 | [EFMW-Physics-Lab](https://github.com/enuminous/EFMW-Physics-Lab) | 7 | 6 | 2 | 0 | COMPLETE | [Files](repos/EFMW-Physics-Lab.json) |
 | [efmw-research-cache](https://github.com/enuminous/efmw-research-cache) | 7 | 2 | 2 | 2 | COMPLETE | [Files](repos/efmw-research-cache.json) |
 | [EFMW-Rule30](https://github.com/enuminous/EFMW-Rule30) | 48 | 6 | 21 | 11 | COMPLETE | [Files](repos/EFMW-Rule30.json) |
@@ -125,7 +126,7 @@
 | [Magpie](https://github.com/enuminous/Magpie) | 15 | 8 | 2 | 5 | COMPLETE | [Files](repos/Magpie.json) |
 | [Mantis](https://github.com/enuminous/Mantis) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Mantis.json) |
 | [math-Sat3](https://github.com/enuminous/math-Sat3) | 6 | 3 | 4 | 0 | COMPLETE | [Files](repos/math-Sat3.json) |
-| [Mathematics-and-Elite-Squad-Dynamics](https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics) | 55 | 35 | 0 | 0 | COMPLETE | [Files](repos/Mathematics-and-Elite-Squad-Dynamics.json) |
+| [Mathematics-and-Elite-Squad-Dynamics](https://github.com/enuminous/Mathematics-and-Elite-Squad-Dynamics) | 56 | 36 | 0 | 0 | COMPLETE | [Files](repos/Mathematics-and-Elite-Squad-Dynamics.json) |
 | [medium](https://github.com/enuminous/medium) | 1103 | 1102 | 82 | 0 | COMPLETE | [Files](repos/medium.json) |
 | [Medium2](https://github.com/enuminous/Medium2) | 1005 | 1004 | 39 | 0 | COMPLETE | [Files](repos/Medium2.json) |
 | [Medium3](https://github.com/enuminous/Medium3) | 311 | 311 | 11 | 0 | COMPLETE | [Files](repos/Medium3.json) |
@@ -160,6 +161,7 @@
 | [Oroboros](https://github.com/enuminous/Oroboros) | 39 | 16 | 7 | 10 | COMPLETE | [Files](repos/Oroboros.json) |
 | [Owl](https://github.com/enuminous/Owl) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Owl.json) |
 | [P-NP](https://github.com/enuminous/P-NP) | 17 | 7 | 5 | 4 | COMPLETE | [Files](repos/P-NP.json) |
+| [pareidoliachain-solfunmeme](https://github.com/enuminous/pareidoliachain-solfunmeme) | 5 | 1 | 0 | 1 | COMPLETE | [Files](repos/pareidoliachain-solfunmeme.json) |
 | [Peace](https://github.com/enuminous/Peace) | 39 | 13 | 24 | 5 | COMPLETE | [Files](repos/Peace.json) |
 | [Pegasus](https://github.com/enuminous/Pegasus) | 21 | 6 | 5 | 5 | COMPLETE | [Files](repos/Pegasus.json) |
 | [Penguin](https://github.com/enuminous/Penguin) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Penguin.json) |

@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-23T21:24:23+00:00",
+  "generated_at_utc": "2026-12-24T21:21:30+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
-  "repositories_found": 194,
-  "complete_repositories": 192,
+  "repositories_found": 196,
+  "complete_repositories": 194,
   "stale_repositories": 0,
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9966,
-    "papers_document": 498,
+    "document": 9975,
+    "papers_document": 502,
     "data_or_result": 30982,
-    "reproducibility_source": 120462,
+    "reproducibility_source": 120470,
     "media": 2119,
-    "other": 11355,
-    "files": 146382
+    "other": 11359,
+    "files": 146403
   },
   "errors": [
     {
@@ -34,11 +34,11 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "cd34c6b3ddd7d47825f3311889c92c18b05398a1",
-      "files": 924,
+      "tree_sha": "593e08420626b385cb12f3fd87158b6f12b5d248",
+      "files": 928,
       "counts": {
-        "document": 498,
-        "papers_document": 498,
+        "document": 502,
+        "papers_document": 502,
         "data_or_result": 257,
         "reproducibility_source": 148,
         "media": 11,
@@ -566,7 +566,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "106d68edb5359f3331c6fcdb06388415645e2915",
+      "tree_sha": "ea7115cc995ea7fe8aa64e985d5c7244ce93ea29",
       "files": 20,
       "counts": {
         "document": 10,
@@ -1456,6 +1456,25 @@
       "archived": false
     },
     {
+      "name": "EFMW-OMI",
+      "repository": "enuminous/EFMW-OMI",
+      "default_branch": "main",
+      "tree_sha": "f1df50855dd56f5aa4534116c7cafb2638f4fdd8",
+      "files": 11,
+      "counts": {
+        "document": 3,
+        "papers_document": 0,
+        "data_or_result": 0,
+        "reproducibility_source": 7,
+        "media": 0,
+        "other": 1
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/EFMW-OMI.json",
+      "fork": false,
+      "archived": false
+    },
+    {
       "name": "EFMW-Physics-Lab",
       "repository": "enuminous/EFMW-Physics-Lab",
       "default_branch": "main",
@@ -2200,10 +2219,10 @@
       "name": "Mathematics-and-Elite-Squad-Dynamics",
       "repository": "enuminous/Mathematics-and-Elite-Squad-Dynamics",
       "default_branch": "main",
-      "tree_sha": "03e6bed03f8646ed661497a783b1c5051cc8442b",
-      "files": 55,
+      "tree_sha": "d41d38fc78b29c3bf801b9947a9346f865e302be",
+      "files": 56,
       "counts": {
-        "document": 35,
+        "document": 36,
         "papers_document": 0,
         "data_or_result": 0,
         "reproducibility_source": 0,
@@ -2859,6 +2878,25 @@
       "status": "COMPLETE",
       "inventory": "repos/P-NP.json",
       "fork": false,
+      "archived": false
+    },
+    {
+      "name": "pareidoliachain-solfunmeme",
+      "repository": "enuminous/pareidoliachain-solfunmeme",
+      "default_branch": "main",
+      "tree_sha": "5749d1067b643aea1ce755b44fb140b92eb014b3",
+      "files": 5,
+      "counts": {
+        "document": 1,
+        "papers_document": 0,
+        "data_or_result": 0,
+        "reproducibility_source": 1,
+        "media": 0,
+        "other": 3
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/pareidoliachain-solfunmeme.json",
+      "fork": true,
       "archived": false
     },
     {

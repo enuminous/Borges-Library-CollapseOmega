@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-24T21:21:30+00:00",
+  "generated_at_utc": "2026-12-25T21:23:29+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
@@ -566,7 +566,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "ea7115cc995ea7fe8aa64e985d5c7244ce93ea29",
+      "tree_sha": "5205915d295291b05ae6f562d777293d5aca9b29",
       "files": 20,
       "counts": {
         "document": 10,

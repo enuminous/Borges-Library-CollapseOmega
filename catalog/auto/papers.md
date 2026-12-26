@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-25T21:23:29+00:00
+**Snapshot:** 2026-12-26T20:12:43+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -32,6 +32,9 @@
 | CLAUDE-EFMW-EXP-001.md | 16065 | [Open](https://github.com/enuminous/papers/blob/main/CLAUDE-EFMW-EXP-001.md) |
 | Cognitive-Physics-Series-I/environment.txt | 56 | [Open](https://github.com/enuminous/papers/blob/main/Cognitive-Physics-Series-I/environment.txt) |
 | Cognitive-Physics-Series-I/README.md | 1389 | [Open](https://github.com/enuminous/papers/blob/main/Cognitive-Physics-Series-I/README.md) |
+| Coscentienti-Against-Chance-Falsification-First-Statistical-Test-2026-12-26.md | 14594 | [Open](https://github.com/enuminous/papers/blob/main/Coscentienti-Against-Chance-Falsification-First-Statistical-Test-2026-12-26.md) |
+| Coscentienti-Complete-Research-Program-2026-12-26.md | 21436 | [Open](https://github.com/enuminous/papers/blob/main/Coscentienti-Complete-Research-Program-2026-12-26.md) |
+| Coscentienti-Synthetic-Ablation-Pilot-2026-12-26.md | 4562 | [Open](https://github.com/enuminous/papers/blob/main/Coscentienti-Synthetic-Ablation-Pilot-2026-12-26.md) |
 | Credits.md | 4988 | [Open](https://github.com/enuminous/papers/blob/main/Credits.md) |
 | DEVS2-Protocol.md | 5163 | [Open](https://github.com/enuminous/papers/blob/main/DEVS2-Protocol.md) |
 | Devs2.0-EFMW.md | 17276 | [Open](https://github.com/enuminous/papers/blob/main/Devs2.0-EFMW.md) |
@@ -121,6 +124,7 @@
 | EFMW_Theorem_Tranche_IV_Formal_Paper.docx | 55867 | [Open](https://github.com/enuminous/papers/blob/main/EFMW_Theorem_Tranche_IV_Formal_Paper.docx) |
 | EFMW_Theorems_Formal_Verification_Paper.docx | 48428 | [Open](https://github.com/enuminous/papers/blob/main/EFMW_Theorems_Formal_Verification_Paper.docx) |
 | EIM1-Fallout-at-Monolithic-2026-12-23.md | 23934 | [Open](https://github.com/enuminous/papers/blob/main/EIM1-Fallout-at-Monolithic-2026-12-23.md) |
+| Emergent-Interiority-in-AGI-Systems-EFMW-2026-12-26.md | 19576 | [Open](https://github.com/enuminous/papers/blob/main/Emergent-Interiority-in-AGI-Systems-EFMW-2026-12-26.md) |
 | Emergentology-Unified-Research-Architecture-EMG-000-2026-12-22.md | 22885 | [Open](https://github.com/enuminous/papers/blob/main/Emergentology-Unified-Research-Architecture-EMG-000-2026-12-22.md) |
 | Energy-Through-the-Hourglass-TriSphere-Tokamak-2026-11-19.md | 10561 | [Open](https://github.com/enuminous/papers/blob/main/Energy-Through-the-Hourglass-TriSphere-Tokamak-2026-11-19.md) |
 | Faithful-Recursive-Closure-Falsification-First-Formalization-2026-12-23.md | 21310 | [Open](https://github.com/enuminous/papers/blob/main/Faithful-Recursive-Closure-Falsification-First-Formalization-2026-12-23.md) |
@@ -163,7 +167,7 @@
 | Ignorance-Extraction-Engine-Round-7-Degenerate-Scalar-Blocks-and-PSD-Boundary-2026-12-12.md | 4828 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-7-Degenerate-Scalar-Blocks-and-PSD-Boundary-2026-12-12.md) |
 | Ignorance-Extraction-Engine-Round-8-Singular-Block-Compatibility-Generalized-Schur-2026-12-13.md | 5929 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-8-Singular-Block-Compatibility-Generalized-Schur-2026-12-13.md) |
 | Ignorance-Extraction-Engine-Round-9-Nullspace-Compatibility-Exact-Rational-Tests-2026-12-13.md | 6816 | [Open](https://github.com/enuminous/papers/blob/main/Ignorance-Extraction-Engine-Round-9-Nullspace-Compatibility-Exact-Rational-Tests-2026-12-13.md) |
-| index.html | 53740 | [Open](https://github.com/enuminous/papers/blob/main/index.html) |
+| index.html | 54483 | [Open](https://github.com/enuminous/papers/blob/main/index.html) |
 | IST-001-Deriving-Informational-Stress-from-Covariant-Memory-and-Reservoir-Models-2026-11-09.md | 10938 | [Open](https://github.com/enuminous/papers/blob/main/IST-001-Deriving-Informational-Stress-from-Covariant-Memory-and-Reservoir-Models-2026-11-09.md) |
 | IST-FAM-001-Referee-Review-and-Spectral-Novelty-Audit-2026-11-09.md | 21247 | [Open](https://github.com/enuminous/papers/blob/main/IST-FAM-001-Referee-Review-and-Spectral-Novelty-Audit-2026-11-09.md) |
 | labs/megaspeed/README.md | 8080 | [Open](https://github.com/enuminous/papers/blob/main/labs/megaspeed/README.md) |
@@ -211,6 +215,7 @@
 | ORION-MMP-003-Access-Cost-and-Nonlinear-Representation-Traps-2026-12-03.md | 17199 | [Open](https://github.com/enuminous/papers/blob/main/ORION-MMP-003-Access-Cost-and-Nonlinear-Representation-Traps-2026-12-03.md) |
 | ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md | 21775 | [Open](https://github.com/enuminous/papers/blob/main/ORION-SD-002-Binary-Quaternary-Valve-Equivalence-2026-12-02.md) |
 | ORION-SD-002-evidence/requirements.txt | 16 | [Open](https://github.com/enuminous/papers/blob/main/ORION-SD-002-evidence/requirements.txt) |
+| ORION-UIAR-Filter-Membrane-Flow-Hinged-Geometry-Architecture-Record-2026-12-26.md | 18796 | [Open](https://github.com/enuminous/papers/blob/main/ORION-UIAR-Filter-Membrane-Flow-Hinged-Geometry-Architecture-Record-2026-12-26.md) |
 | Peddling-AI-Fear-How-CNN-Is-Dropping-The-Ball-2026-12-12.md | 12987 | [Open](https://github.com/enuminous/papers/blob/main/Peddling-AI-Fear-How-CNN-Is-Dropping-The-Ball-2026-12-12.md) |
 | Physlib-Maxwell-Full-Zoo-Audit-2026-11-16.md | 15082 | [Open](https://github.com/enuminous/papers/blob/main/Physlib-Maxwell-Full-Zoo-Audit-2026-11-16.md) |
 | QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md | 5698 | [Open](https://github.com/enuminous/papers/blob/main/QG-037-042-Semiclassical-Closure-and-Underdetermination-2026-11-29.md) |
@@ -221,7 +226,7 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 7751 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 10663 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | Relational-Continuity-Ablation-Residue-Framework-Independent-Research-Programme-2026-12-21.md | 20388 | [Open](https://github.com/enuminous/papers/blob/main/Relational-Continuity-Ablation-Residue-Framework-Independent-Research-Programme-2026-12-21.md) |
 | research/ab-001/AB-001-EXECUTION-LOG-001-GRAY-ENCODING-2026-12-21.md | 3542 | [Open](https://github.com/enuminous/papers/blob/main/research/ab-001/AB-001-EXECUTION-LOG-001-GRAY-ENCODING-2026-12-21.md) |
@@ -510,4 +515,4 @@
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 | YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md | 13569 | [Open](https://github.com/enuminous/papers/blob/main/YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md) |
 
-**Document-like files listed:** 502
+**Document-like files listed:** 507

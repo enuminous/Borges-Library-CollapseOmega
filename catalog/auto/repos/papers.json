@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "593e08420626b385cb12f3fd87158b6f12b5d248",
+  "tree_sha": "e20749fa48e503b8eb777e8e5a76afedbbb66423",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -635,6 +635,39 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Cognitive-Physics-Series-I/run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Coscentienti-Against-Chance-Falsification-First-Statistical-Test-2026-12-26.md",
+      "blob_sha": "2cb535c1028b44cb1daf799bd667c2efd1fb437c",
+      "size_bytes": 14594,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Coscentienti-Against-Chance-Falsification-First-Statistical-Test-2026-12-26.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Coscentienti-Complete-Research-Program-2026-12-26.md",
+      "blob_sha": "6fee3798e74664accd25814dee495ae62ea0a019",
+      "size_bytes": 21436,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Coscentienti-Complete-Research-Program-2026-12-26.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Coscentienti-Synthetic-Ablation-Pilot-2026-12-26.md",
+      "blob_sha": "aecb1551353fa432e85d0a4ecb454b3a2cea146e",
+      "size_bytes": 4562,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Coscentienti-Synthetic-Ablation-Pilot-2026-12-26.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -1808,6 +1841,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "Emergent-Interiority-in-AGI-Systems-EFMW-2026-12-26.md",
+      "blob_sha": "5853b8488cc93bda927ae34eb30a201895f3738a",
+      "size_bytes": 19576,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Emergent-Interiority-in-AGI-Systems-EFMW-2026-12-26.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "Emergentology-Unified-Research-Architecture-EMG-000-2026-12-22.md",
       "blob_sha": "a602a1f50ad6642a3ca7a37cd39de148e7a2d96e",
       "size_bytes": 22885,
@@ -2714,8 +2758,8 @@
     },
     {
       "path": "index.html",
-      "blob_sha": "60ad6f7edde21ad53998a0d429cbd12750d2e993",
-      "size_bytes": 53740,
+      "blob_sha": "f35f26d9ac3a07dad2716610187284f2f3f6991f",
+      "size_bytes": 54483,
       "kinds": [
         "document",
         "papers_document"
@@ -3332,6 +3376,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "ORION-UIAR-Filter-Membrane-Flow-Hinged-Geometry-Architecture-Record-2026-12-26.md",
+      "blob_sha": "e51ad21aa83bd48604a5334bc6f5eed2759a25ff",
+      "size_bytes": 18796,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/ORION-UIAR-Filter-Membrane-Flow-Hinged-Geometry-Architecture-Record-2026-12-26.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "Peddling-AI-Fear-How-CNN-Is-Dropping-The-Ball-2026-12-12.md",
       "blob_sha": "6bbcefc4818627384f122c365df9b8f4b9ccaf1c",
       "size_bytes": 12987,
@@ -3544,8 +3599,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "1d9aed9a6612cbf02322ad1b12790c40ddf39324",
-      "size_bytes": 7751,
+      "blob_sha": "e280979e04c1fd1416ae0757b377726f4f2f0a9f",
+      "size_bytes": 10663,
       "kinds": [
         "document",
         "papers_document"

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-25T21:23:29+00:00",
+  "generated_at_utc": "2026-12-26T20:12:43+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
@@ -11,13 +11,13 @@
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 9975,
-    "papers_document": 502,
+    "document": 9996,
+    "papers_document": 507,
     "data_or_result": 30982,
-    "reproducibility_source": 120470,
+    "reproducibility_source": 120471,
     "media": 2119,
-    "other": 11359,
-    "files": 146403
+    "other": 11360,
+    "files": 146426
   },
   "errors": [
     {
@@ -34,11 +34,11 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "593e08420626b385cb12f3fd87158b6f12b5d248",
-      "files": 928,
+      "tree_sha": "e20749fa48e503b8eb777e8e5a76afedbbb66423",
+      "files": 933,
       "counts": {
-        "document": 502,
-        "papers_document": 502,
+        "document": 507,
+        "papers_document": 507,
         "data_or_result": 257,
         "reproducibility_source": 148,
         "media": 11,
@@ -566,7 +566,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "5205915d295291b05ae6f562d777293d5aca9b29",
+      "tree_sha": "f2ac4e2b418c9de689853a324486d2eb1b889a40",
       "files": 20,
       "counts": {
         "document": 10,
@@ -3150,15 +3150,15 @@
       "name": "Rotation",
       "repository": "enuminous/Rotation",
       "default_branch": "main",
-      "tree_sha": "85d597a66db467eb7f080eeb750bc4212e099f50",
-      "files": 64,
+      "tree_sha": "5028a6751e389916daef0bcc6ad3fbae7f06121c",
+      "files": 82,
       "counts": {
-        "document": 31,
+        "document": 47,
         "papers_document": 0,
         "data_or_result": 15,
-        "reproducibility_source": 19,
+        "reproducibility_source": 20,
         "media": 0,
-        "other": 9
+        "other": 10
       },
       "status": "COMPLETE",
       "inventory": "repos/Rotation.json",

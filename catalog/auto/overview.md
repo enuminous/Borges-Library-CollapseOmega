@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-25T21:23:29+00:00 UTC  
+**Generated:** 2026-12-26T20:12:43+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
 **Discovered:** 196 repositories; 194 complete; 0 stale; 2 incomplete.
-**Inventory:** 146403 files, 9975 documents, 30982 data/result candidates, 120470 reproducibility-source candidates.
+**Inventory:** 146426 files, 9996 documents, 30982 data/result candidates, 120471 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 928 | 502 | 257 | 148 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 933 | 507 | 257 | 148 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [ACS-Framework-Audit](https://github.com/enuminous/ACS-Framework-Audit) | 1227 | 361 | 291 | 404 | COMPLETE | [Files](repos/ACS-Framework-Audit.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
@@ -175,7 +175,7 @@
 | [Raven](https://github.com/enuminous/Raven) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Raven.json) |
 | [Research-Program](https://github.com/enuminous/Research-Program) | 8 | 5 | 0 | 2 | COMPLETE | [Files](repos/Research-Program.json) |
 | [Rhino](https://github.com/enuminous/Rhino) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Rhino.json) |
-| [Rotation](https://github.com/enuminous/Rotation) | 64 | 31 | 15 | 19 | COMPLETE | [Files](repos/Rotation.json) |
+| [Rotation](https://github.com/enuminous/Rotation) | 82 | 47 | 15 | 20 | COMPLETE | [Files](repos/Rotation.json) |
 | [RSI](https://github.com/enuminous/RSI) | 47 | 16 | 8 | 10 | COMPLETE | [Files](repos/RSI.json) |
 | [Salmon](https://github.com/enuminous/Salmon) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Salmon.json) |
 | [SAM](https://github.com/enuminous/SAM) | 35 | 11 | 18 | 13 | COMPLETE | [Files](repos/SAM.json) |

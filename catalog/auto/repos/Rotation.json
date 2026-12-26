@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Rotation",
   "default_branch": "main",
-  "tree_sha": "85d597a66db467eb7f080eeb750bc4212e099f50",
+  "tree_sha": "5028a6751e389916daef0bcc6ad3fbae7f06121c",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -249,12 +249,192 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "23d5041770e151558975088eb1b692f03b53eb08",
-      "size_bytes": 21299,
+      "blob_sha": "4cf39761bc4666e9cb9c54dbe92b37ebe992c8e2",
+      "size_bytes": 21989,
       "kinds": [
         "document"
       ],
       "url": "https://github.com/enuminous/Rotation/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/a0-boundary/A0-001-BOUNDARY-DEFINITIONS.md",
+      "blob_sha": "24316e31be75af848971513f8fd60573eb472223",
+      "size_bytes": 2926,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/a0-boundary/A0-001-BOUNDARY-DEFINITIONS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/a0-boundary/A0-002-INTERPOLATION-CROSSWALK.md",
+      "blob_sha": "027f5d1f89e0969d1c9ad67f3c6681a1f03975b8",
+      "size_bytes": 2727,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/a0-boundary/A0-002-INTERPOLATION-CROSSWALK.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/a0-boundary/A0-003-SPARC-TEST-PROTOCOL.md",
+      "blob_sha": "ade83c36d5043d7a1d1c60c82238b5a4abaf40c1",
+      "size_bytes": 3706,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/a0-boundary/A0-003-SPARC-TEST-PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/a0-boundary/A0-004-ENVIRONMENT-UNIVERSALITY.md",
+      "blob_sha": "8d5392f86e0f3e87496bc9c618fb4b449e2f541e",
+      "size_bytes": 3030,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/a0-boundary/A0-004-ENVIRONMENT-UNIVERSALITY.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/a0-boundary/A0-005-INDEPENDENT-CONSTRAINTS.md",
+      "blob_sha": "6c74ee197a0928cb3ca9cb05c64ab0d6e8cda312",
+      "size_bytes": 3150,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/a0-boundary/A0-005-INDEPENDENT-CONSTRAINTS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/a0-boundary/A0-006-MONOLITHIC-CROSSWALK.md",
+      "blob_sha": "e73e8942119a5c8621899e911304ae0077719c59",
+      "size_bytes": 3730,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/a0-boundary/A0-006-MONOLITHIC-CROSSWALK.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/a0-boundary/A0-BOUNDARY-007-15-GALAXY-SURVEY.md",
+      "blob_sha": "706a693fa6f1900d61f239fa47dbfe877f23ae5d",
+      "size_bytes": 5243,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/a0-boundary/A0-BOUNDARY-007-15-GALAXY-SURVEY.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/a0-boundary/A0-BOUNDARY-007-input-manifest.json",
+      "blob_sha": "f14bc9309c2f3eeebfe1c3a7d7f2489050d55d45",
+      "size_bytes": 2225,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/a0-boundary/A0-BOUNDARY-007-input-manifest.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/a0-boundary/a0_sparc_pilot.py",
+      "blob_sha": "3ee75a5fe3245ea37d944e6eda2329ff618bc3be",
+      "size_bytes": 6073,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/a0-boundary/a0_sparc_pilot.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/a0-boundary/README.md",
+      "blob_sha": "e7aae70e65ac8a835da49ab6cc5b5c27aa7e6ec3",
+      "size_bytes": 5425,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/a0-boundary/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/a0-boundary/requirements.txt",
+      "blob_sha": "bf5789a5c6af45eace12349b6aee8e739b8f4687",
+      "size_bytes": 54,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/a0-boundary/requirements.txt",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/external/holder/HOLDER-001-PROVENANCE.md",
+      "blob_sha": "4e8172d901baed47fe650ef000a8e09269967203",
+      "size_bytes": 3498,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/external/holder/HOLDER-001-PROVENANCE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/external/holder/HOLDER-002-GALAXY-LAW-CROSSWALK.md",
+      "blob_sha": "fc02e66387a9c8df322c45ef1022ff01a9abd3fb",
+      "size_bytes": 4878,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/external/holder/HOLDER-002-GALAXY-LAW-CROSSWALK.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/external/holder/HOLDER-003-HANDEDNESS-COUNTERROTATION.md",
+      "blob_sha": "52a096b0167b1ccfb5186d9b82a768effd913db7",
+      "size_bytes": 4310,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/external/holder/HOLDER-003-HANDEDNESS-COUNTERROTATION.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/external/holder/HOLDER-004-TORSION-VORTICITY-BRIDGE.md",
+      "blob_sha": "4b98656e3333394f25c34b6f21d0c77dbf69c795",
+      "size_bytes": 4086,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/external/holder/HOLDER-004-TORSION-VORTICITY-BRIDGE.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/external/holder/HOLDER-005-LENSING-MULTISCALE-CONSTRAINTS.md",
+      "blob_sha": "09b93affad7ca54f1b354c05161cee93604e1378",
+      "size_bytes": 4457,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/external/holder/HOLDER-005-LENSING-MULTISCALE-CONSTRAINTS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/external/holder/HOLDER-006-REPRODUCIBILITY-REVIEW.md",
+      "blob_sha": "cb00423d9eb48fe2864979e760ec1fa7d1b00740",
+      "size_bytes": 4444,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/external/holder/HOLDER-006-REPRODUCIBILITY-REVIEW.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/external/holder/README.md",
+      "blob_sha": "43b0749140692ec38220ddbd9e2fc63eb5806a5c",
+      "size_bytes": 2598,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Rotation/blob/main/research/external/holder/README.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

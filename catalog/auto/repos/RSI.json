@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/RSI",
   "default_branch": "main",
-  "tree_sha": "93a3032dd639ede3ec8adb8e83db88bb50a5772b",
+  "tree_sha": "f3cdcf22644fa4497dce302d48f4dc7131b7a50e",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -87,6 +87,16 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "docs/case-zero-rsi-implementation-roadmap.md",
+      "blob_sha": "745af95eaa8b0c09ef6100a756d58ddec7c66684",
+      "size_bytes": 3134,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/docs/case-zero-rsi-implementation-roadmap.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "docs/evidence-ledger.json",
       "blob_sha": "e7c9cf37aafe6a87ee48914e20ee654c4b810cd0",
       "size_bytes": 2275,
@@ -118,6 +128,16 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "docs/identity-invariant-rsi.md",
+      "blob_sha": "63dfbfc8f2afd1ab64fac84171b44bf814413fae",
+      "size_bytes": 7646,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/docs/identity-invariant-rsi.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "docs/limitations.md",
       "blob_sha": "31bb9b011bbe564ef633e218f8285ab0092b82e2",
       "size_bytes": 2403,
@@ -125,6 +145,17 @@
         "document"
       ],
       "url": "https://github.com/enuminous/RSI/blob/main/docs/limitations.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/om1-residual-zero-audit-gate.md",
+      "blob_sha": "c6afe3da1e88efdee6b45816415e61d246683411",
+      "size_bytes": 4734,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/docs/om1-residual-zero-audit-gate.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -350,8 +381,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "3597ae5cf91339993278a0f1b6315061237d682e",
-      "size_bytes": 7550,
+      "blob_sha": "ef5f867ad588fd559d8b8783993469f94c68fd6b",
+      "size_bytes": 10238,
       "kinds": [
         "document"
       ],

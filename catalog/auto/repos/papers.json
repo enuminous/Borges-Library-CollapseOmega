@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "e20749fa48e503b8eb777e8e5a76afedbbb66423",
+  "tree_sha": "133621dc9fea148ae1dc6034192448cb56ded8f0",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -635,6 +635,17 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Cognitive-Physics-Series-I/run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "COLLAPSE-IDENTIFIABILITY-001-Non-Identifiability-Loss-Minimizers-2026-12-27.md",
+      "blob_sha": "f31eb90f5d40797a0c88cf05e4b9f08517a8a1d9",
+      "size_bytes": 14665,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/COLLAPSE-IDENTIFIABILITY-001-Non-Identifiability-Loss-Minimizers-2026-12-27.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -2758,8 +2769,8 @@
     },
     {
       "path": "index.html",
-      "blob_sha": "f35f26d9ac3a07dad2716610187284f2f3f6991f",
-      "size_bytes": 54483,
+      "blob_sha": "e784b9cc6c2eff0281ad9afb9ded3ce432e64652",
+      "size_bytes": 56161,
       "kinds": [
         "document",
         "papers_document"
@@ -3031,6 +3042,18 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/MONOLITHIC-STATEMENT-AI-Cryptography-and-Mathematical-Assurance-2026-12-05.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Monolithic-Zoo-Audit-IT3-Topological-Periodic-Matrix-2026-12-26.md",
+      "blob_sha": "1bf0d7905813a0c52c5609d27a0e1d177b685ccd",
+      "size_bytes": 35720,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Monolithic-Zoo-Audit-IT3-Topological-Periodic-Matrix-2026-12-26.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -3599,8 +3622,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "e280979e04c1fd1416ae0757b377726f4f2f0a9f",
-      "size_bytes": 10663,
+      "blob_sha": "33ec61a74a675ad663fe208f0137f27f540b96a9",
+      "size_bytes": 13419,
       "kinds": [
         "document",
         "papers_document"
@@ -3617,6 +3640,40 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Recursive-Transformational-Function-EFMW-2026-12-27.md",
+      "blob_sha": "113a4900d64d318b5f5a2a877f5c8f4c67157cfd",
+      "size_bytes": 20879,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Recursive-Transformational-Function-EFMW-2026-12-27.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "RED-QUEEN-001-Capacity-Normalization-Semantic-Preservation-2026-12-26.md",
+      "blob_sha": "a416e42bc44fa19cfaed91820581a0e5a69e35af",
+      "size_bytes": 12041,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/RED-QUEEN-001-Capacity-Normalization-Semantic-Preservation-2026-12-26.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Referee-Report-Logvinovich-Yang-Mills-RoundSquare-2026-12-26.md",
+      "blob_sha": "5afd6b18521bb5e95a51a2d7037e81fb82c7779c",
+      "size_bytes": 19080,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Referee-Report-Logvinovich-Yang-Mills-RoundSquare-2026-12-26.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -9117,6 +9174,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Self-Replicating-Prompt-Injections-Coherence-Parasites.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "Ship-of-Theseus-and-Interiority-Calculations-EFMW-2026-12-26.md",
+      "blob_sha": "e391513823bca5cff03d60d625cf087508efb6ca",
+      "size_bytes": 31269,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Ship-of-Theseus-and-Interiority-Calculations-EFMW-2026-12-26.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

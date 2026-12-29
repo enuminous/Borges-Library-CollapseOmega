@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "3af8ad3e561985de00d069d123b81748d85ee94b",
+  "tree_sha": "aec8b96974c7195a8ef671e7ea8e81705badd727",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -8719,6 +8719,18 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/research/toy-289-b/toy289b_bookkeeping.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "research/Umber-Finch-PEACHES-Desktop-AI-Consent-Analysis-2026-12-29.md",
+      "blob_sha": "b92ec8df347529a963775f6ddf035b5b1bc66b01",
+      "size_bytes": 15669,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/research/Umber-Finch-PEACHES-Desktop-AI-Consent-Analysis-2026-12-29.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

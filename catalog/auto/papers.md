@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-29T00:40:53+00:00
+**Snapshot:** 2026-12-29T22:16:41+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -430,6 +430,7 @@
 | research/rsi-abstention-trap/PROPOSED-GATE.md | 7621 | [Open](https://github.com/enuminous/papers/blob/main/research/rsi-abstention-trap/PROPOSED-GATE.md) |
 | research/rsi-abstention-trap/README.md | 2459 | [Open](https://github.com/enuminous/papers/blob/main/research/rsi-abstention-trap/README.md) |
 | research/sync-71113/README.md | 4452 | [Open](https://github.com/enuminous/papers/blob/main/research/sync-71113/README.md) |
+| research/Umber-Finch-PEACHES-Desktop-AI-Consent-Analysis-2026-12-29.md | 15669 | [Open](https://github.com/enuminous/papers/blob/main/research/Umber-Finch-PEACHES-Desktop-AI-Consent-Analysis-2026-12-29.md) |
 | research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_B-TIER-REVISION-2-2026-12-15.md | 55200 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_B-TIER-REVISION-2-2026-12-15.md) |
 | research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_ZOO_AUDIT_2026-12-15.md | 18429 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/OBSERVATORY_STATIONARY_SCALAR_PAIR_ZOO_AUDIT_2026-12-15.md) |
 | research/unity-001/phase-1/conventions.md | 2903 | [Open](https://github.com/enuminous/papers/blob/main/research/unity-001/phase-1/conventions.md) |
@@ -531,4 +532,4 @@
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 | YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md | 13569 | [Open](https://github.com/enuminous/papers/blob/main/YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md) |
 
-**Document-like files listed:** 523
+**Document-like files listed:** 524

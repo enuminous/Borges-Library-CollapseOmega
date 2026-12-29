@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/RSI",
   "default_branch": "main",
-  "tree_sha": "a306a7b14051dbb2e2cb6b2c0077c185e070bad8",
+  "tree_sha": "eccf44c988d85a99fd14b3a5a7db11d0fbf372b9",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -382,7 +382,7 @@
     },
     {
       "path": "examples/frozen_demo/manifest.json",
-      "blob_sha": "032a29ff450b2162b51900769e97c5bf9d0ed3fc",
+      "blob_sha": "7204c4710383306111dcb30f14c60250ab8e79af",
       "size_bytes": 1428,
       "kinds": [
         "other"
@@ -613,7 +613,7 @@
     },
     {
       "path": "SHA256SUMS",
-      "blob_sha": "0fda4cfb22a7630a983e0de032a30f610e922a6d",
+      "blob_sha": "54473388f4536adc49bd2f29b4ada0699ad5c5c7",
       "size_bytes": 3915,
       "kinds": [
         "other"

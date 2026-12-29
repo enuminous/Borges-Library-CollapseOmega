@@ -1,0 +1,152 @@
+{
+  "repository": "enuminous/Counterfactual-Masking",
+  "default_branch": "main",
+  "tree_sha": "bcfa7694f7f9db58004100b0f74f8a78d8039d4a",
+  "visibility": "public",
+  "status": "COMPLETE",
+  "content_review": "NONE",
+  "files": [
+    {
+      "path": "index.html",
+      "blob_sha": "2e1b70dad9dd6b643f399e1c4ebee05230dbdec7",
+      "size_bytes": 23250,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Counterfactual-Masking/blob/main/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "1f90273b7f9cccdee3c16c3ce3c1de100b36a737",
+      "size_bytes": 2285,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Counterfactual-Masking/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "RESULTS.md",
+      "blob_sha": "945b94110099af7b83d751dd9978d23137034ba0",
+      "size_bytes": 6545,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Counterfactual-Masking/blob/main/RESULTS.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/iterative_noisy_batch.csv",
+      "blob_sha": "97876cfb9ea176f7bbf25be20991afcbc4b618fb",
+      "size_bytes": 448,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Counterfactual-Masking/blob/main/results/iterative_noisy_batch.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/randomized_intervention_batch.csv",
+      "blob_sha": "d814dc462171a7ae1eaa82088306c96c0c033dd3",
+      "size_bytes": 369,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Counterfactual-Masking/blob/main/results/randomized_intervention_batch.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/readme.md",
+      "blob_sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size_bytes": 1,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Counterfactual-Masking/blob/main/results/readme.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/recursive_provenance_cases.csv",
+      "blob_sha": "5a486209ec30290fc73970c3d728b36da2499d2e",
+      "size_bytes": 443,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Counterfactual-Masking/blob/main/results/recursive_provenance_cases.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/recursive_scaling_grid.csv",
+      "blob_sha": "99be343e8948da71447177eaea29509fbea013c8",
+      "size_bytes": 4433,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Counterfactual-Masking/blob/main/results/recursive_scaling_grid.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/sequential_monitoring_trace.csv",
+      "blob_sha": "4658016ec32ded9e674e40be9063d7e974dac23d",
+      "size_bytes": 24825,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Counterfactual-Masking/blob/main/results/sequential_monitoring_trace.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/SHA256SUMS",
+      "blob_sha": "3b6da451d0cac807bf3645e876389b7b83b31cdd",
+      "size_bytes": 745,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Counterfactual-Masking/blob/main/results/SHA256SUMS",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/spare_information_sweep.csv",
+      "blob_sha": "e6ba523a52b83beaad75e457793b92555a8ebd91",
+      "size_bytes": 8714,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Counterfactual-Masking/blob/main/results/spare_information_sweep.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/summary.json",
+      "blob_sha": "08cab5daa3600f286af7089de51f82d792bc83f8",
+      "size_bytes": 4643,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Counterfactual-Masking/blob/main/results/summary.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/two_pump_action_table.csv",
+      "blob_sha": "e33bb226eaa9cd80f15426fb29a15e2612d0bf00",
+      "size_bytes": 174,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/Counterfactual-Masking/blob/main/results/two_pump_action_table.csv",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "run_series.py",
+      "blob_sha": "70f6f213f58986664210d1f4b4e2b62a797a5f0b",
+      "size_bytes": 8461,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/Counterfactual-Masking/blob/main/run_series.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    }
+  ]
+}

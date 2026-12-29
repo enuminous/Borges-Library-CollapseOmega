@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/RSI",
   "default_branch": "main",
-  "tree_sha": "f3cdcf22644fa4497dce302d48f4dc7131b7a50e",
+  "tree_sha": "a306a7b14051dbb2e2cb6b2c0077c185e070bad8",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -14,6 +14,26 @@
         "other"
       ],
       "url": "https://github.com/enuminous/RSI/blob/main/.github/workflows/ci.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/mcm14-2.yml",
+      "blob_sha": "69316ab4944c5d3de581f01be4b39bb066197f22",
+      "size_bytes": 781,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/.github/workflows/mcm14-2.yml",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": ".github/workflows/mcm14.yml",
+      "blob_sha": "09a5ebd6d86124cd8d5ba3c33f4ae02db2ba2a86",
+      "size_bytes": 760,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/.github/workflows/mcm14.yml",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -44,6 +64,36 @@
         "other"
       ],
       "url": "https://github.com/enuminous/RSI/blob/main/CITATION.cff",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "configs/experience-sim-v1.json",
+      "blob_sha": "f67d0954e7c9af38e90da8d35485a6874b506258",
+      "size_bytes": 3395,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/configs/experience-sim-v1.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "configs/mcm-14-2.json",
+      "blob_sha": "3877cc206b0b71ba10c7bd4ded9d22039575baee",
+      "size_bytes": 597,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/configs/mcm-14-2.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "configs/mcm-14-v1.json",
+      "blob_sha": "e58282f6004b69a0a3fe45a3dd2b3328c1693266",
+      "size_bytes": 1438,
+      "kinds": [
+        "other"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/configs/mcm-14-v1.json",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -118,6 +168,16 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "docs/experience-simulations.md",
+      "blob_sha": "ce53b3069792c83773fbdc27c0d75b8fb991725b",
+      "size_bytes": 6631,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/docs/experience-simulations.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "docs/formal-obligations.md",
       "blob_sha": "ac49d9cbb73913bf92917111475e12a296896e27",
       "size_bytes": 1505,
@@ -145,6 +205,47 @@
         "document"
       ],
       "url": "https://github.com/enuminous/RSI/blob/main/docs/limitations.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/mcm-14-2-protocol.md",
+      "blob_sha": "bdf5e853b5d6646dd4c3839417ae4d031761fe85",
+      "size_bytes": 2346,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/docs/mcm-14-2-protocol.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/mcm-14-2-results-template.md",
+      "blob_sha": "e89f3c6803eae4e8681a55e72555e08db8496c0e",
+      "size_bytes": 491,
+      "kinds": [
+        "document",
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/docs/mcm-14-2-results-template.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/mcm-14-recursive-interior-state-topology.md",
+      "blob_sha": "e9c4a1421e65a583e05ebef156f1fb53077beb3f",
+      "size_bytes": 7632,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/docs/mcm-14-recursive-interior-state-topology.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "docs/mcm-14-simulator.md",
+      "blob_sha": "3ae58b3c6ad2055c14afb9bb016107044c1f1632",
+      "size_bytes": 3264,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/docs/mcm-14-simulator.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -341,8 +442,8 @@
     },
     {
       "path": "index.html",
-      "blob_sha": "aa66bd9e08e9f78a1f5adb2707c3f277c6e9d876",
-      "size_bytes": 14576,
+      "blob_sha": "2a58b303685cd0f36de6f1ec2e6162b574c22164",
+      "size_bytes": 15838,
       "kinds": [
         "document"
       ],
@@ -381,12 +482,32 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "ef5f867ad588fd559d8b8783993469f94c68fd6b",
-      "size_bytes": 10238,
+      "blob_sha": "60844eb3e1b8f0f2459c41a774535a2862957746",
+      "size_bytes": 13616,
       "kinds": [
         "document"
       ],
       "url": "https://github.com/enuminous/RSI/blob/main/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/MCM14-SIM-001-summary.json",
+      "blob_sha": "8a9db6940b003b7b280043ac930a85cafef2eb96",
+      "size_bytes": 1834,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/results/MCM14-SIM-001-summary.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "results/RSI-EXP-SIM-001-run-2026-12-28.json",
+      "blob_sha": "693e9e40b098b2c72c848504608d47a6a23ee211",
+      "size_bytes": 1780,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/results/RSI-EXP-SIM-001-run-2026-12-28.json",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -411,8 +532,8 @@
     },
     {
       "path": "rsi/cli.py",
-      "blob_sha": "1610e1df665ccee9a59f6bc17a2975cc62d2b657",
-      "size_bytes": 4269,
+      "blob_sha": "6b68749150ec7993a2bdfb15625847a155faf6da",
+      "size_bytes": 5991,
       "kinds": [
         "reproducibility_source"
       ],
@@ -427,6 +548,16 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/RSI/blob/main/rsi/core.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "rsi/experience.py",
+      "blob_sha": "87fe3643a90d936cfd04fc8d1be5affddd9b54a4",
+      "size_bytes": 6176,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/rsi/experience.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -448,6 +579,26 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/RSI/blob/main/rsi/io.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "rsi/mcm14.py",
+      "blob_sha": "a4c4d5b63299befec5693598699d8df7ccc35d02",
+      "size_bytes": 8519,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/rsi/mcm14.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "rsi/mcm14_2.py",
+      "blob_sha": "43435773bf094f2357a8fd7933c906521deb9e75",
+      "size_bytes": 4889,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/rsi/mcm14_2.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -501,6 +652,16 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "tests/test_experience.py",
+      "blob_sha": "1a5ae4778eb79c824fff2546b34d780a7787829c",
+      "size_bytes": 1855,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/tests/test_experience.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "tests/test_experiment.py",
       "blob_sha": "5f4bb86812a9d464caf784bac5844420c00d7052",
       "size_bytes": 2053,
@@ -509,6 +670,26 @@
         "reproducibility_source"
       ],
       "url": "https://github.com/enuminous/RSI/blob/main/tests/test_experiment.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "tests/test_mcm14.py",
+      "blob_sha": "95ca0676c0258786cc03bae4ff83fab6ddc57b97",
+      "size_bytes": 2028,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/tests/test_mcm14.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "tests/test_mcm14_2.py",
+      "blob_sha": "b9207dbcbc7850ab9795e591a9b3c1df91f458ed",
+      "size_bytes": 2109,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/RSI/blob/main/tests/test_mcm14_2.py",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     }
   ]

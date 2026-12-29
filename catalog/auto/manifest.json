@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-27T20:48:36+00:00",
+  "generated_at_utc": "2026-12-29T00:40:53+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
-  "repositories_found": 196,
-  "complete_repositories": 194,
+  "repositories_found": 197,
+  "complete_repositories": 195,
   "stale_repositories": 0,
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 10005,
-    "papers_document": 513,
-    "data_or_result": 30985,
-    "reproducibility_source": 120471,
+    "document": 10024,
+    "papers_document": 523,
+    "data_or_result": 31007,
+    "reproducibility_source": 120480,
     "media": 2119,
-    "other": 11360,
-    "files": 146435
+    "other": 11365,
+    "files": 146481
   },
   "errors": [
     {
@@ -34,13 +34,13 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "133621dc9fea148ae1dc6034192448cb56ded8f0",
-      "files": 939,
+      "tree_sha": "3af8ad3e561985de00d069d123b81748d85ee94b",
+      "files": 953,
       "counts": {
-        "document": 513,
-        "papers_document": 513,
-        "data_or_result": 259,
-        "reproducibility_source": 148,
+        "document": 523,
+        "papers_document": 523,
+        "data_or_result": 267,
+        "reproducibility_source": 150,
         "media": 11,
         "other": 137
       },
@@ -566,7 +566,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "1a804a1725ba437e44ad2272bf1b94209812ac4f",
+      "tree_sha": "6187d697801674fb877a0810dca6da496d1b9cb7",
       "files": 20,
       "counts": {
         "document": 10,
@@ -977,6 +977,25 @@
       },
       "status": "COMPLETE",
       "inventory": "repos/Cosmology.json",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "name": "Counterfactual-Masking",
+      "repository": "enuminous/Counterfactual-Masking",
+      "default_branch": "main",
+      "tree_sha": "bcfa7694f7f9db58004100b0f74f8a78d8039d4a",
+      "files": 14,
+      "counts": {
+        "document": 4,
+        "papers_document": 0,
+        "data_or_result": 11,
+        "reproducibility_source": 1,
+        "media": 0,
+        "other": 0
+      },
+      "status": "COMPLETE",
+      "inventory": "repos/Counterfactual-Masking.json",
       "fork": false,
       "archived": false
     },
@@ -3169,15 +3188,15 @@
       "name": "RSI",
       "repository": "enuminous/RSI",
       "default_branch": "main",
-      "tree_sha": "f3cdcf22644fa4497dce302d48f4dc7131b7a50e",
-      "files": 50,
+      "tree_sha": "a306a7b14051dbb2e2cb6b2c0077c185e070bad8",
+      "files": 68,
       "counts": {
-        "document": 19,
+        "document": 24,
         "papers_document": 0,
-        "data_or_result": 9,
-        "reproducibility_source": 10,
+        "data_or_result": 12,
+        "reproducibility_source": 16,
         "media": 0,
-        "other": 17
+        "other": 22
       },
       "status": "COMPLETE",
       "inventory": "repos/RSI.json",

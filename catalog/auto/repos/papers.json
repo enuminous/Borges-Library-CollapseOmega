@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "133621dc9fea148ae1dc6034192448cb56ded8f0",
+  "tree_sha": "3af8ad3e561985de00d069d123b81748d85ee94b",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -1653,6 +1653,18 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "EFMW-SELF-001-004-When-Agreement-Is-Not-Evidence-2026-12-28.md",
+      "blob_sha": "1b1337f3ad7925de4d59a24733f514a64cdf2883",
+      "size_bytes": 25831,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-SELF-001-004-When-Agreement-Is-Not-Evidence-2026-12-28.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "EFMW-STOP-001-What-Still-Happens-After-Stop.md",
       "blob_sha": "df1fc28c22b0971d3c762d8f7febb9851e4abbcc",
       "size_bytes": 9024,
@@ -2802,6 +2814,139 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "labs/EFMW-SELF-001/benchmark/cases.json",
+      "blob_sha": "1f29c81d88de483ab0cb524d9065badadcf8bc3f",
+      "size_bytes": 1436,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/benchmark/cases.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/EFMW-SELF-001/benchmark/run.py",
+      "blob_sha": "5c6c45cd538810c121e8037ed5f397882b0079b3",
+      "size_bytes": 7118,
+      "kinds": [
+        "data_or_result",
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/benchmark/run.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/EFMW-SELF-001/benchmark/self004_swarm.json",
+      "blob_sha": "fed5edf6d8d17852834894adf5661768d6b57873",
+      "size_bytes": 2097,
+      "kinds": [
+        "data_or_result"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/benchmark/self004_swarm.json",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/EFMW-SELF-001/index.html",
+      "blob_sha": "741e088a1ef83de349c77bd29c834702fc134066",
+      "size_bytes": 3141,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/index.html",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/EFMW-SELF-001/PROTOCOL.md",
+      "blob_sha": "d38f5b12acf42ee52dacd8fa5b6d2b798b957c9c",
+      "size_bytes": 5093,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/EFMW-SELF-001/README.md",
+      "blob_sha": "b73aad31b6338b45a3d166567a9ad508fde859d5",
+      "size_bytes": 4462,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/README.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/EFMW-SELF-001/results/RUN-001-2026-12-28.md",
+      "blob_sha": "f92f7f825055e397858081fd9b522dd85236cabf",
+      "size_bytes": 2796,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/results/RUN-001-2026-12-28.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/EFMW-SELF-001/results/SELF-002-RUN-001-2026-12-28.md",
+      "blob_sha": "26e162601210c322c4d9e00ff07c61067a27cda6",
+      "size_bytes": 4877,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/results/SELF-002-RUN-001-2026-12-28.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/EFMW-SELF-001/results/SELF-003-RUN-001-2026-12-28.md",
+      "blob_sha": "35159ca030694244ac6dd7e53019001c4d12b116",
+      "size_bytes": 2579,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/results/SELF-003-RUN-001-2026-12-28.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/EFMW-SELF-001/results/SELF-004-RUN-001-2026-12-28.md",
+      "blob_sha": "9b9ea412f23dfb6f8259923247f483ddee17a5f1",
+      "size_bytes": 2929,
+      "kinds": [
+        "document",
+        "data_or_result",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/results/SELF-004-RUN-001-2026-12-28.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/EFMW-SELF-001/SELF-004-PROTOCOL.md",
+      "blob_sha": "24861ee3afea423befa74a7597e42e307e1041b2",
+      "size_bytes": 2179,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/SELF-004-PROTOCOL.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "labs/EFMW-SELF-001/tests/test_runner.py",
+      "blob_sha": "df9c51e26641171dfd9637217974a4c576c3cab3",
+      "size_bytes": 2988,
+      "kinds": [
+        "reproducibility_source"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/tests/test_runner.py",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "labs/megaspeed/mgl_lab.py",
       "blob_sha": "b077a10918c8078f41016c5419eb4e5a1d3634c1",
       "size_bytes": 19637,
@@ -2898,6 +3043,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Matthew-Chenoweth-Wright-A-Critical-Review-of-the-Work-and-Legacy-2026.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "MCM-14-From-Metaphysical-Map-to-Falsifiable-Architecture-2026-12-28.md",
+      "blob_sha": "717d80c38f7267d6f91d5fa3e7fb12085d829a53",
+      "size_bytes": 19945,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/MCM-14-From-Metaphysical-Map-to-Falsifiable-Architecture-2026-12-28.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -3622,8 +3778,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "33ec61a74a675ad663fe208f0137f27f540b96a9",
-      "size_bytes": 13419,
+      "blob_sha": "356fe35d85e900097ee1531ba84bfd0aea4fc63d",
+      "size_bytes": 13993,
       "kinds": [
         "document",
         "papers_document"

@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-27T20:48:36+00:00 UTC  
+**Generated:** 2026-12-29T00:40:53+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
-**Discovered:** 196 repositories; 194 complete; 0 stale; 2 incomplete.
-**Inventory:** 146435 files, 10005 documents, 30985 data/result candidates, 120471 reproducibility-source candidates.
+**Discovered:** 197 repositories; 195 complete; 0 stale; 2 incomplete.
+**Inventory:** 146481 files, 10024 documents, 31007 data/result candidates, 120480 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 939 | 513 | 259 | 148 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 953 | 523 | 267 | 150 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [ACS-Framework-Audit](https://github.com/enuminous/ACS-Framework-Audit) | 1227 | 361 | 291 | 404 | COMPLETE | [Files](repos/ACS-Framework-Audit.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
@@ -61,6 +61,7 @@
 | [Coherence-Prediction-Engine](https://github.com/enuminous/Coherence-Prediction-Engine) | 107 | 34 | 28 | 19 | COMPLETE | [Files](repos/Coherence-Prediction-Engine.json) |
 | [Coordination](https://github.com/enuminous/Coordination) | 25 | 6 | 0 | 17 | COMPLETE | [Files](repos/Coordination.json) |
 | [Cosmology](https://github.com/enuminous/Cosmology) | 269 | 24 | 152 | 32 | COMPLETE | [Files](repos/Cosmology.json) |
+| [Counterfactual-Masking](https://github.com/enuminous/Counterfactual-Masking) | 14 | 4 | 11 | 1 | COMPLETE | [Files](repos/Counterfactual-Masking.json) |
 | [Crab](https://github.com/enuminous/Crab) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Crab.json) |
 | [Crocodile](https://github.com/enuminous/Crocodile) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Crocodile.json) |
 | [DePIN](https://github.com/enuminous/DePIN) | 13 | 5 | 0 | 5 | COMPLETE | [Files](repos/DePIN.json) |
@@ -176,7 +177,7 @@
 | [Research-Program](https://github.com/enuminous/Research-Program) | 8 | 5 | 0 | 2 | COMPLETE | [Files](repos/Research-Program.json) |
 | [Rhino](https://github.com/enuminous/Rhino) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Rhino.json) |
 | [Rotation](https://github.com/enuminous/Rotation) | 82 | 47 | 15 | 20 | COMPLETE | [Files](repos/Rotation.json) |
-| [RSI](https://github.com/enuminous/RSI) | 50 | 19 | 9 | 10 | COMPLETE | [Files](repos/RSI.json) |
+| [RSI](https://github.com/enuminous/RSI) | 68 | 24 | 12 | 16 | COMPLETE | [Files](repos/RSI.json) |
 | [Salmon](https://github.com/enuminous/Salmon) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Salmon.json) |
 | [SAM](https://github.com/enuminous/SAM) | 35 | 11 | 18 | 13 | COMPLETE | [Files](repos/SAM.json) |
 | [Shark](https://github.com/enuminous/Shark) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Shark.json) |

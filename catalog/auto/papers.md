@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-27T20:48:36+00:00
+**Snapshot:** 2026-12-29T00:40:53+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -108,6 +108,7 @@
 | EFMW-Roundtripping-From-Model-Critique-to-Reproducible-Correction-2026-12-06.md | 12905 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Roundtripping-From-Model-Critique-to-Reproducible-Correction-2026-12-06.md) |
 | EFMW-RP-001-Bubble-Memory-Detection-and-Identifiability.md | 34251 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-RP-001-Bubble-Memory-Detection-and-Identifiability.md) |
 | EFMW-Scientific-Validation-Roadmap-2026-11-15.md | 35435 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Scientific-Validation-Roadmap-2026-11-15.md) |
+| EFMW-SELF-001-004-When-Agreement-Is-Not-Evidence-2026-12-28.md | 25831 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-SELF-001-004-When-Agreement-Is-Not-Evidence-2026-12-28.md) |
 | EFMW-STOP-001-What-Still-Happens-After-Stop.md | 9024 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-STOP-001-What-Still-Happens-After-Stop.md) |
 | EFMW-Substance-D-From-Logos-to-Uber-Logos-2026-11-28.md | 5437 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Substance-D-From-Logos-to-Uber-Logos-2026-11-28.md) |
 | EFMW-The-Unsurveyed-Boundary-Problem-2026-12-01.md | 19063 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-The-Unsurveyed-Boundary-Problem-2026-12-01.md) |
@@ -171,12 +172,21 @@
 | index.html | 56161 | [Open](https://github.com/enuminous/papers/blob/main/index.html) |
 | IST-001-Deriving-Informational-Stress-from-Covariant-Memory-and-Reservoir-Models-2026-11-09.md | 10938 | [Open](https://github.com/enuminous/papers/blob/main/IST-001-Deriving-Informational-Stress-from-Covariant-Memory-and-Reservoir-Models-2026-11-09.md) |
 | IST-FAM-001-Referee-Review-and-Spectral-Novelty-Audit-2026-11-09.md | 21247 | [Open](https://github.com/enuminous/papers/blob/main/IST-FAM-001-Referee-Review-and-Spectral-Novelty-Audit-2026-11-09.md) |
+| labs/EFMW-SELF-001/index.html | 3141 | [Open](https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/index.html) |
+| labs/EFMW-SELF-001/PROTOCOL.md | 5093 | [Open](https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/PROTOCOL.md) |
+| labs/EFMW-SELF-001/README.md | 4462 | [Open](https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/README.md) |
+| labs/EFMW-SELF-001/results/RUN-001-2026-12-28.md | 2796 | [Open](https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/results/RUN-001-2026-12-28.md) |
+| labs/EFMW-SELF-001/results/SELF-002-RUN-001-2026-12-28.md | 4877 | [Open](https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/results/SELF-002-RUN-001-2026-12-28.md) |
+| labs/EFMW-SELF-001/results/SELF-003-RUN-001-2026-12-28.md | 2579 | [Open](https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/results/SELF-003-RUN-001-2026-12-28.md) |
+| labs/EFMW-SELF-001/results/SELF-004-RUN-001-2026-12-28.md | 2929 | [Open](https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/results/SELF-004-RUN-001-2026-12-28.md) |
+| labs/EFMW-SELF-001/SELF-004-PROTOCOL.md | 2179 | [Open](https://github.com/enuminous/papers/blob/main/labs/EFMW-SELF-001/SELF-004-PROTOCOL.md) |
 | labs/megaspeed/README.md | 8080 | [Open](https://github.com/enuminous/papers/blob/main/labs/megaspeed/README.md) |
 | labs/megaspeed/results/mgl-summary.md | 1954 | [Open](https://github.com/enuminous/papers/blob/main/labs/megaspeed/results/mgl-summary.md) |
 | Master-LightWeb-Namespace.md | 25678 | [Open](https://github.com/enuminous/papers/blob/main/Master-LightWeb-Namespace.md) |
 | Matched-Error-Histories-and-Human-Confidence-Study-Protocol-2026-11-07.docx | 52702 | [Open](https://github.com/enuminous/papers/blob/main/Matched-Error-Histories-and-Human-Confidence-Study-Protocol-2026-11-07.docx) |
 | Matched-Error-Histories-and-Human-Confidence-Study-Protocol-2026-11-07.md | 36514 | [Open](https://github.com/enuminous/papers/blob/main/Matched-Error-Histories-and-Human-Confidence-Study-Protocol-2026-11-07.md) |
 | Matthew-Chenoweth-Wright-A-Critical-Review-of-the-Work-and-Legacy-2026.md | 29046 | [Open](https://github.com/enuminous/papers/blob/main/Matthew-Chenoweth-Wright-A-Critical-Review-of-the-Work-and-Legacy-2026.md) |
+| MCM-14-From-Metaphysical-Map-to-Falsifiable-Architecture-2026-12-28.md | 19945 | [Open](https://github.com/enuminous/papers/blob/main/MCM-14-From-Metaphysical-Map-to-Falsifiable-Architecture-2026-12-28.md) |
 | ME-003_Flat_Minkowski_Specialization_Discovery.md | 10925 | [Open](https://github.com/enuminous/papers/blob/main/ME-003_Flat_Minkowski_Specialization_Discovery.md) |
 | MMP-001-Representation-Traps-and-Structured-Continuation-2026-12-01.md | 22131 | [Open](https://github.com/enuminous/papers/blob/main/MMP-001-Representation-Traps-and-Structured-Continuation-2026-12-01.md) |
 | MOC-001-Compiling-Ontologies-Toward-Testable-Unity-of-Physics-2026-11-08.md | 14964 | [Open](https://github.com/enuminous/papers/blob/main/MOC-001-Compiling-Ontologies-Toward-Testable-Unity-of-Physics-2026-11-08.md) |
@@ -228,7 +238,7 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 13419 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 13993 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | Recursive-Transformational-Function-EFMW-2026-12-27.md | 20879 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Transformational-Function-EFMW-2026-12-27.md) |
 | RED-QUEEN-001-Capacity-Normalization-Semantic-Preservation-2026-12-26.md | 12041 | [Open](https://github.com/enuminous/papers/blob/main/RED-QUEEN-001-Capacity-Normalization-Semantic-Preservation-2026-12-26.md) |
@@ -521,4 +531,4 @@
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 | YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md | 13569 | [Open](https://github.com/enuminous/papers/blob/main/YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md) |
 
-**Document-like files listed:** 513
+**Document-like files listed:** 523

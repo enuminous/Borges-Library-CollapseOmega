@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-29T22:16:41+00:00",
+  "generated_at_utc": "2026-12-30T22:14:43+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
@@ -11,13 +11,13 @@
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 10025,
-    "papers_document": 524,
+    "document": 10029,
+    "papers_document": 528,
     "data_or_result": 31008,
     "reproducibility_source": 120480,
     "media": 2119,
     "other": 11365,
-    "files": 146482
+    "files": 146486
   },
   "errors": [
     {
@@ -34,11 +34,11 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "aec8b96974c7195a8ef671e7ea8e81705badd727",
-      "files": 954,
+      "tree_sha": "166001232e7feac69a78949df451379f845c9fb2",
+      "files": 958,
       "counts": {
-        "document": 524,
-        "papers_document": 524,
+        "document": 528,
+        "papers_document": 528,
         "data_or_result": 268,
         "reproducibility_source": 150,
         "media": 11,
@@ -566,7 +566,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "64e03e773f1aadeceb8eddcc789de4fe64a23cc5",
+      "tree_sha": "ca847b4edf3d348666021763ae903c66808fb9d8",
       "files": 20,
       "counts": {
         "document": 10,
@@ -3511,7 +3511,7 @@
       "name": "Tortoise",
       "repository": "enuminous/Tortoise",
       "default_branch": "main",
-      "tree_sha": "10c3e46fc586264fdca370656b63e060fb757ae2",
+      "tree_sha": "6b6d858d6a69593bfb9e3138eedf5a8809d5504b",
       "files": 77,
       "counts": {
         "document": 7,

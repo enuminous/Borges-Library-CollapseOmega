@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "aec8b96974c7195a8ef671e7ea8e81705badd727",
+  "tree_sha": "166001232e7feac69a78949df451379f845c9fb2",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -649,6 +649,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "Consciousness-Reporting-and-Interiority-EFMW-2026-12-30.md",
+      "blob_sha": "28e4e8458eda8fd184c3057de404769843544106",
+      "size_bytes": 29087,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/Consciousness-Reporting-and-Interiority-EFMW-2026-12-30.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "Coscentienti-Against-Chance-Falsification-First-Statistical-Test-2026-12-26.md",
       "blob_sha": "2cb535c1028b44cb1daf799bd667c2efd1fb437c",
       "size_bytes": 14594,
@@ -918,6 +929,17 @@
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
+      "path": "EFMW-CI-001-On-Consciousness-2026-12-30.md",
+      "blob_sha": "78c4a328bf9cfdce127a1ac45ef8ae804703e00c",
+      "size_bytes": 22441,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-CI-001-On-Consciousness-2026-12-30.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
       "path": "EFMW-COORD-ORION-001-Geometric-Ontology-and-Formal-Coordination-2026-11-29.md",
       "blob_sha": "df16801df54f22a7966f2d6663b103c9927b0d0b",
       "size_bytes": 7971,
@@ -1134,6 +1156,28 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/EFMW-INT-001-Preregistered-Audit-Benchmark-Protocol-2026-11-13.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-LCT-001-Longitudinal-Co-Thinking-2026-12-30.md",
+      "blob_sha": "cccd9c7f692cfbf4134aa1cfbec9861ddabaa9ba",
+      "size_bytes": 20454,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-LCT-001-Longitudinal-Co-Thinking-2026-12-30.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-LCT-001-R2-Subject-Response-and-Relational-Emergence-2026-12-30.md",
+      "blob_sha": "b6be9fe1d9569d0813b1c326df776fc074860166",
+      "size_bytes": 22731,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-LCT-001-R2-Subject-Response-and-Relational-Emergence-2026-12-30.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -3778,8 +3822,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "356fe35d85e900097ee1531ba84bfd0aea4fc63d",
-      "size_bytes": 13993,
+      "blob_sha": "355ddc67309df98be38b6205998d41f182166198",
+      "size_bytes": 15570,
       "kinds": [
         "document",
         "papers_document"

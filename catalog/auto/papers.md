@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-29T22:16:41+00:00
+**Snapshot:** 2026-12-30T22:14:43+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -33,6 +33,7 @@
 | Cognitive-Physics-Series-I/environment.txt | 56 | [Open](https://github.com/enuminous/papers/blob/main/Cognitive-Physics-Series-I/environment.txt) |
 | Cognitive-Physics-Series-I/README.md | 1389 | [Open](https://github.com/enuminous/papers/blob/main/Cognitive-Physics-Series-I/README.md) |
 | COLLAPSE-IDENTIFIABILITY-001-Non-Identifiability-Loss-Minimizers-2026-12-27.md | 14665 | [Open](https://github.com/enuminous/papers/blob/main/COLLAPSE-IDENTIFIABILITY-001-Non-Identifiability-Loss-Minimizers-2026-12-27.md) |
+| Consciousness-Reporting-and-Interiority-EFMW-2026-12-30.md | 29087 | [Open](https://github.com/enuminous/papers/blob/main/Consciousness-Reporting-and-Interiority-EFMW-2026-12-30.md) |
 | Coscentienti-Against-Chance-Falsification-First-Statistical-Test-2026-12-26.md | 14594 | [Open](https://github.com/enuminous/papers/blob/main/Coscentienti-Against-Chance-Falsification-First-Statistical-Test-2026-12-26.md) |
 | Coscentienti-Complete-Research-Program-2026-12-26.md | 21436 | [Open](https://github.com/enuminous/papers/blob/main/Coscentienti-Complete-Research-Program-2026-12-26.md) |
 | Coscentienti-Synthetic-Ablation-Pilot-2026-12-26.md | 4562 | [Open](https://github.com/enuminous/papers/blob/main/Coscentienti-Synthetic-Ablation-Pilot-2026-12-26.md) |
@@ -50,6 +51,7 @@
 | EFMW-BIO-001-Cellular-Memory-Negative-Result.md | 24925 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-BIO-001-Cellular-Memory-Negative-Result.md) |
 | EFMW-C1-OBS-001-From-Action-to-Observable-2026-11-14.md | 16891 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-C1-OBS-001-From-Action-to-Observable-2026-11-14.md) |
 | EFMW-C1-Scalar-Continuum-Bridge.md | 30088 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-C1-Scalar-Continuum-Bridge.md) |
+| EFMW-CI-001-On-Consciousness-2026-12-30.md | 22441 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-CI-001-On-Consciousness-2026-12-30.md) |
 | EFMW-COORD-ORION-001-Geometric-Ontology-and-Formal-Coordination-2026-11-29.md | 7971 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-COORD-ORION-001-Geometric-Ontology-and-Formal-Coordination-2026-11-29.md) |
 | EFMW-Corridors-of-Thought-2026-10-31.md | 10545 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Corridors-of-Thought-2026-10-31.md) |
 | EFMW-CRUCIBLE-001.md | 8305 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-CRUCIBLE-001.md) |
@@ -66,6 +68,8 @@
 | EFMW-HYP-001B/README.md | 1624 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-HYP-001B/README.md) |
 | EFMW-HYP-001B/requirements.txt | 27 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-HYP-001B/requirements.txt) |
 | EFMW-INT-001-Preregistered-Audit-Benchmark-Protocol-2026-11-13.md | 12120 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-INT-001-Preregistered-Audit-Benchmark-Protocol-2026-11-13.md) |
+| EFMW-LCT-001-Longitudinal-Co-Thinking-2026-12-30.md | 20454 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-LCT-001-Longitudinal-Co-Thinking-2026-12-30.md) |
+| EFMW-LCT-001-R2-Subject-Response-and-Relational-Emergence-2026-12-30.md | 22731 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-LCT-001-R2-Subject-Response-and-Relational-Emergence-2026-12-30.md) |
 | EFMW-LOG-001-Foundational-Corrigibility-Under-Recursive-Expansion.md | 7509 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-LOG-001-Foundational-Corrigibility-Under-Recursive-Expansion.md) |
 | EFMW-MWI-001-Four-World-Record-Entanglement-Test.md | 11691 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-MWI-001-Four-World-Record-Entanglement-Test.md) |
 | EFMW-ORION-001-MONAD-Foundational-Alignment-2026-11-29.md | 3374 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-ORION-001-MONAD-Foundational-Alignment-2026-11-29.md) |
@@ -238,7 +242,7 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 13993 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 15570 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | Recursive-Transformational-Function-EFMW-2026-12-27.md | 20879 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Transformational-Function-EFMW-2026-12-27.md) |
 | RED-QUEEN-001-Capacity-Normalization-Semantic-Preservation-2026-12-26.md | 12041 | [Open](https://github.com/enuminous/papers/blob/main/RED-QUEEN-001-Capacity-Normalization-Semantic-Preservation-2026-12-26.md) |
@@ -532,4 +536,4 @@
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 | YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md | 13569 | [Open](https://github.com/enuminous/papers/blob/main/YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md) |
 
-**Document-like files listed:** 524
+**Document-like files listed:** 528

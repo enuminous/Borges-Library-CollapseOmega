@@ -1,6 +1,6 @@
 # Sophia's Complete Public Papers Document Shelf
 
-**Snapshot:** 2026-12-30T22:14:43+00:00
+**Snapshot:** 2026-12-31T21:58:39+00:00
 **Evidence:** file inventory, not a journal peer-review or publication-status assertion.
 
 [Universal catalogue](overview.md) · [Source repository](https://github.com/enuminous/papers)
@@ -57,6 +57,7 @@
 | EFMW-CRUCIBLE-001.md | 8305 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-CRUCIBLE-001.md) |
 | EFMW-CS-001-False-Alarms-and-Contextual-Warrant-2026-11-28.md | 10828 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-CS-001-False-Alarms-and-Contextual-Warrant-2026-11-28.md) |
 | EFMW-CX-001-Complexity-of-EFMW-and-Physical-Frameworks.md | 49704 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-CX-001-Complexity-of-EFMW-and-Physical-Frameworks.md) |
+| EFMW-Damped-Oscillator-Dimensionless-Invariants-2026-12-31.md | 14258 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Damped-Oscillator-Dimensionless-Invariants-2026-12-31.md) |
 | EFMW-Dissertation-Recursive-Coherence-Evidence-Bounded-Verification-2026-11-02.html | 103657 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Dissertation-Recursive-Coherence-Evidence-Bounded-Verification-2026-11-02.html) |
 | EFMW-Dissertation-Recursive-Coherence-Evidence-Bounded-Verification-2026-11-02.md | 77939 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-Dissertation-Recursive-Coherence-Evidence-Bounded-Verification-2026-11-02.md) |
 | EFMW-F001-Recursive-Coherence-Dynamics.md | 4831 | [Open](https://github.com/enuminous/papers/blob/main/EFMW-F001-Recursive-Coherence-Dynamics.md) |
@@ -242,7 +243,7 @@
 | QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md | 30502 | [Open](https://github.com/enuminous/papers/blob/main/QNET-001-Dynamical-Connections-and-Dimensionality-Obstructions.md) |
 | Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md | 17990 | [Open](https://github.com/enuminous/papers/blob/main/Quantum-Math-the-Greek-Way-Music-of-the-Spheres.md) |
 | RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md | 5914 | [Open](https://github.com/enuminous/papers/blob/main/RB-002-ORION-MEM-001-COMPUTATIONAL-PILOT-2026-12-11.md) |
-| README.md | 15570 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
+| README.md | 17250 | [Open](https://github.com/enuminous/papers/blob/main/README.md) |
 | Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md | 15211 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Coherence-Monitoring-Synthetic-Control-Degradation.md) |
 | Recursive-Transformational-Function-EFMW-2026-12-27.md | 20879 | [Open](https://github.com/enuminous/papers/blob/main/Recursive-Transformational-Function-EFMW-2026-12-27.md) |
 | RED-QUEEN-001-Capacity-Normalization-Semantic-Preservation-2026-12-26.md | 12041 | [Open](https://github.com/enuminous/papers/blob/main/RED-QUEEN-001-Capacity-Normalization-Semantic-Preservation-2026-12-26.md) |
@@ -460,6 +461,7 @@
 | RH-Reconstruction-Zoo-Audit-2026-11-24.pdf | 223132 | [Open](https://github.com/enuminous/papers/blob/main/RH-Reconstruction-Zoo-Audit-2026-11-24.pdf) |
 | RHC-001-EFMW-Rahasya-Pressure-Cycle-Formalization.md | 22712 | [Open](https://github.com/enuminous/papers/blob/main/RHC-001-EFMW-Rahasya-Pressure-Cycle-Formalization.md) |
 | Rotation-Under-Constraint-Covariant-and-Source-First-Audits-ROT004-ROT008-2026-11-17.md | 27959 | [Open](https://github.com/enuminous/papers/blob/main/Rotation-Under-Constraint-Covariant-and-Source-First-Audits-ROT004-ROT008-2026-11-17.md) |
+| SAM-HENRY-COLLABORATION-001-Henry-and-Superpositional-Axiomatic-Memory-2026-12-30.md | 28248 | [Open](https://github.com/enuminous/papers/blob/main/SAM-HENRY-COLLABORATION-001-Henry-and-Superpositional-Axiomatic-Memory-2026-12-30.md) |
 | SD-001A-Antipodal-Configuration-Growth-2026-12-01.md | 15608 | [Open](https://github.com/enuminous/papers/blob/main/SD-001A-Antipodal-Configuration-Growth-2026-12-01.md) |
 | SD-001B-Standing-and-Two-Renderings-2026-12-01.md | 17902 | [Open](https://github.com/enuminous/papers/blob/main/SD-001B-Standing-and-Two-Renderings-2026-12-01.md) |
 | Self-Replicating-Prompt-Injections-Coherence-Parasites.md | 13605 | [Open](https://github.com/enuminous/papers/blob/main/Self-Replicating-Prompt-Injections-Coherence-Parasites.md) |
@@ -536,4 +538,4 @@
 | YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md | 13799 | [Open](https://github.com/enuminous/papers/blob/main/YM-006-Coarse-Field-Mass-Generation-Gaussian-Obstruction-2026-12-12.md) |
 | YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md | 13569 | [Open](https://github.com/enuminous/papers/blob/main/YM-GAP-001-Uniform-Physical-Spectral-Gap-Criterion-2026-12-19.md) |
 
-**Document-like files listed:** 528
+**Document-like files listed:** 530

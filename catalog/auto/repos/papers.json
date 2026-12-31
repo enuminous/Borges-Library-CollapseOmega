@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/papers",
   "default_branch": "main",
-  "tree_sha": "166001232e7feac69a78949df451379f845c9fb2",
+  "tree_sha": "809424c6dba187f0a9ec2233149df5cf68c4f2bd",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -992,6 +992,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/EFMW-CX-001-Complexity-of-EFMW-and-Physical-Frameworks.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "EFMW-Damped-Oscillator-Dimensionless-Invariants-2026-12-31.md",
+      "blob_sha": "e6c7e979a4d7f421f7ad70750c6bdefe8a616963",
+      "size_bytes": 14258,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/EFMW-Damped-Oscillator-Dimensionless-Invariants-2026-12-31.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -3822,8 +3833,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "355ddc67309df98be38b6205998d41f182166198",
-      "size_bytes": 15570,
+      "blob_sha": "2db33a307019df43b2240d729fe0f0dd5a232e83",
+      "size_bytes": 17250,
       "kinds": [
         "document",
         "papers_document"
@@ -9313,6 +9324,17 @@
         "papers_document"
       ],
       "url": "https://github.com/enuminous/papers/blob/main/Rotation-Under-Constraint-Covariant-and-Source-First-Audits-ROT004-ROT008-2026-11-17.md",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "SAM-HENRY-COLLABORATION-001-Henry-and-Superpositional-Axiomatic-Memory-2026-12-30.md",
+      "blob_sha": "8fdc903d67fb2cd495db782f572bf8728fbe2f30",
+      "size_bytes": 28248,
+      "kinds": [
+        "document",
+        "papers_document"
+      ],
+      "url": "https://github.com/enuminous/papers/blob/main/SAM-HENRY-COLLABORATION-001-Henry-and-Superpositional-Axiomatic-Memory-2026-12-30.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {

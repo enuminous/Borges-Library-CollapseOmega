@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-30T22:14:43+00:00",
+  "generated_at_utc": "2026-12-31T21:58:39+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
@@ -11,13 +11,13 @@
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 10029,
-    "papers_document": 528,
+    "document": 10033,
+    "papers_document": 530,
     "data_or_result": 31008,
-    "reproducibility_source": 120480,
+    "reproducibility_source": 120482,
     "media": 2119,
-    "other": 11365,
-    "files": 146486
+    "other": 11366,
+    "files": 146493
   },
   "errors": [
     {
@@ -34,11 +34,11 @@
       "name": "papers",
       "repository": "enuminous/papers",
       "default_branch": "main",
-      "tree_sha": "166001232e7feac69a78949df451379f845c9fb2",
-      "files": 958,
+      "tree_sha": "809424c6dba187f0a9ec2233149df5cf68c4f2bd",
+      "files": 960,
       "counts": {
-        "document": 528,
-        "papers_document": 528,
+        "document": 530,
+        "papers_document": 530,
         "data_or_result": 268,
         "reproducibility_source": 150,
         "media": 11,
@@ -566,7 +566,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "ca847b4edf3d348666021763ae903c66808fb9d8",
+      "tree_sha": "a16bd35ad48f9b89d36ed3a3d23a314ed9fe41dc",
       "files": 20,
       "counts": {
         "document": 10,
@@ -3226,15 +3226,15 @@
       "name": "SAM",
       "repository": "enuminous/SAM",
       "default_branch": "main",
-      "tree_sha": "a3622ad59f8d0783c5ccff43160b79db753b9950",
-      "files": 35,
+      "tree_sha": "06f385c4c155ae3ee2a78accf51c00cc342e10f5",
+      "files": 40,
       "counts": {
-        "document": 11,
+        "document": 13,
         "papers_document": 0,
         "data_or_result": 18,
-        "reproducibility_source": 13,
+        "reproducibility_source": 15,
         "media": 0,
-        "other": 5
+        "other": 6
       },
       "status": "COMPLETE",
       "inventory": "repos/SAM.json",

@@ -1,17 +1,17 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-30T22:14:43+00:00 UTC  
+**Generated:** 2026-12-31T21:58:39+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
 **Discovered:** 197 repositories; 195 complete; 0 stale; 2 incomplete.
-**Inventory:** 146486 files, 10029 documents, 31008 data/result candidates, 120480 reproducibility-source candidates.
+**Inventory:** 146493 files, 10033 documents, 31008 data/result candidates, 120482 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
 | Repository | All files | Documents | Results/data | Code/proof source | Coverage | Inventory |
 |---|---:|---:|---:|---:|---|---|
-| [papers](https://github.com/enuminous/papers) | 958 | 528 | 268 | 150 | COMPLETE | [Files](repos/papers.json) |
+| [papers](https://github.com/enuminous/papers) | 960 | 530 | 268 | 150 | COMPLETE | [Files](repos/papers.json) |
 | [accelerando-8192](https://github.com/enuminous/accelerando-8192) | 28 | 3 | 0 | 0 | COMPLETE | [Files](repos/accelerando-8192.json) |
 | [ACS-Framework-Audit](https://github.com/enuminous/ACS-Framework-Audit) | 1227 | 361 | 291 | 404 | COMPLETE | [Files](repos/ACS-Framework-Audit.json) |
 | [Alchemy-of-Emergence](https://github.com/enuminous/Alchemy-of-Emergence) | 20 | 14 | 2 | 1 | COMPLETE | [Files](repos/Alchemy-of-Emergence.json) |
@@ -179,7 +179,7 @@
 | [Rotation](https://github.com/enuminous/Rotation) | 82 | 47 | 15 | 20 | COMPLETE | [Files](repos/Rotation.json) |
 | [RSI](https://github.com/enuminous/RSI) | 68 | 24 | 12 | 16 | COMPLETE | [Files](repos/RSI.json) |
 | [Salmon](https://github.com/enuminous/Salmon) | 17 | 10 | 4 | 5 | COMPLETE | [Files](repos/Salmon.json) |
-| [SAM](https://github.com/enuminous/SAM) | 35 | 11 | 18 | 13 | COMPLETE | [Files](repos/SAM.json) |
+| [SAM](https://github.com/enuminous/SAM) | 40 | 13 | 18 | 15 | COMPLETE | [Files](repos/SAM.json) |
 | [Shark](https://github.com/enuminous/Shark) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Shark.json) |
 | [Shepherd](https://github.com/enuminous/Shepherd) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Shepherd.json) |
 | [simself](https://github.com/enuminous/simself) | 267 | 204 | 5 | 57 | COMPLETE | [Files](repos/simself.json) |

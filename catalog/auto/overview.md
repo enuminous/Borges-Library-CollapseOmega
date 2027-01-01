@@ -1,11 +1,11 @@
 # Sophia's Universal Catalogue — Public Source Snapshot
 
-**Generated:** 2026-12-31T21:58:39+00:00 UTC  
+**Generated:** 2027-01-01T22:20:59+00:00 UTC  
 **Scope:** ALL discoverable PUBLIC owner repositories. Private repositories and connected cloud files are excluded.  
 **Scientific caution:** Metadata only. Filename claims of PASS, proof, verification or discovery have NOT been reviewed.
 
 **Discovered:** 197 repositories; 195 complete; 0 stale; 2 incomplete.
-**Inventory:** 146493 files, 10033 documents, 31008 data/result candidates, 120482 reproducibility-source candidates.
+**Inventory:** 146494 files, 10034 documents, 31008 data/result candidates, 120482 reproducibility-source candidates.
 
 [Machine-readable manifest](manifest.json) · [All files in papers](papers.md) · [Searchable catalogue](../index.html)
 
@@ -60,7 +60,7 @@
 | [Coherence-Lab](https://github.com/enuminous/Coherence-Lab) | 4 | 3 | 1 | 0 | COMPLETE | [Files](repos/Coherence-Lab.json) |
 | [Coherence-Prediction-Engine](https://github.com/enuminous/Coherence-Prediction-Engine) | 107 | 34 | 28 | 19 | COMPLETE | [Files](repos/Coherence-Prediction-Engine.json) |
 | [Coordination](https://github.com/enuminous/Coordination) | 25 | 6 | 0 | 17 | COMPLETE | [Files](repos/Coordination.json) |
-| [Cosmology](https://github.com/enuminous/Cosmology) | 269 | 24 | 152 | 32 | COMPLETE | [Files](repos/Cosmology.json) |
+| [Cosmology](https://github.com/enuminous/Cosmology) | 270 | 25 | 152 | 32 | COMPLETE | [Files](repos/Cosmology.json) |
 | [Counterfactual-Masking](https://github.com/enuminous/Counterfactual-Masking) | 14 | 4 | 11 | 1 | COMPLETE | [Files](repos/Counterfactual-Masking.json) |
 | [Crab](https://github.com/enuminous/Crab) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Crab.json) |
 | [Crocodile](https://github.com/enuminous/Crocodile) | 17 | 3 | 3 | 7 | COMPLETE | [Files](repos/Crocodile.json) |

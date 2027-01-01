@@ -1,7 +1,7 @@
 {
   "repository": "enuminous/Cosmology",
   "default_branch": "main",
-  "tree_sha": "baceda40755cfe2da36209310e8327e3a567efba",
+  "tree_sha": "79e4437abc5a3f4789ccf63719fb6d52d2c968aa",
   "visibility": "public",
   "status": "COMPLETE",
   "content_review": "NONE",
@@ -206,6 +206,16 @@
         "other"
       ],
       "url": "https://github.com/enuminous/Cosmology/blob/main/MANIFEST.sha256",
+      "review_status": "UNREVIEWED_METADATA_ONLY"
+    },
+    {
+      "path": "NAVIGATION.md",
+      "blob_sha": "863b3265e27576374d9c982d37e116c8ca6f927c",
+      "size_bytes": 1975,
+      "kinds": [
+        "document"
+      ],
+      "url": "https://github.com/enuminous/Cosmology/blob/main/NAVIGATION.md",
       "review_status": "UNREVIEWED_METADATA_ONLY"
     },
     {
@@ -1816,8 +1826,8 @@
     },
     {
       "path": "README.md",
-      "blob_sha": "b1b554de6316cf42f62187118f1eca050edb892c",
-      "size_bytes": 8831,
+      "blob_sha": "0ee8170c52d2b690d40c1b30ddef6a4550cd73d2",
+      "size_bytes": 5344,
       "kinds": [
         "document"
       ],

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "name": "Sophia's public publications, documents, results and source catalogue",
-  "generated_at_utc": "2026-12-31T21:58:39+00:00",
+  "generated_at_utc": "2027-01-01T22:20:59+00:00",
   "scope": "All PUBLIC GitHub repositories owned by enuminous; all non-vendor/default-branch files",
   "excluded": "Private repositories, connected Drive/Gmail/Library files, non-default branches, unlisted releases",
   "evidence_rule": "METADATA ONLY; DO NOT infer PASS, theorem verification or physical reality from titles",
@@ -11,13 +11,13 @@
   "incomplete_repositories": 2,
   "coverage_complete": false,
   "totals": {
-    "document": 10033,
+    "document": 10034,
     "papers_document": 530,
     "data_or_result": 31008,
     "reproducibility_source": 120482,
     "media": 2119,
     "other": 11366,
-    "files": 146493
+    "files": 146494
   },
   "errors": [
     {
@@ -566,7 +566,7 @@
       "name": "Borges-Library-CollapseOmega",
       "repository": "enuminous/Borges-Library-CollapseOmega",
       "default_branch": "main",
-      "tree_sha": "a16bd35ad48f9b89d36ed3a3d23a314ed9fe41dc",
+      "tree_sha": "e1228933dc61c8535c8b90ff962cdca704193643",
       "files": 20,
       "counts": {
         "document": 10,
@@ -965,10 +965,10 @@
       "name": "Cosmology",
       "repository": "enuminous/Cosmology",
       "default_branch": "main",
-      "tree_sha": "baceda40755cfe2da36209310e8327e3a567efba",
-      "files": 269,
+      "tree_sha": "79e4437abc5a3f4789ccf63719fb6d52d2c968aa",
+      "files": 270,
       "counts": {
-        "document": 24,
+        "document": 25,
         "papers_document": 0,
         "data_or_result": 152,
         "reproducibility_source": 32,
